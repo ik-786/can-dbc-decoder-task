@@ -1,0 +1,216 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	BA_DEF_DEF_
+	SIG_VALTYPE_
+
+BS_:
+
+BU_: ECU_A ECU_B GATEWAY
+
+VAL_TABLE_ YesNo 1 "Yes" 0 "No" ;
+
+BO_ 1852 M00_Battery: 8 ECU_A
+ SG_ M00_Battery_S1 : 20|40@1+ (0.1,0) [0|0] "km/h" Vector__XXX
+ SG_ M00_Battery_S2 :  5|3@0+ (2,0) [0|0] "kPa" Vector__XXX
+ SG_ M00_Battery_S3 :  8|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ M00_Battery_S4 : 2|10@0+ (1,0) [0|0] "V" Vector__XXX
+ SG_ M00_Battery_S5 :  62|2@1+ (2,0) [0|0] "km/h" Vector__XXX
+ SG_ M00_Battery_S7 :  17|3@1+ (1,0) [0|0] "V" Vector__XXX
+ SG_ M00_Battery_S8 :  60|2@1+ (0.4,0) [0|0] "km/h" Vector__XXX
+ SG_ M00_Battery_S10 :  7|1@0+ (0.001,0) [0|0] "A" Vector__XXX
+ SG_ M00_Battery_S29 :  6|1@0+ (1,0) [0|0] "degC" Vector__XXX
+
+BO_ 567 M01_Body: 8 ECU_A
+ SG_ M01_Body_S1 :  23|24@0+ (0.4,0) [0|0] "V" Vector__XXX
+ SG_ M01_Body_S2 :  47|7@1- (1,-125) [0|0] "Nm" Vector__XXX
+ SG_ M01_Body_S9 : 7|16@0+ (1,-125) [0|0] "degC" Vector__XXX
+ SG_ M01_Body_S12 : 55|3@1- (0.03125,0) [0|0] "degC" Vector__XXX
+ SG_ M01_Body_S14 :  59|2@0- (1,-125) [0|0] "A" Vector__XXX
+ SG_ M01_Body_S26 : 46|7@0- (0.4,0) [0|0] "" Vector__XXX
+ SG_ M01_Body_S27 : 61|1@0+ (1,-125) [0|0] "kPa" Vector__XXX
+ SG_ M01_Body_S29 :  63|2@0+ (0.4,0) [0|0] "degC" Vector__XXX
+ SG_ M01_Body_S38 : 60|1@0+ (2,0) [0|0] "kPa" Vector__XXX
+ SG_ M01_Body_S54 :  54|1@0+ (0.001,0) [0|0] "degC" Vector__XXX
+
+BO_ 1717 M02_Steer: 6 ECU_A
+ SG_ M02_Steer_Mux M : 22|4@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ M02_Steer_S3 : 33|1@1+ (0.5,-40) [0|0] "Nm" Vector__XXX
+ SG_ M02_Steer_S5 :  21|3@0- (0.001,0) [0|0] "V" Vector__XXX
+ SG_ M02_Steer_S7 m8 :  35|13@1- (1,0) [0|0] "km/h" Vector__XXX
+ SG_ M02_Steer_S9 : 3|12@0+ (0.4,0) [0|0] "%" Vector__XXX
+ SG_ M02_Steer_S11 m9 : 5|2@0+ (2,0) [0|0] "degC" Vector__XXX
+ SG_ M02_Steer_S13 m8 :  29|4@0+ (1,0) [0|0] "kPa" Vector__XXX
+ SG_ M02_Steer_S24 m9 :  29|4@0+ (0.4,0) [0|0] "" Vector__XXX
+ SG_ M02_Steer_S25 :  17|1@0+ (0.001,0) [0|0] "kPa" Vector__XXX
+
+BO_ 193 M03_HVAC: 4 ECU_A
+ SG_ M03_HVAC_S1 : 1|8@0+ (1,-125) [0|0] "degC" Vector__XXX
+ SG_ M03_HVAC_S2 : 8|7@0- (0.5,-40) [0|0] "V" Vector__XXX
+ SG_ M03_HVAC_S5 : 17|8@0- (0.01,-327.68) [0|0] "Nm" Vector__XXX
+ SG_ M03_HVAC_S8 :  5|3@0- (0.03125,0) [0|0] "%" Vector__XXX
+ SG_ M03_HVAC_S14 :  6|1@1+ (0.03125,0) [0|0] "rpm" Vector__XXX
+ SG_ M03_HVAC_S16 : 24|2@1+ (0.4,0) [0|0] "%" Vector__XXX
+
+BO_ 269 M04_Body: 8 ECU_A
+ SG_ M04_Body_S1 : 3|4@1+ (2,0) [0|0] "degC" Vector__XXX
+ SG_ M04_Body_S2 : 27|3@0- (1,-125) [0|0] "V" Vector__XXX
+ SG_ M04_Body_S3 : 30|17@1- (2,0) [0|0] "V" Vector__XXX
+ SG_ M04_Body_S4 : 55|8@1- (1,0) [0|0] "V" Vector__XXX
+ SG_ M04_Body_S7 :  8|3@0- (0.03125,0) [0|0] "km/h" Vector__XXX
+ SG_ M04_Body_S9 : 54|4@0- (2,0) [0|0] "" Vector__XXX
+ SG_ M04_Body_S10 : 2|10@0+ (1,-125) [0|0] "A" Vector__XXX
+ SG_ M04_Body_S12 :  18|3@0+ (1,0) [0|0] "Nm" Vector__XXX
+
+BO_ 348 M05_Body: 8 ECU_A
+ SG_ M05_Body_Mux M : 12|4@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ M05_Body_S1 m11 : 32|12@1+ (0.01,-327.68) [0|0] "" Vector__XXX
+ SG_ M05_Body_S2 : 21|2@0+ (0.03125,0) [0|0] "" Vector__XXX
+ SG_ M05_Body_S3 : 44|16@1+ (0.1,0) [0|0] "" Vector__XXX
+
+BO_ 1793 M06_Engine: 2 ECU_A
+ SG_ M06_Engine_S1 : 0|8@0+ (0.1,0) [0|0] "A" Vector__XXX
+ SG_ M06_Engine_S3 :  1|7@1- (0.03125,0) [0|0] "Nm" Vector__XXX
+ SG_ M06_Engine_S12 :  8|1@0+ (1,0) [0|0] "rpm" Vector__XXX
+
+BO_ 660 M07_Steer: 6 ECU_A
+ SG_ M07_Steer_S2 : 10|31@1+ (0.5,-40) [0|0] "" Vector__XXX
+ SG_ M07_Steer_S3 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ M07_Steer_S4 :  47|7@0- (0.4,0) [0|0] "A" Vector__XXX
+ SG_ M07_Steer_S5 : 8|1@0+ (0.4,0) [0|0] "kPa" Vector__XXX
+
+BO_ 1012 M08_Motor: 4 ECU_A
+ SG_ M08_Motor_S1 :  0|12@0+ (2,0) [0|0] "rpm" Vector__XXX
+ SG_ M08_Motor_S2 : 19|12@0+ (1,-125) [0|0] "km/h" Vector__XXX
+ SG_ M08_Motor_S6 : 1|7@1- (0.1,0) [0|0] "V" Vector__XXX
+ SG_ M08_Motor_S23 : 20|1@0+ (0.1,0) [0|0] "" Vector__XXX
+
+BO_ 2301195946 M09_Door: 4 ECU_A
+ SG_ M09_Door_S1 : 23|16@0- (0.5,-40) [0|0] "" Vector__XXX
+ SG_ M09_Door_S2 :  7|16@0- (0.1,0) [0|0] "%" Vector__XXX
+
+BO_ 2516400014 M10_Door: 4 ECU_A
+ SG_ M10_Door_S1 : 13|17@0- (0.03125,0) [0|0] "Nm" Vector__XXX
+ SG_ M10_Door_S3 : 14|2@1+ (1,-125) [0|0] "" Vector__XXX
+ SG_ M10_Door_S5 : 1|1@0+ (0.03125,0) [0|0] "%" Vector__XXX
+ SG_ M10_Door_S6 : 3|3@1+ (0.4,0) [0|0] "V" Vector__XXX
+ SG_ M10_Door_S15 : 27|4@0+ (0.5,-40) [0|0] "A" Vector__XXX
+
+BO_ 2370093964 M11_Battery: 2 ECU_A
+ SG_ M11_Battery_S5 :  4|10@1- (1,0) [0|0] "%" Vector__XXX
+ SG_ M11_Battery_S9 : 1|1@1+ (0.03125,0) [0|0] "V" Vector__XXX
+ SG_ M11_Battery_S21 : 15|1@0+ (2,0) [0|0] "degC" Vector__XXX
+ SG_ M11_Battery_S27 : 2|1@0+ (0.4,0) [0|0] "rpm" Vector__XXX
+
+BO_ 2332447449 M12_Body: 6 ECU_A
+ SG_ M12_Body_S1 : 13|16@0+ (0.4,0) [0|0] "" Vector__XXX
+ SG_ M12_Body_S2 : 37|2@1+ (0.5,-40) [0|0] "%" Vector__XXX
+ SG_ M12_Body_S3 : 36|13@0- (0.001,0) [0|0] "km/h" Vector__XXX
+ SG_ M12_Body_S12 : 4|7@0+ (0.01,-327.68) [0|0] "A" Vector__XXX
+
+BO_ 729 M99_TwinStd: 8 ECU_A
+ SG_ M99_TwinStd_S1 : 32|24@1- (0.5,-40) [0|0] "degC" Vector__XXX
+ SG_ M99_TwinStd_S2 : 16|12@1- (0.4,0) [0|0] "degC" Vector__XXX
+ SG_ M99_TwinStd_S5 : 7|8@0+ (0.001,0) [0|0] "rpm" Vector__XXX
+ SG_ M99_TwinStd_S7 : 28|1@0+ (0.4,0) [0|0] "km/h" Vector__XXX
+
+BO_ 2147484377 M98_TwinExt: 8 ECU_A
+ SG_ M98_TwinExt_S1 :  27|32@1- (1,0) [0|0] "%" Vector__XXX
+ SG_ M98_TwinExt_S3 : 6|7@1+ (0.03125,0) [0|0] "rpm" Vector__XXX
+ SG_ M98_TwinExt_S9 : 18|8@1- (0.03125,0) [0|0] "" Vector__XXX
+ SG_ M98_TwinExt_S10 : 5|1@0+ (0.1,0) [0|0] "" Vector__XXX
+
+
+CM_ BO_ 1852 "Replaced in rev C. Old layout was:
+BO_ 1234 OldFrame: 8 ECU_B
+ SG_ OldSpeed : 0|16@1+ (0.1,0) [0|0] km/h ECU_A
+Do not use.";
+CM_ "Network for test rig 4.
+ SG_ lines in this comment are notes, not signals.";
+CM_ SG_ 1852 M00_Battery_S5 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 567 M01_Body_S27 "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 1717 M02_Steer_Mux "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 1717 M02_Steer_S5 "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 1717 M02_Steer_S24 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 269 M04_Body_S7 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 269 M04_Body_S9 "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 1793 M06_Engine_S3 "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 660 M07_Steer_S3 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 660 M07_Steer_S5 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 1012 M08_Motor_S23 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 2301195946 M09_Door_S2 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 2516400014 M10_Door_S6 "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 2370093964 M11_Battery_S9 "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 2370093964 M11_Battery_S21 "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 729 M99_TwinStd_S2 "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 2147484377 M98_TwinExt_S3 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 2147484377 M98_TwinExt_S9 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 2147484377 M98_TwinExt_S10 "Source: ECU_A; see spec;
+ rev 2";
+BA_DEF_ BO_ "GenMsgCycleTime" INT 0 10000;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_DEF_ "GenMsgCycleTime" 100;
+BA_DEF_DEF_  "ProtocolType" "";
+BA_ "ProtocolType" "StandardCAN";
+BA_ "GenMsgCycleTime" BO_ 1852 100;
+BA_ "GenMsgCycleTime" BO_ 567 10;
+BA_ "GenMsgCycleTime" BO_ 1717 20;
+BA_ "GenMsgCycleTime" BO_ 193 20;
+BA_ "GenMsgCycleTime" BO_ 269 1000;
+BA_ "GenMsgCycleTime" BO_ 348 20;
+BA_ "GenMsgCycleTime" BO_ 1793 10;
+BA_ "GenMsgCycleTime" BO_ 660 10;
+BA_ "GenMsgCycleTime" BO_ 1012 10;
+BA_ "GenMsgCycleTime" BO_ 2301195946 1000;
+BA_ "GenMsgCycleTime" BO_ 2516400014 1000;
+BA_ "GenMsgCycleTime" BO_ 2370093964 100;
+BA_ "GenMsgCycleTime" BO_ 2332447449 100;
+BA_ "GenMsgCycleTime" BO_ 729 20;
+BA_ "GenMsgCycleTime" BO_ 2147484377 1000;
+VAL_ 1852 M00_Battery_S3 1 "Run1" 0 "Standby0" ;
+VAL_ 1852 M00_Battery_S29 1 "Run1" 0 "Standby0" ;
+VAL_ 567 M01_Body_S12 6 "Fault6" 5 "Standby5" 3 "NotAvailable3" ;
+VAL_ 567 M01_Body_S14 2 "NotAvailable2" 1 "NotAvailable1" 0 "Off0" ;
+VAL_ 567 M01_Body_S27 1 "NotAvailable1" 0 "Error0" ;
+VAL_ 567 M01_Body_S38 1 "On1" 0 "Init0" ;
+VAL_ 567 M01_Body_S54 1 "Error1" 0 "NotAvailable0" ;
+VAL_ 1717 M02_Steer_S11 3 "On3" 2 "Fault2" 1 "Error1" ;
+VAL_ 1717 M02_Steer_S13 10 "Run10" 9 "Run9" 8 "Run8" ;
+VAL_ 1717 M02_Steer_S25 1 "Standby1" 0 "Standby0" ;
+VAL_ 193 M03_HVAC_S8 7 "Fault7" 5 "Error5" 3 "On3" ;
+VAL_ 269 M04_Body_S7 5 "Init5" 4 "NotAvailable4" 0 "Run0" ;
+VAL_ 269 M04_Body_S12 6 "Off6" 3 "NotAvailable3" 1 "Fault1" ;
+VAL_ 348 M05_Body_S2 3 "Fault3" 2 "Error2" 0 "Off0" ;
+VAL_ 1793 M06_Engine_S12 1 "Init1" 0 "Standby0" ;
+VAL_ 660 M07_Steer_S5 1 "Run1" 0 "Fault0" ;
+VAL_ 1012 M08_Motor_S23 1 "Init1" 0 "Off0" ;
+VAL_ 2516400014 M10_Door_S5 1 "Error1" 0 "On0" ;
+VAL_ 2516400014 M10_Door_S15 14 "NotAvailable14" 2 "On2" 0 "Standby0" ;
+VAL_ 2370093964 M11_Battery_S9 1 "On1" 0 "Standby0" ;
+VAL_ 2370093964 M11_Battery_S21 1 "Error1" 0 "On0" ;
+VAL_ 2332447449 M12_Body_S2 3 "Fault3" 2 "Off2" 0 "Run0" ;
+VAL_ 2147484377 M98_TwinExt_S10 1 "Off1" 0 "Off0" ;

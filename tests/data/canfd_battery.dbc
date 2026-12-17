@@ -1,0 +1,150 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	BA_DEF_DEF_
+	SIG_VALTYPE_
+
+BS_:
+
+BU_: ECU_A ECU_B GATEWAY
+
+VAL_TABLE_ YesNo 1 "Yes" 0 "No" ;
+
+BO_ 1943 M00_Motor: 48 ECU_A
+ SG_ M00_Motor_Mux M :  353|4@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ M00_Motor_S1 :  74|1@0+ (0.001,0) [0|0] "rpm" Vector__XXX
+ SG_ M00_Motor_S2 :  44|17@0- (1,0) [0|0] "Nm" Vector__XXX
+ SG_ M00_Motor_S3 : 216|64@1+ (0.1,5) [0|0] "rpm" Vector__XXX
+ SG_ M00_Motor_S4 m7 : 205|2@0+ (0.4,0) [0|0] "kPa" Vector__XXX
+ SG_ M00_Motor_S5 :  129|24@0- (0.03125,0) [0|0] "rpm" Vector__XXX
+ SG_ M00_Motor_S6 m11 : 16|8@0+ (0.5,-40) [0|0] "%" Vector__XXX
+ SG_ M00_Motor_S7 :  112|4@1- (0.01,-327.68) [0|0] "" Vector__XXX
+
+BO_ 855 M01_HVAC: 32 ECU_A
+ SG_ M01_HVAC_S1 : 118|8@1+ (0.03125,0) [0|0] "degC" Vector__XXX
+ SG_ M01_HVAC_S2 : 233|12@1+ (0.01,-327.68) [0|0] "rpm" Vector__XXX
+ SG_ M01_HVAC_S3 : 20|1@1+ (0.5,-40) [0|0] "km/h" Vector__XXX
+ SG_ M01_HVAC_S4 : 165|1@0+ (0.01,-327.68) [0|0] "km/h" Vector__XXX
+ SG_ M01_HVAC_S5 :  149|8@0+ (1,0) [0|0] "A" Vector__XXX
+ SG_ M01_HVAC_S6 :  67|32@0+ (0.01,-327.68) [0|0] "%" Vector__XXX
+ SG_ M01_HVAC_S7 : 184|31@1+ (0.01,-327.68) [0|0] "" Vector__XXX
+ SG_ M01_HVAC_S8 : 8|3@0+ (0.1,0) [0|0] "" Vector__XXX
+ SG_ M01_HVAC_S9 : 25|10@1+ (0.5,-40) [0|0] "A" Vector__XXX
+
+BO_ 1108 M02_Brake: 8 ECU_A
+ SG_ M02_Brake_S1 :  37|24@1- (2,0) [0|0] "rpm" Vector__XXX
+ SG_ M02_Brake_S3 : 4|32@1- (0.001,0) [0|0] "Nm" Vector__XXX
+ SG_ M02_Brake_S6 : 61|2@1- (0.1,0) [0|0] "km/h" Vector__XXX
+ SG_ M02_Brake_S10 : 3|4@0- (0.1,0) [0|0] "A" Vector__XXX
+ SG_ M02_Brake_S15 :  36|1@1+ (0.001,0) [0|0] "Nm" Vector__XXX
+ SG_ M02_Brake_S31 : 63|1@0+ (0.001,0) [0|0] "rpm" Vector__XXX
+
+BO_ 2220299105 M03_HVAC: 4 ECU_A
+ SG_ M03_HVAC_Mux M : 25|4@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ M03_HVAC_S1 m6 : 20|7@0+ (0.5,-40) [0|0] "km/h" Vector__XXX
+ SG_ M03_HVAC_S2 :  11|1@0+ (0.1,0) [0|0] "rpm" Vector__XXX
+
+BO_ 2432845167 M04_Engine: 24 ECU_A
+ SG_ M04_Engine_S1 : 18|32@0- (1,0) [0|0] "km/h" Vector__XXX
+ SG_ M04_Engine_S2 : 59|64@0+ (1,0) [0|0] "V" Vector__XXX
+ SG_ M04_Engine_S3 :  172|2@1+ (0.1,0) [0|0] "V" Vector__XXX
+
+BO_ 2315123158 M05_Door: 64 ECU_A
+ SG_ M05_Door_S1 :  146|4@1+ (0.5,-40) [0|0] "A" Vector__XXX
+ SG_ M05_Door_S2 :  321|64@0+ (1,0) [0|0] "rpm" Vector__XXX
+ SG_ M05_Door_S3 :  25|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ M05_Door_S4 :  227|2@0+ (0.5,-40) [0|0] "rpm" Vector__XXX
+
+BO_ 2427335966 M06_Brake: 8 ECU_A
+ SG_ M06_Brake_S1 : 15|32@1- (1,0) [0|0] "kPa" Vector__XXX
+ SG_ M06_Brake_S5 : 53|2@0- (0.001,0) [0|0] "" Vector__XXX
+ SG_ M06_Brake_S6 : 7|7@0+ (0.5,-40) [0|0] "%" Vector__XXX
+
+BO_ 2248542576 M07_Door: 8 ECU_A
+ SG_ M07_Door_Mux M : 4|4@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ M07_Door_S1 m6 : 2|31@0- (1,-125) [0|0] "" Vector__XXX
+ SG_ M07_Door_S2 : 47|20@0+ (1,-125) [0|0] "km/h" Vector__XXX
+ SG_ M07_Door_S3 m5 : 31|2@0- (2,0) [0|0] "rpm" Vector__XXX
+ SG_ M07_Door_S4 m15 : 23|12@0- (1,0) [0|0] "" Vector__XXX
+ SG_ M07_Door_S5 m5 : 38|7@0+ (0.001,0) [0|0] "A" Vector__XXX
+ SG_ M07_Door_S6 m15 : 38|7@0+ (0.1,0) [0|0] "" Vector__XXX
+ SG_ M07_Door_S20 m5 :  0|16@0- (0.01,-327.68) [0|0] "Nm" Vector__XXX
+ SG_ M07_Door_S21 : 59|3@0+ (1,-125) [0|0] "km/h" Vector__XXX
+
+BO_ 368 M99_TwinStd: 8 ECU_A
+ SG_ M99_TwinStd_S1 : 0|64@1+ (1,0) [0|0] "%" Vector__XXX
+
+BO_ 2147484016 M98_TwinExt: 8 ECU_A
+ SG_ M98_TwinExt_S1 : 16|3@1+ (0.5,-40) [0|0] "degC" Vector__XXX
+ SG_ M98_TwinExt_S2 : 37|16@0- (0.5,-40) [0|0] "degC" Vector__XXX
+ SG_ M98_TwinExt_S3 : 12|8@0- (0.1,0) [0|0] "" Vector__XXX
+ SG_ M98_TwinExt_S4 : 49|7@0+ (0.03125,0) [0|0] "kPa" Vector__XXX
+
+
+CM_ BO_ 1943 "Replaced in rev C. Old layout was:
+BO_ 1234 OldFrame: 8 ECU_B
+ SG_ OldSpeed : 0|16@1+ (0.1,0) [0|0] km/h ECU_A
+Do not use.";
+CM_ "Network for test rig 4.
+ SG_ lines in this comment are notes, not signals.";
+CM_ SG_ 1943 M00_Motor_S2 "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 1943 M00_Motor_S4 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 855 M01_HVAC_S1 "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 855 M01_HVAC_S5 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 855 M01_HVAC_S8 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 1108 M02_Brake_S10 "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 2220299105 M03_HVAC_S1 "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 2432845167 M04_Engine_S1 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 2432845167 M04_Engine_S3 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 2315123158 M05_Door_S3 "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 2248542576 M07_Door_S6 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 2147484016 M98_TwinExt_S1 "Source: ECU_B; see spec;
+ rev 2";
+BA_DEF_ BO_ "GenMsgCycleTime" INT 0 10000;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_DEF_ "GenMsgCycleTime" 100;
+BA_DEF_DEF_  "ProtocolType" "";
+BA_ "ProtocolType" "StandardCAN";
+BA_ "GenMsgCycleTime" BO_ 1943 1000;
+BA_ "GenMsgCycleTime" BO_ 855 1000;
+BA_ "GenMsgCycleTime" BO_ 1108 10;
+BA_ "GenMsgCycleTime" BO_ 2220299105 10;
+BA_ "GenMsgCycleTime" BO_ 2432845167 100;
+BA_ "GenMsgCycleTime" BO_ 2315123158 10;
+BA_ "GenMsgCycleTime" BO_ 2427335966 100;
+BA_ "GenMsgCycleTime" BO_ 2248542576 10;
+BA_ "GenMsgCycleTime" BO_ 368 1000;
+BA_ "GenMsgCycleTime" BO_ 2147484016 100;
+VAL_ 1943 M00_Motor_S1 1 "On1" 0 "NotAvailable0" ;
+VAL_ 1943 M00_Motor_S4 3 "On3" 2 "NotAvailable2" 0 "Init0" ;
+VAL_ 1943 M00_Motor_S7 15 "Off15" 9 "Run9" 5 "Standby5" ;
+VAL_ 855 M01_HVAC_S4 1 "Run1" 0 "Init0" ;
+VAL_ 1108 M02_Brake_S6 3 "On3" 1 "Error1" 0 "Off0" ;
+VAL_ 1108 M02_Brake_S10 15 "Off15" 12 "On12" 3 "Standby3" ;
+VAL_ 1108 M02_Brake_S15 1 "Init1" 0 "Off0" ;
+VAL_ 1108 M02_Brake_S31 1 "Init1" 0 "NotAvailable0" ;
+VAL_ 2220299105 M03_HVAC_S2 1 "Run1" 0 "Run0" ;
+VAL_ 2315123158 M05_Door_S1 11 "Run11" 7 "Off7" 6 "Run6" ;
+VAL_ 2315123158 M05_Door_S4 3 "Fault3" 2 "Error2" 0 "Fault0" ;
+VAL_ 2248542576 M07_Door_S21 6 "Init6" 4 "NotAvailable4" 3 "Run3" ;
+SIG_VALTYPE_ 1943 M00_Motor_S3 : 2;
+SIG_VALTYPE_ 2432845167 M04_Engine_S2 : 2;
+SIG_VALTYPE_ 2315123158 M05_Door_S2 : 2;
+SIG_VALTYPE_ 368 M99_TwinStd_S1 : 2;

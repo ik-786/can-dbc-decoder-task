@@ -1,0 +1,754 @@
+{"bus": "can0", "id": "14A56953", "message": "J02_Motor", "signals": {"J02_Motor_S1": 1798, "J02_Motor_S2": -25, "J02_Motor_S3": 1.46875, "J02_Motor_S5": 4}, "t": 1700000473.126057}
+{"bus": "can1", "id": "04FF0F67", "message": "J08_Door", "signals": {"J08_Door_S1": -40.5, "J08_Door_S12": 113, "J08_Door_S2": -304.22, "J08_Door_S4": 941823.4, "J08_Door_S7": 0.1, "J08_Door_S8": -26, "J08_Door_S9": "Run0"}, "t": 1700000473.135983}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -33.5, "J07_Door_S12": -118, "J07_Door_S16": "Off0", "J07_Door_S2": 1.5195552353735049e-28, "J07_Door_S3": -272.16, "J07_Door_S7": -327.68}, "t": 1700000473.143551}
+{"bus": "can1", "id": "1CFF21CE", "message": "J09_Battery", "signals": {"J09_Battery_S1": 521978171575, "J09_Battery_S12": 1, "J09_Battery_S15": -2, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": "Error2", "J09_Battery_S5": 1}, "t": 1700000473.147435}
+{"bus": "can1", "id": "146C43D3", "message": "J07_Door", "signals": {"J07_Door_S1": -40.0, "J07_Door_S12": -119, "J07_Door_S16": -327.63, "J07_Door_S2": -8680898035712.0, "J07_Door_S3": -271.8, "J07_Door_S7": -327.68}, "t": 1700000473.153774}
+{"bus": "can1", "id": "1C462CA4", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1", "J01_Steer_S2": 0.001}, "t": 1700000473.164396}
+{"bus": "can1", "id": "186CD3C0", "message": "J07_Door", "signals": {"J07_Door_S1": -39.0, "J07_Door_S12": -123, "J07_Door_S16": "Off2", "J07_Door_S2": -4.290954785060809e+23, "J07_Door_S3": -311.2, "J07_Door_S7": -327.67}, "t": 1700000473.168792}
+{"bus": "can0", "id": "18DADCDA", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 2, "J04_HVAC_S5": -41.0}, "t": 1700000473.174214}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": "Standby2"}, "t": 1700000473.181286}
+{"bus": "can1", "id": "0CFF21F0", "message": "J09_Battery", "signals": {"J09_Battery_S15": -2}, "t": 1700000473.181551}
+{"bus": "can1", "id": "10A51E81", "message": "J02_Motor", "signals": {"J02_Motor_S1": 3285, "J02_Motor_S2": -98, "J02_Motor_S3": 1.40625, "J02_Motor_S5": -16}, "t": 1700000473.186208}
+{"bus": "can1", "id": "10A5CE46", "message": "J02_Motor", "signals": {"J02_Motor_S1": 1490, "J02_Motor_S2": 83, "J02_Motor_S3": -1.1875, "J02_Motor_S5": -16}, "t": 1700000473.186868}
+{"bus": "can0", "id": "0046542C", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4, "J01_Steer_S2": "Standby2"}, "t": 1700000473.192564}
+{"bus": "can0", "id": "08FF0FD6", "message": "J08_Door", "signals": {"J08_Door_S1": -42.0, "J08_Door_S2": -322.08, "J08_Door_S4": 1599692.2000000002, "J08_Door_S7": 0.1}, "t": 1700000473.198725}
+{"bus": "can1", "id": "184682E3", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "On3"}, "t": 1700000473.202358}
+{"bus": "can0", "id": "04F85FA9", "message": "J00_Battery", "signals": {"J00_Battery_S1": 229188885.20000002, "J00_Battery_S4": -39.5}, "t": 1700000473.212284}
+{"bus": "can1", "id": "18DA5EDB", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 12, "J04_HVAC_S5": -39.5}, "t": 1700000473.213256}
+{"bus": "can0", "id": "08469DDF", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "Init0"}, "t": 1700000473.22192}
+{"bus": "can0", "id": "1CDA4ED3", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 7, "J04_HVAC_S5": -39.5}, "t": 1700000473.225862}
+{"bus": "can0", "id": "186CAA3B", "message": "J07_Door", "signals": {"J07_Door_S1": -38.0, "J07_Door_S12": -123, "J07_Door_S16": "Off0", "J07_Door_S2": 9.50105021665198e-38, "J07_Door_S3": -256.46000000000004, "J07_Door_S7": -327.66}, "t": 1700000473.228221}
+{"bus": "can0", "id": "1C6CEE31", "message": "J07_Door", "signals": {"J07_Door_S1": -37.0, "J07_Door_S12": -120, "J07_Door_S16": -327.62, "J07_Door_S2": 2901751.5, "J07_Door_S3": -260.83000000000004, "J07_Door_S7": -327.66}, "t": 1700000473.230403}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": "Fault5", "J07_Door_S12": -120, "J07_Door_S16": "Off2", "J07_Door_S2": 0.0794001892209053, "J07_Door_S3": -288.64, "J07_Door_S7": -327.67}, "t": 1700000473.233226}
+{"bus": "can0", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 6, "J04_HVAC_S5": -41.0}, "t": 1700000473.249024}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 10, "J06_Motor_S2": 663.5, "J06_Motor_S3": -2}, "t": 1700000473.257886}
+{"bus": "can1", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 900972157910, "J09_Battery_S12": 1, "J09_Battery_S15": -4, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": "Error2", "J09_Battery_S5": 0}, "t": 1700000473.264465}
+{"bus": "can0", "id": "00DAAD30", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 12, "J04_HVAC_S5": -39.5}, "t": 1700000473.270083}
+{"bus": "can0", "id": "0CDA2D4F", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 2, "J04_HVAC_S5": -40.5}, "t": 1700000473.275467}
+{"bus": "can0", "id": "106C2D83", "message": "J07_Door", "signals": {"J07_Door_S1": "Fault5", "J07_Door_S12": -119, "J07_Door_S16": "Off2", "J07_Door_S2": 1.9067450035271345e+30, "J07_Door_S3": -282.03000000000003, "J07_Door_S7": -327.68}, "t": 1700000473.279956}
+{"bus": "can1", "id": "04DAEFD3", "message": "J04_HVAC", "signals": {}, "t": 1700000473.283258}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -39.0, "J07_Door_S12": -121, "J07_Door_S16": -327.63, "J07_Door_S2": 2.0700333266567997e-30, "J07_Door_S3": -256.71000000000004, "J07_Door_S7": -327.66}, "t": 1700000473.292014}
+{"bus": "can0", "id": "0C46EB53", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1", "J01_Steer_S2": "On3"}, "t": 1700000473.295318}
+{"bus": "can1", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.24, "J03_Motor_S2": -20}, "t": 1700000473.29803}
+{"bus": "can1", "id": "00A5883D", "message": "J02_Motor", "signals": {"J02_Motor_S1": -1771, "J02_Motor_S2": 84, "J02_Motor_S3": -1.03125, "J02_Motor_S5": -16}, "t": 1700000473.301}
+{"bus": "can1", "id": "14FE81B1", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 12, "J06_Motor_S2": 1839.5, "J06_Motor_S3": 0}, "t": 1700000473.302766}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 1, "J06_Motor_S2": 1784.5, "J06_Motor_S3": -2}, "t": 1700000473.305476}
+{"bus": "can1", "id": "0CDAD1EE", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 5, "J04_HVAC_S5": -40.0}, "t": 1700000473.316497}
+{"bus": "can0", "id": "186C9BFD", "message": "J07_Door", "signals": {"J07_Door_S1": -36.5, "J07_Door_S12": -118, "J07_Door_S16": -327.63, "J07_Door_S2": 5.841886761663584e-13, "J07_Door_S3": -290.12, "J07_Door_S7": -327.67}, "t": 1700000473.317379}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {}, "t": 1700000473.317917}
+{"bus": "can0", "id": "04F6B6C3", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.18, "J03_Motor_S2": 0}, "t": 1700000473.322583}
+{"bus": "can0", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "Init0"}, "t": 1700000473.331792}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -38.5, "J07_Door_S12": -118, "J07_Door_S16": "Off0", "J07_Door_S2": 2.73346469403023e+31, "J07_Door_S3": -286.49, "J07_Door_S7": -327.68}, "t": 1700000473.347088}
+{"bus": "can1", "id": "04F85F8A", "message": "J00_Battery", "signals": {"J00_Battery_S1": 124353915.60000001, "J00_Battery_S4": -40.0}, "t": 1700000473.349646}
+{"bus": "can0", "id": "04FE8126", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 9, "J06_Motor_S2": 1503.5, "J06_Motor_S3": -2}, "t": 1700000473.353168}
+{"bus": "can0", "id": "00A5E55D", "message": "J02_Motor", "signals": {"J02_Motor_S1": 2986, "J02_Motor_S2": 58, "J02_Motor_S3": -1.46875, "J02_Motor_S5": -2}, "t": 1700000473.362484}
+{"bus": "can1", "id": "04F295D1", "message": "J05_Body", "signals": {"J05_Body_S1": 2634, "J05_Body_S13": -327.68, "J05_Body_S16": -327.68, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.008, "J05_Body_S5": 622}, "t": 1700000473.376653}
+{"bus": "can1", "id": "10DAA794", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 5, "J04_HVAC_S5": -41.5}, "t": 1700000473.385087}
+{"bus": "can1", "id": "00FE8175", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 4, "J06_Motor_S1": 46, "J06_Motor_S2": 457.5, "J06_Motor_S3": 6}, "t": 1700000473.390879}
+{"bus": "can0", "id": "10DADAFC", "message": "J04_HVAC", "signals": {}, "t": 1700000473.399187}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 10, "J06_Motor_S2": 1526.5, "J06_Motor_S3": 6}, "t": 1700000473.403322}
+{"bus": "can0", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.077, "J03_Motor_S2": -3}, "t": 1700000473.417546}
+{"bus": "can1", "id": "08F295A3", "message": "J05_Body", "signals": {"J05_Body_S1": -739, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.01, "J05_Body_S5": 45}, "t": 1700000473.430109}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": "Init0", "J08_Door_S12": 123, "J08_Door_S2": -313.17, "J08_Door_S4": 1661270.3, "J08_Door_S7": 0.1, "J08_Door_S8": 4, "J08_Door_S9": "Run0"}, "t": 1700000473.443274}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 0, "J06_Motor_S2": 1597.0, "J06_Motor_S3": -2}, "t": 1700000473.443368}
+{"bus": "can1", "id": "00FF0F78", "message": "J08_Door", "signals": {"J08_Door_S1": -42.0, "J08_Door_S12": 19, "J08_Door_S2": -311.19, "J08_Door_S4": 1173445.3, "J08_Door_S7": 0.1, "J08_Door_S8": -56, "J08_Door_S9": "Error1"}, "t": 1700000473.461665}
+{"bus": "can1", "id": "084633AA", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4, "J01_Steer_S2": "Init0"}, "t": 1700000473.466758}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": "Init0"}, "t": 1700000473.469081}
+{"bus": "can0", "id": "14F85F70", "message": "J00_Battery", "signals": {"J00_Battery_S1": 107966037.60000001, "J00_Battery_S4": -39.5}, "t": 1700000473.477178}
+{"bus": "can1", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": 796, "J02_Motor_S3": -1.53125, "J02_Motor_S5": -16}, "t": 1700000473.484648}
+{"bus": "can0", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.129, "J03_Motor_S2": 45}, "t": 1700000473.492566}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": "On15", "J07_Door_S12": -121, "J07_Door_S16": -327.64, "J07_Door_S2": -3.955093739727912e-26, "J07_Door_S3": -323.17, "J07_Door_S7": -327.65000000000003}, "t": 1700000473.496225}
+{"bus": "can1", "id": "1CFF216B", "message": "J09_Battery", "signals": {"J09_Battery_S1": 67810818163, "J09_Battery_S12": 1, "J09_Battery_S15": 2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -125, "J09_Battery_S46": "NotAvailable0", "J09_Battery_S5": 1}, "t": 1700000473.496742}
+{"bus": "can1", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 8, "J06_Motor_S2": 173.5, "J06_Motor_S3": -4}, "t": 1700000473.505698}
+{"bus": "can0", "id": "106C8E7F", "message": "J07_Door", "signals": {"J07_Door_S1": "Fault5", "J07_Door_S12": -121, "J07_Door_S16": "Off0", "J07_Door_S2": -0.11717085540294647, "J07_Door_S3": -297.31, "J07_Door_S7": -327.68}, "t": 1700000473.514933}
+{"bus": "can1", "id": "1C46A2FD", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1"}, "t": 1700000473.521893}
+{"bus": "can0", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.13, "J03_Motor_S2": 17}, "t": 1700000473.528584}
+{"bus": "can0", "id": "146C9A39", "message": "J07_Door", "signals": {"J07_Door_S3": -246.85000000000002}, "t": 1700000473.534671}
+{"bus": "can0", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 1016340574300, "J09_Battery_S12": 0, "J09_Battery_S15": 2, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": 0.1, "J09_Battery_S5": 0}, "t": 1700000473.537258}
+{"bus": "can0", "id": "1CFE8133", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 11, "J06_Motor_S2": 1159.0, "J06_Motor_S3": -4}, "t": 1700000473.542577}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -37.0, "J07_Door_S12": -119, "J07_Door_S16": -327.62, "J07_Door_S2": -1.2621289965348186e+26, "J07_Door_S3": -324.61, "J07_Door_S7": -327.65000000000003}, "t": 1700000473.550818}
+{"bus": "can0", "id": "14FF0F64", "message": "J08_Door", "signals": {"J08_Door_S1": -38.5, "J08_Door_S12": 23, "J08_Door_S2": -291.24, "J08_Door_S4": 1647839.3, "J08_Door_S7": 0.0, "J08_Door_S8": 68, "J08_Door_S9": "Error1"}, "t": 1700000473.554044}
+{"bus": "can0", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": "Init0", "J08_Door_S12": 29, "J08_Door_S2": -311.27, "J08_Door_S4": 1396124.6, "J08_Door_S7": 0.0, "J08_Door_S8": 18, "J08_Door_S9": "Error1"}, "t": 1700000473.572254}
+{"bus": "can1", "id": "04A5EBB0", "message": "J02_Motor", "signals": {"J02_Motor_S1": 66, "J02_Motor_S2": -111, "J02_Motor_S3": -0.3125, "J02_Motor_S5": 10}, "t": 1700000473.575189}
+{"bus": "can0", "id": "0C6C224B", "message": "J07_Door", "signals": {"J07_Door_S1": -34.5, "J07_Door_S12": -118, "J07_Door_S16": -327.65000000000003, "J07_Door_S2": 7.203824143936725e-24, "J07_Door_S3": -260.67, "J07_Door_S7": -327.67}, "t": 1700000473.576503}
+{"bus": "can1", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": -101646801.2, "J00_Battery_S4": -40.0}, "t": 1700000473.580787}
+{"bus": "can1", "id": "10FF21F5", "message": "J09_Battery", "signals": {"J09_Battery_S1": 288803720605, "J09_Battery_S12": 1, "J09_Battery_S15": -4, "J09_Battery_S20": "Run1", "J09_Battery_S36": -125, "J09_Battery_S46": "NotAvailable0", "J09_Battery_S5": 1}, "t": 1700000473.584796}
+{"bus": "can0", "id": "146C74B1", "message": "J07_Door", "signals": {"J07_Door_S1": -40.0, "J07_Door_S12": -122, "J07_Door_S16": -327.65000000000003, "J07_Door_S2": 3.836809845961458e-39, "J07_Door_S3": -294.16, "J07_Door_S7": -327.68}, "t": 1700000473.594266}
+{"bus": "can1", "id": "04FE811E", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 15, "J06_Motor_S2": 455.0, "J06_Motor_S3": 0}, "t": 1700000473.59818}
+{"bus": "can0", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": -89673579.60000001, "J00_Battery_S4": -39.5}, "t": 1700000473.602625}
+{"bus": "can0", "id": "18FE81D2", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 0, "J06_Motor_S2": 543.0, "J06_Motor_S3": -4}, "t": 1700000473.612252}
+{"bus": "can0", "id": "00F295BF", "message": "J05_Body", "signals": {"J05_Body_S1": 1574, "J05_Body_S13": -327.67, "J05_Body_S16": -327.67, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.009000000000000001, "J05_Body_S5": 354}, "t": 1700000473.617404}
+{"bus": "can0", "id": "14F85F76", "message": "J00_Battery", "signals": {"J00_Battery_S1": 18514500.400000002, "J00_Battery_S4": -39.5}, "t": 1700000473.626691}
+{"bus": "can0", "id": "14FF0F88", "message": "J08_Door", "signals": {"J08_Door_S1": -42.0, "J08_Door_S12": 22, "J08_Door_S2": -322.72, "J08_Door_S4": 1556196.3, "J08_Door_S7": 0.0, "J08_Door_S8": 50, "J08_Door_S9": "Run0"}, "t": 1700000473.627193}
+{"bus": "can0", "id": "186C911B", "message": "J07_Door", "signals": {"J07_Door_S1": -36.5, "J07_Door_S12": -125, "J07_Door_S16": -327.62, "J07_Door_S2": 2.5845016231318407e-13, "J07_Door_S3": -301.02, "J07_Door_S7": -327.65000000000003}, "t": 1700000473.628447}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -34.5, "J07_Door_S12": -125, "J07_Door_S16": -327.65000000000003, "J07_Door_S2": -2.9465928263418164e+23, "J07_Door_S3": -308.49, "J07_Door_S7": -327.65000000000003}, "t": 1700000473.645824}
+{"bus": "can0", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 8, "J04_HVAC_S5": -38.5}, "t": 1700000473.646751}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -39.0, "J08_Door_S12": 56, "J08_Door_S2": -296.01, "J08_Door_S4": 999058.3, "J08_Door_S7": 0.0, "J08_Door_S8": -82, "J08_Door_S9": "Error1"}, "t": 1700000473.653743}
+{"bus": "can1", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 15, "J06_Motor_S2": 92.0, "J06_Motor_S3": -6}, "t": 1700000473.655005}
+{"bus": "can1", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": -1501, "J05_Body_S13": -327.67, "J05_Body_S16": -327.67, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.005, "J05_Body_S5": 207}, "t": 1700000473.673943}
+{"bus": "can1", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": 298, "J02_Motor_S2": 52, "J02_Motor_S3": 1.03125, "J02_Motor_S5": -12}, "t": 1700000473.67529}
+{"bus": "can1", "id": "14FE8116", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 12, "J06_Motor_S2": 321.0, "J06_Motor_S3": 2}, "t": 1700000473.678925}
+{"bus": "can0", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": "Standby2"}, "t": 1700000473.686866}
+{"bus": "can0", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.097, "J03_Motor_S2": 17}, "t": 1700000473.700298}
+{"bus": "can1", "id": "1CF6B6F4", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.164, "J03_Motor_S2": -3}, "t": 1700000473.701111}
+{"bus": "can1", "id": "08F29582", "message": "J05_Body", "signals": {"J05_Body_S1": 2959, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.01, "J05_Body_S5": 394}, "t": 1700000473.709769}
+{"bus": "can1", "id": "0CF85FA4", "message": "J00_Battery", "signals": {"J00_Battery_S1": 81748479.60000001, "J00_Battery_S4": -40.0}, "t": 1700000473.712111}
+{"bus": "can0", "id": "18FF2160", "message": "J09_Battery", "signals": {"J09_Battery_S1": 446708404113, "J09_Battery_S12": 0, "J09_Battery_S15": "Fault0", "J09_Battery_S20": "Fault0", "J09_Battery_S36": -124, "J09_Battery_S46": "NotAvailable0", "J09_Battery_S5": 0}, "t": 1700000473.715774}
+{"bus": "can0", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": -3370, "J02_Motor_S2": -121, "J02_Motor_S3": 0.59375, "J02_Motor_S5": 14}, "t": 1700000473.722736}
+{"bus": "can1", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": -371797364.8, "J00_Battery_S4": -40.0}, "t": 1700000473.726571}
+{"bus": "can1", "id": "106C63F4", "message": "J07_Door", "signals": {"J07_Door_S1": "Run12", "J07_Door_S12": -119, "J07_Door_S16": -327.65000000000003, "J07_Door_S2": -2.4260577902168734e-07, "J07_Door_S3": -294.89, "J07_Door_S7": -327.68}, "t": 1700000473.731259}
+{"bus": "can1", "id": "00FE81E0", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 6, "J06_Motor_S2": 1060.0, "J06_Motor_S3": -8}, "t": 1700000473.731733}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": "On3"}, "t": 1700000473.73592}
+{"bus": "can0", "id": "146C19C3", "message": "J07_Door", "signals": {"J07_Door_S1": -35.5, "J07_Door_S12": -121, "J07_Door_S16": "Off7", "J07_Door_S2": 4320.2685546875, "J07_Door_S3": -299.32, "J07_Door_S7": -327.66}, "t": 1700000473.740606}
+{"bus": "can0", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": 3843, "J05_Body_S13": -327.68, "J05_Body_S16": -327.68, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.015, "J05_Body_S5": 86}, "t": 1700000473.749708}
+{"bus": "can1", "id": "08DAD653", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 0, "J04_HVAC_S5": -41.0}, "t": 1700000473.757138}
+{"bus": "can0", "id": "14FF0F54", "message": "J08_Door", "signals": {"J08_Door_S1": -40.5, "J08_Door_S12": 125, "J08_Door_S2": -319.1, "J08_Door_S4": 470148.2, "J08_Door_S7": 0.0, "J08_Door_S8": 88, "J08_Door_S9": "Error1"}, "t": 1700000473.764221}
+{"bus": "can1", "id": "08468DA4", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1", "J01_Steer_S2": "Standby2"}, "t": 1700000473.772883}
+{"bus": "can0", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S13": -327.67, "J05_Body_S16": -327.68, "J05_Body_S2": -0.03125, "J05_Body_S5": 238}, "t": 1700000473.775431}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 9, "J06_Motor_S2": 118.5, "J06_Motor_S3": -6}, "t": 1700000473.780325}
+{"bus": "can0", "id": "18F6B6EF", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.171, "J03_Motor_S2": 59}, "t": 1700000473.7833}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": "Init0"}, "t": 1700000473.785743}
+{"bus": "can0", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -42.0, "J08_Door_S12": 93, "J08_Door_S2": -323.89, "J08_Door_S4": 561972.2000000001, "J08_Door_S7": 0.1, "J08_Door_S8": 94, "J08_Door_S9": "Run0"}, "t": 1700000473.790849}
+{"bus": "can0", "id": "086C8F7E", "message": "J07_Door", "signals": {"J07_Door_S1": "Fault5", "J07_Door_S2": -1.6672040970515276e+29, "J07_Door_S3": -324.51}, "t": 1700000473.791719}
+{"bus": "can1", "id": "186C39F4", "message": "J07_Door", "signals": {"J07_Door_S1": -36.0, "J07_Door_S12": -124, "J07_Door_S16": -327.67, "J07_Door_S2": -1.3630888773550206e+21, "J07_Door_S3": -296.25, "J07_Door_S7": -327.67}, "t": 1700000473.793465}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": "Init0", "J08_Door_S12": 49, "J08_Door_S2": -327.26, "J08_Door_S4": 775305.4, "J08_Door_S7": 0.0, "J08_Door_S8": -96, "J08_Door_S9": "Run0"}, "t": 1700000473.796774}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -34.5, "J07_Door_S12": -125, "J07_Door_S16": "Off7", "J07_Door_S2": 2.533395621334305e-22, "J07_Door_S3": -247.69, "J07_Door_S7": -327.66}, "t": 1700000473.81358}
+{"bus": "can1", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": -35083312.0, "J00_Battery_S4": -40.0}, "t": 1700000473.822407}
+{"bus": "can0", "id": "14F6B6D9", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.211, "J03_Motor_S2": 42}, "t": 1700000473.823709}
+{"bus": "can0", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": 1486, "J05_Body_S13": -327.68, "J05_Body_S16": -327.68, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.012, "J05_Body_S5": 673}, "t": 1700000473.832016}
+{"bus": "can0", "id": "1C46C2AC", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4}, "t": 1700000473.837812}
+{"bus": "can0", "id": "04F85F19", "message": "J00_Battery", "signals": {"J00_Battery_S1": -44142397.2, "J00_Battery_S4": -39.5}, "t": 1700000473.837829}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -39.5, "J07_Door_S12": -119, "J07_Door_S16": -327.64, "J07_Door_S2": 9.327277021383762e+32, "J07_Door_S3": -278.13, "J07_Door_S7": -327.68}, "t": 1700000473.848682}
+{"bus": "can1", "id": "0C46DF7F", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": 0.001}, "t": 1700000473.851172}
+{"bus": "can1", "id": "14FE81BF", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 15, "J06_Motor_S2": 1511.5, "J06_Motor_S3": -6}, "t": 1700000473.86948}
+{"bus": "can1", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.031, "J03_Motor_S2": -39}, "t": 1700000473.874882}
+{"bus": "can0", "id": "084688BD", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": "On3"}, "t": 1700000473.879416}
+{"bus": "can1", "id": "10F85FBF", "message": "J00_Battery", "signals": {"J00_Battery_S1": 193005930.4, "J00_Battery_S4": -40.0}, "t": 1700000473.889001}
+{"bus": "can1", "id": "08FF0F77", "message": "J08_Door", "signals": {"J08_Door_S1": -39.5, "J08_Door_S12": 102, "J08_Door_S2": -294.31, "J08_Door_S4": 1265178.0, "J08_Door_S7": 0.0, "J08_Door_S8": -128, "J08_Door_S9": "Run0"}, "t": 1700000473.894816}
+{"bus": "can1", "id": "0C6CB48F", "message": "J07_Door", "signals": {"J07_Door_S1": "On15", "J07_Door_S12": -121, "J07_Door_S16": "Off7", "J07_Door_S2": -1.250065800757248e+16, "J07_Door_S3": -308.44, "J07_Door_S7": -327.67}, "t": 1700000473.898286}
+{"bus": "can0", "id": "04FF2170", "message": "J09_Battery", "signals": {"J09_Battery_S1": 528321034055, "J09_Battery_S12": 1, "J09_Battery_S15": -2, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": 0.1, "J09_Battery_S5": 0}, "t": 1700000473.899931}
+{"bus": "can0", "id": "14A577F0", "message": "J02_Motor", "signals": {"J02_Motor_S1": -3693, "J02_Motor_S2": 99, "J02_Motor_S3": -1.59375, "J02_Motor_S5": -14}, "t": 1700000473.900547}
+{"bus": "can0", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.248, "J03_Motor_S2": 23}, "t": 1700000473.905879}
+{"bus": "can1", "id": "10F85FF7", "message": "J00_Battery", "signals": {"J00_Battery_S1": 132539312.4, "J00_Battery_S4": -39.5}, "t": 1700000473.914361}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4, "J01_Steer_S2": "Init0"}, "t": 1700000473.921694}
+{"bus": "can1", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": 390562872.0, "J00_Battery_S4": -40.0}, "t": 1700000473.931131}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -37.0, "J07_Door_S12": -122, "J07_Door_S16": -327.63, "J07_Door_S2": -3.410228772035625e+18, "J07_Door_S3": -276.69, "J07_Door_S7": -327.67}, "t": 1700000473.939672}
+{"bus": "can0", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -39.0, "J08_Door_S12": 125, "J08_Door_S2": -314.71, "J08_Door_S4": 602453.6, "J08_Door_S7": 0.1, "J08_Door_S8": -68, "J08_Door_S9": "Run0"}, "t": 1700000473.947112}
+{"bus": "can1", "id": "006C41D5", "message": "J07_Door", "signals": {"J07_Door_S1": -39.0, "J07_Door_S12": -122, "J07_Door_S16": -327.62, "J07_Door_S2": -2.2485594175550523e-26, "J07_Door_S3": -290.52, "J07_Door_S7": -327.67}, "t": 1700000473.953219}
+{"bus": "can1", "id": "00F295CB", "message": "J05_Body", "signals": {"J05_Body_S1": -2171, "J05_Body_S13": -327.68, "J05_Body_S16": -327.68, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.002, "J05_Body_S5": 240}, "t": 1700000473.956243}
+{"bus": "can1", "id": "14F85F53", "message": "J00_Battery", "signals": {}, "t": 1700000473.966985}
+{"bus": "can1", "id": "18DA73E9", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 11, "J04_HVAC_S5": -40.0}, "t": 1700000473.973912}
+{"bus": "can0", "id": "04FF2199", "message": "J09_Battery", "signals": {"J09_Battery_S1": 445892759229, "J09_Battery_S12": 0, "J09_Battery_S15": 2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -125, "J09_Battery_S46": "NotAvailable0", "J09_Battery_S5": 1}, "t": 1700000473.974141}
+{"bus": "can1", "id": "0CF85F1A", "message": "J00_Battery", "signals": {"J00_Battery_S1": -397754654.8, "J00_Battery_S4": -40.0}, "t": 1700000473.982344}
+{"bus": "can1", "id": "00FF0FFE", "message": "J08_Door", "signals": {"J08_Door_S1": -39.5, "J08_Door_S12": 86, "J08_Door_S2": -310.73, "J08_Door_S4": 813307.1000000001, "J08_Door_S7": 0.1, "J08_Door_S8": 58, "J08_Door_S9": "Error1"}, "t": 1700000473.993335}
+{"bus": "can0", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": -644, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.015, "J05_Body_S5": 176}, "t": 1700000474.003409}
+{"bus": "can1", "id": "04FF2142", "message": "J09_Battery", "signals": {"J09_Battery_S1": 732295079097, "J09_Battery_S12": 1, "J09_Battery_S15": -4, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -124, "J09_Battery_S46": "NotAvailable0", "J09_Battery_S5": 1}, "t": 1700000474.006392}
+{"bus": "can0", "id": "0446015A", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4}, "t": 1700000474.01077}
+{"bus": "can0", "id": "1CFF0F12", "message": "J08_Door", "signals": {"J08_Door_S1": -42.0, "J08_Door_S12": 69, "J08_Door_S2": -315.39, "J08_Door_S4": 809113.4, "J08_Door_S7": 0.0, "J08_Door_S8": 102, "J08_Door_S9": "Error1"}, "t": 1700000474.011143}
+{"bus": "can1", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.233, "J03_Motor_S2": -29}, "t": 1700000474.019031}
+{"bus": "can1", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 682191048923, "J09_Battery_S12": 0, "J09_Battery_S15": -4, "J09_Battery_S20": "Run1", "J09_Battery_S36": -124, "J09_Battery_S46": "Init3", "J09_Battery_S5": 0}, "t": 1700000474.019497}
+{"bus": "can1", "id": "1C6C51CE", "message": "J07_Door", "signals": {"J07_Door_S3": -273.17}, "t": 1700000474.026708}
+{"bus": "can1", "id": "10A51212", "message": "J02_Motor", "signals": {"J02_Motor_S1": -662, "J02_Motor_S2": 82, "J02_Motor_S3": -0.375, "J02_Motor_S5": -4}, "t": 1700000474.033756}
+{"bus": "can1", "id": "18A50285", "message": "J02_Motor", "signals": {"J02_Motor_S1": 602, "J02_Motor_S2": -32, "J02_Motor_S3": -0.0625, "J02_Motor_S5": 4}, "t": 1700000474.046568}
+{"bus": "can1", "id": "14FF21BD", "message": "J09_Battery", "signals": {"J09_Battery_S1": 63001316606, "J09_Battery_S12": 1, "J09_Battery_S15": "Fault0", "J09_Battery_S20": "Run1", "J09_Battery_S36": -124, "J09_Battery_S46": "Init3", "J09_Battery_S5": 1}, "t": 1700000474.053422}
+{"bus": "can0", "id": "00FF0FC5", "message": "J08_Door", "signals": {"J08_Door_S1": -41.0, "J08_Door_S12": 96, "J08_Door_S2": -297.17, "J08_Door_S4": 1427456.9000000001, "J08_Door_S7": 0.1, "J08_Door_S8": -22, "J08_Door_S9": "Error1"}, "t": 1700000474.059467}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 10, "J06_Motor_S2": 1577.5, "J06_Motor_S3": -6}, "t": 1700000474.065}
+{"bus": "can1", "id": "10F295B7", "message": "J05_Body", "signals": {"J05_Body_S1": 3723, "J05_Body_S13": -327.67, "J05_Body_S16": -327.68, "J05_Body_S2": 0.0, "J05_Body_S20": 0.012, "J05_Body_S5": 284}, "t": 1700000474.067307}
+{"bus": "can0", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": -900, "J05_Body_S13": -327.67, "J05_Body_S16": -327.68, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.001, "J05_Body_S5": 7}, "t": 1700000474.072827}
+{"bus": "can1", "id": "1CFF2173", "message": "J09_Battery", "signals": {"J09_Battery_S1": 401658382282, "J09_Battery_S12": 1, "J09_Battery_S15": -4, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": "Error2", "J09_Battery_S5": 1}, "t": 1700000474.080201}
+{"bus": "can1", "id": "0CDA02DE", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 13, "J04_HVAC_S1": 549.5, "J04_HVAC_S5": -40.0}, "t": 1700000474.082719}
+{"bus": "can1", "id": "1CFF21F0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 221905330775, "J09_Battery_S12": 0, "J09_Battery_S15": "Fault0", "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": "Error2", "J09_Battery_S5": 0}, "t": 1700000474.090142}
+{"bus": "can1", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": 22523804.8, "J00_Battery_S4": -40.0}, "t": 1700000474.100645}
+{"bus": "can1", "id": "1CDAD701", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 2, "J04_HVAC_S5": -42.0}, "t": 1700000474.105088}
+{"bus": "can0", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4, "J01_Steer_S2": "Init0"}, "t": 1700000474.106677}
+{"bus": "can0", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 5, "J04_HVAC_S5": -39.5}, "t": 1700000474.114342}
+{"bus": "can0", "id": "08FF217A", "message": "J09_Battery", "signals": {"J09_Battery_S1": 504111939210, "J09_Battery_S12": 1, "J09_Battery_S15": 2, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": 0.1, "J09_Battery_S5": 0}, "t": 1700000474.123319}
+{"bus": "can1", "id": "18A554EA", "message": "J02_Motor", "signals": {"J02_Motor_S1": -2854, "J02_Motor_S2": -18, "J02_Motor_S3": -0.25, "J02_Motor_S5": 10}, "t": 1700000474.131843}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {}, "t": 1700000474.134341}
+{"bus": "can0", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": 406131184.40000004, "J00_Battery_S4": -40.0}, "t": 1700000474.138142}
+{"bus": "can0", "id": "18464D2D", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4, "J01_Steer_S2": "Standby2"}, "t": 1700000474.139294}
+{"bus": "can0", "id": "14F29557", "message": "J05_Body", "signals": {"J05_Body_S1": -2607, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": -0.03125, "J05_Body_S20": 0.015, "J05_Body_S5": 197}, "t": 1700000474.144296}
+{"bus": "can0", "id": "14F85FD4", "message": "J00_Battery", "signals": {"J00_Battery_S1": -25728106.8, "J00_Battery_S4": -40.0}, "t": 1700000474.155778}
+{"bus": "can1", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": 1781, "J02_Motor_S2": 32, "J02_Motor_S3": 1.25, "J02_Motor_S5": -16}, "t": 1700000474.162009}
+{"bus": "can0", "id": "0CFF0F31", "message": "J08_Door", "signals": {"J08_Door_S1": "Init0", "J08_Door_S4": 1610042.0}, "t": 1700000474.163134}
+{"bus": "can1", "id": "0CFF0FF2", "message": "J08_Door", "signals": {"J08_Door_S1": -39.5, "J08_Door_S12": 7, "J08_Door_S2": -295.08, "J08_Door_S4": 653764.8, "J08_Door_S7": 0.1, "J08_Door_S8": 24, "J08_Door_S9": "Run0"}, "t": 1700000474.172051}
+{"bus": "can1", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": -716, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": -0.03125, "J05_Body_S20": 0.0, "J05_Body_S5": 645}, "t": 1700000474.184485}
+{"bus": "can1", "id": "0CA50695", "message": "J02_Motor", "signals": {"J02_Motor_S1": -2166, "J02_Motor_S2": -93, "J02_Motor_S3": 1.25, "J02_Motor_S5": 10}, "t": 1700000474.186179}
+{"bus": "can0", "id": "14FE81DF", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 1}, "t": 1700000474.193626}
+{"bus": "can1", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 15, "J06_Motor_S2": -36.5, "J06_Motor_S3": 4}, "t": 1700000474.197807}
+{"bus": "can1", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 8, "J04_HVAC_S5": -39.0}, "t": 1700000474.202646}
+{"bus": "can0", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "Init0"}, "t": 1700000474.204825}
+{"bus": "can1", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": 366076090.8, "J00_Battery_S4": -39.5}, "t": 1700000474.210036}
+{"bus": "can0", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -34.5, "J07_Door_S12": -125, "J07_Door_S16": -327.67, "J07_Door_S2": 1.729651967112564e+19, "J07_Door_S3": -295.76, "J07_Door_S7": -327.67}, "t": 1700000474.211315}
+{"bus": "can1", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 1021426337412, "J09_Battery_S12": 0, "J09_Battery_S15": 2, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -124, "J09_Battery_S46": "Error2", "J09_Battery_S5": 0}, "t": 1700000474.217478}
+{"bus": "can0", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": -129, "J02_Motor_S2": 104, "J02_Motor_S3": -1.15625, "J02_Motor_S5": -4}, "t": 1700000474.21967}
+{"bus": "can1", "id": "14FF2167", "message": "J09_Battery", "signals": {"J09_Battery_S1": 346257154735, "J09_Battery_S12": 1, "J09_Battery_S15": -4, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -124, "J09_Battery_S46": "Error2", "J09_Battery_S5": 1}, "t": 1700000474.220078}
+{"bus": "can0", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": 141007488.0, "J00_Battery_S4": -40.0}, "t": 1700000474.220626}
+{"bus": "can0", "id": "1846044F", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "Init0"}, "t": 1700000474.221031}
+{"bus": "can0", "id": "0846A92E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4, "J01_Steer_S2": 0.001}, "t": 1700000474.227942}
+{"bus": "can0", "id": "10A5D031", "message": "J02_Motor", "signals": {}, "t": 1700000474.239802}
+{"bus": "can1", "id": "18DA31A7", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 8, "J04_HVAC_S5": -38.5}, "t": 1700000474.24811}
+{"bus": "can0", "id": "0C6CF109", "message": "J07_Door", "signals": {"J07_Door_S1": "Run12", "J07_Door_S12": -120, "J07_Door_S16": "Off7", "J07_Door_S2": 117760.1875, "J07_Door_S3": -252.4, "J07_Door_S7": -327.65000000000003}, "t": 1700000474.24812}
+{"bus": "can0", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": 265786777.60000002, "J00_Battery_S4": -40.0}, "t": 1700000474.253742}
+{"bus": "can1", "id": "08FE8127", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 11, "J06_Motor_S2": 1022.0, "J06_Motor_S3": -8}, "t": 1700000474.255891}
+{"bus": "can1", "id": "14F295E3", "message": "J05_Body", "signals": {"J05_Body_S1": -199, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.014, "J05_Body_S5": 418}, "t": 1700000474.266149}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -40.5, "J08_Door_S12": 18, "J08_Door_S2": -300.07, "J08_Door_S4": 243108.5, "J08_Door_S7": 0.1, "J08_Door_S8": -114, "J08_Door_S9": "Run0"}, "t": 1700000474.2711}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -40.5, "J08_Door_S12": 0, "J08_Door_S2": -307.91, "J08_Door_S4": 1280013.9000000001, "J08_Door_S7": 0.0, "J08_Door_S8": -14, "J08_Door_S9": "Error1"}, "t": 1700000474.281048}
+{"bus": "can0", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": 3967, "J02_Motor_S2": -79, "J02_Motor_S3": -0.34375, "J02_Motor_S5": 6}, "t": 1700000474.281126}
+{"bus": "can0", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 788520756495, "J09_Battery_S12": 0, "J09_Battery_S15": -4, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -124, "J09_Battery_S46": "Init3", "J09_Battery_S5": 1}, "t": 1700000474.288522}
+{"bus": "can0", "id": "0CF85F4E", "message": "J00_Battery", "signals": {"J00_Battery_S1": -295838456.0, "J00_Battery_S4": -39.5}, "t": 1700000474.296011}
+{"bus": "can1", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": -532, "J02_Motor_S2": -66, "J02_Motor_S3": 0.46875, "J02_Motor_S5": 8}, "t": 1700000474.306659}
+{"bus": "can0", "id": "006C3256", "message": "J07_Door", "signals": {"J07_Door_S1": -36.0, "J07_Door_S12": -120, "J07_Door_S16": -327.67, "J07_Door_S2": 32845720453120.0, "J07_Door_S3": -292.99, "J07_Door_S7": -327.65000000000003}, "t": 1700000474.320597}
+{"bus": "can1", "id": "08464FF7", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1", "J01_Steer_S2": 0.001}, "t": 1700000474.330121}
+{"bus": "can1", "id": "18F85FD6", "message": "J00_Battery", "signals": {"J00_Battery_S1": 330468134.8, "J00_Battery_S4": -39.5}, "t": 1700000474.335914}
+{"bus": "can0", "id": "04FF2155", "message": "J09_Battery", "signals": {"J09_Battery_S1": 749980394377, "J09_Battery_S12": 1, "J09_Battery_S15": -4, "J09_Battery_S20": "Run1", "J09_Battery_S36": -124, "J09_Battery_S46": 0.1, "J09_Battery_S5": 1}, "t": 1700000474.338456}
+{"bus": "can1", "id": "14F6B6B5", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.183, "J03_Motor_S2": 5}, "t": 1700000474.340717}
+{"bus": "can1", "id": "1CA50E24", "message": "J02_Motor", "signals": {"J02_Motor_S1": -627, "J02_Motor_S3": -1.96875, "J02_Motor_S5": 10}, "t": 1700000474.34388}
+{"bus": "can0", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.032, "J03_Motor_S2": 58}, "t": 1700000474.344585}
+{"bus": "can0", "id": "14F6B62D", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.015, "J03_Motor_S2": -29}, "t": 1700000474.347298}
+{"bus": "can1", "id": "08F85F66", "message": "J00_Battery", "signals": {"J00_Battery_S1": -15741596.0, "J00_Battery_S4": -39.5}, "t": 1700000474.347851}
+{"bus": "can1", "id": "1CFF0F73", "message": "J08_Door", "signals": {"J08_Door_S1": -40.5, "J08_Door_S12": 91, "J08_Door_S2": -296.12, "J08_Door_S4": 161566.80000000002, "J08_Door_S7": 0.0, "J08_Door_S8": -14, "J08_Door_S9": "Error1"}, "t": 1700000474.361164}
+{"bus": "can1", "id": "0CFF0F28", "message": "J08_Door", "signals": {"J08_Door_S1": -38.5, "J08_Door_S12": 79, "J08_Door_S2": -324.06, "J08_Door_S4": 980909.3, "J08_Door_S7": 0.1, "J08_Door_S8": 122, "J08_Door_S9": "Error1"}, "t": 1700000474.369814}
+{"bus": "can1", "id": "086C32D7", "message": "J07_Door", "signals": {"J07_Door_S1": -36.5, "J07_Door_S12": -123, "J07_Door_S16": -327.62, "J07_Door_S2": -13797126307840.0, "J07_Door_S3": -268.65, "J07_Door_S7": -327.67}, "t": 1700000474.371369}
+{"bus": "can0", "id": "04FF2133", "message": "J09_Battery", "signals": {"J09_Battery_S1": 703181973703, "J09_Battery_S12": 0, "J09_Battery_S15": "Fault0", "J09_Battery_S20": "Run1", "J09_Battery_S36": -125, "J09_Battery_S46": "NotAvailable0", "J09_Battery_S5": 1}, "t": 1700000474.371806}
+{"bus": "can1", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": -3555, "J05_Body_S13": -327.67, "J05_Body_S16": -327.67, "J05_Body_S2": -0.03125, "J05_Body_S20": 0.0, "J05_Body_S5": 271}, "t": 1700000474.372354}
+{"bus": "can1", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 15, "J04_HVAC_S4": 2.0, "J04_HVAC_S5": -38.5, "J04_HVAC_S6": 62.71875}, "t": 1700000474.386497}
+{"bus": "can0", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": -2680, "J05_Body_S13": -327.68, "J05_Body_S16": -327.68, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.005, "J05_Body_S5": 43}, "t": 1700000474.396656}
+{"bus": "can1", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.068, "J03_Motor_S2": -38}, "t": 1700000474.403102}
+{"bus": "can1", "id": "04F85F4E", "message": "J00_Battery", "signals": {"J00_Battery_S1": -20835674.8, "J00_Battery_S4": -40.0}, "t": 1700000474.408611}
+{"bus": "can1", "id": "18DA0303", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 6, "J04_HVAC_S5": -40.5}, "t": 1700000474.411015}
+{"bus": "can0", "id": "04A56E1A", "message": "J02_Motor", "signals": {"J02_Motor_S1": 1412, "J02_Motor_S2": 105, "J02_Motor_S3": 1.21875, "J02_Motor_S5": 6}, "t": 1700000474.415763}
+{"bus": "can0", "id": "0CFF0F27", "message": "J08_Door", "signals": {"J08_Door_S1": -39.0, "J08_Door_S12": 94, "J08_Door_S2": -319.65000000000003, "J08_Door_S4": 162572.30000000002, "J08_Door_S7": 0.0, "J08_Door_S8": -22, "J08_Door_S9": "Error1"}, "t": 1700000474.423113}
+{"bus": "can0", "id": "1CA593CD", "message": "J02_Motor", "signals": {"J02_Motor_S1": 218, "J02_Motor_S2": -113, "J02_Motor_S3": -0.75, "J02_Motor_S5": -8}, "t": 1700000474.432363}
+{"bus": "can0", "id": "1C6C505B", "message": "J07_Door", "signals": {"J07_Door_S1": -38.5, "J07_Door_S12": -120, "J07_Door_S16": -327.64, "J07_Door_S2": -1196011.375, "J07_Door_S3": -264.25, "J07_Door_S7": -327.68}, "t": 1700000474.434233}
+{"bus": "can0", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -39.0, "J08_Door_S12": 41, "J08_Door_S2": -296.43, "J08_Door_S4": 460404.9, "J08_Door_S7": 0.1, "J08_Door_S8": 8, "J08_Door_S9": "Error1"}, "t": 1700000474.434326}
+{"bus": "can0", "id": "08F295E4", "message": "J05_Body", "signals": {"J05_Body_S1": 1717, "J05_Body_S13": -327.67, "J05_Body_S16": -327.68, "J05_Body_S2": -0.03125, "J05_Body_S20": 0.008, "J05_Body_S5": 796}, "t": 1700000474.43869}
+{"bus": "can1", "id": "0CFF214F", "message": "J09_Battery", "signals": {"J09_Battery_S1": 966051576059, "J09_Battery_S12": 0, "J09_Battery_S15": 2, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": "Error2", "J09_Battery_S5": 1}, "t": 1700000474.445338}
+{"bus": "can0", "id": "10FF21B2", "message": "J09_Battery", "signals": {"J09_Battery_S1": 807419680618, "J09_Battery_S12": 0, "J09_Battery_S15": -2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -125, "J09_Battery_S46": "Init3", "J09_Battery_S5": 1}, "t": 1700000474.450404}
+{"bus": "can0", "id": "14FF0FA3", "message": "J08_Door", "signals": {"J08_Door_S1": "Init0", "J08_Door_S12": 43, "J08_Door_S2": -312.95, "J08_Door_S4": 1021240.0, "J08_Door_S7": 0.1, "J08_Door_S8": 20, "J08_Door_S9": "Error1"}, "t": 1700000474.45958}
+{"bus": "can0", "id": "18DA5803", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 4, "J04_HVAC_S5": -41.0}, "t": 1700000474.467572}
+{"bus": "can1", "id": "1CFE8108", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 15, "J06_Motor_S3": -6}, "t": 1700000474.470346}
+{"bus": "can1", "id": "14FF21B5", "message": "J09_Battery", "signals": {"J09_Battery_S1": 962311034277, "J09_Battery_S12": 1, "J09_Battery_S15": -2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -125, "J09_Battery_S46": "Init3", "J09_Battery_S5": 0}, "t": 1700000474.477056}
+{"bus": "can0", "id": "14F85F62", "message": "J00_Battery", "signals": {"J00_Battery_S1": 235225522.8, "J00_Battery_S4": -40.0}, "t": 1700000474.480383}
+{"bus": "can1", "id": "086CC125", "message": "J07_Door", "signals": {"J07_Door_S1": -36.0, "J07_Door_S12": -123, "J07_Door_S16": -327.65000000000003, "J07_Door_S2": -1.467734591642511e-07, "J07_Door_S3": -317.24, "J07_Door_S7": -327.66}, "t": 1700000474.488828}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 9, "J06_Motor_S2": 556.0, "J06_Motor_S3": 4}, "t": 1700000474.494383}
+{"bus": "can0", "id": "14DAB05D", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 11, "J04_HVAC_S5": -40.0}, "t": 1700000474.508496}
+{"bus": "can0", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -33.5, "J07_Door_S12": -119, "J07_Door_S16": -327.62, "J07_Door_S2": 1189833867264.0, "J07_Door_S3": -294.66, "J07_Door_S7": -327.66}, "t": 1700000474.515225}
+{"bus": "can0", "id": "10DA894A", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 6, "J04_HVAC_S5": -41.0}, "t": 1700000474.520451}
+{"bus": "can1", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.085, "J03_Motor_S2": 49}, "t": 1700000474.528737}
+{"bus": "can0", "id": "08F295B8", "message": "J05_Body", "signals": {"J05_Body_S13": -327.68, "J05_Body_S2": -0.03125}, "t": 1700000474.536022}
+{"bus": "can1", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 5, "J06_Motor_S2": 1015.0, "J06_Motor_S3": 2}, "t": 1700000474.539505}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -37.0, "J07_Door_S12": -121, "J07_Door_S16": -327.67, "J07_Door_S2": 1.6770066246969747e+20, "J07_Door_S3": -260.22, "J07_Door_S7": -327.68}, "t": 1700000474.543062}
+{"bus": "can0", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -33.5, "J07_Door_S12": -123, "J07_Door_S16": "Off7", "J07_Door_S2": 1.8497729260553558e-22, "J07_Door_S3": -262.02, "J07_Door_S7": -327.65000000000003}, "t": 1700000474.551383}
+{"bus": "can0", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 12, "J04_HVAC_S5": -38.5}, "t": 1700000474.559152}
+{"bus": "can0", "id": "1CFE81C2", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 5, "J06_Motor_S2": 1076.5, "J06_Motor_S3": -2}, "t": 1700000474.582403}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 5, "J06_Motor_S2": 1462.0, "J06_Motor_S3": -2}, "t": 1700000474.588361}
+{"bus": "can0", "id": "10DA3D2F", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 4, "J04_HVAC_S5": -40.0}, "t": 1700000474.597458}
+{"bus": "can0", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": 1203, "J05_Body_S13": -327.67, "J05_Body_S16": -327.68, "J05_Body_S2": 0.0, "J05_Body_S20": 0.005, "J05_Body_S5": 634}, "t": 1700000474.598221}
+{"bus": "can0", "id": "0CA54DB1", "message": "J02_Motor", "signals": {"J02_Motor_S1": -2566, "J02_Motor_S2": 45, "J02_Motor_S3": 0.28125, "J02_Motor_S5": 12}, "t": 1700000474.602215}
+{"bus": "can0", "id": "0CF29515", "message": "J05_Body", "signals": {"J05_Body_S1": 2661, "J05_Body_S13": -327.68, "J05_Body_S16": -327.68, "J05_Body_S2": 0.0, "J05_Body_S20": 0.008, "J05_Body_S5": 849}, "t": 1700000474.604355}
+{"bus": "can0", "id": "18FE8155", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 15, "J06_Motor_S2": 1680.0, "J06_Motor_S3": 2}, "t": 1700000474.609866}
+{"bus": "can1", "id": "0CFF0F9A", "message": "J08_Door", "signals": {"J08_Door_S1": "Init0", "J08_Door_S12": 82, "J08_Door_S2": -325.1, "J08_Door_S4": 1449275.2000000002, "J08_Door_S7": 0.1, "J08_Door_S8": -30, "J08_Door_S9": "Run0"}, "t": 1700000474.619128}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -41.5, "J08_Door_S12": 48, "J08_Door_S2": -306.53000000000003, "J08_Door_S4": 1630867.6, "J08_Door_S7": 0.0, "J08_Door_S8": -42, "J08_Door_S9": "Run0"}, "t": 1700000474.624356}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "On3"}, "t": 1700000474.625046}
+{"bus": "can0", "id": "10FF0FDE", "message": "J08_Door", "signals": {"J08_Door_S1": "Init0", "J08_Door_S12": 79, "J08_Door_S2": -305.38, "J08_Door_S4": 318602.80000000005, "J08_Door_S7": 0.0, "J08_Door_S8": -54, "J08_Door_S9": "Run0"}, "t": 1700000474.626916}
+{"bus": "can0", "id": "1846AF4C", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "Init0"}, "t": 1700000474.632918}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 4, "J06_Motor_S1": 212, "J06_Motor_S2": 1815.5, "J06_Motor_S3": 0}, "t": 1700000474.642333}
+{"bus": "can0", "id": "10468E1B", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1", "J01_Steer_S2": 0.001}, "t": 1700000474.648227}
+{"bus": "can0", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": 0.001}, "t": 1700000474.65308}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": 0.001}, "t": 1700000474.661337}
+{"bus": "can0", "id": "0CFE815B", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 6, "J06_Motor_S2": 1575.5, "J06_Motor_S3": 6}, "t": 1700000474.666033}
+{"bus": "can1", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": -1457, "J02_Motor_S2": 14, "J02_Motor_S3": 1.84375, "J02_Motor_S5": 12}, "t": 1700000474.671952}
+{"bus": "can0", "id": "1CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 13, "J06_Motor_S2": 544.5, "J06_Motor_S3": -2}, "t": 1700000474.676042}
+{"bus": "can0", "id": "14F29588", "message": "J05_Body", "signals": {"J05_Body_S1": 3253, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.014, "J05_Body_S5": 350}, "t": 1700000474.683537}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": "Standby2"}, "t": 1700000474.687174}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -42.0, "J08_Door_S12": 13, "J08_Door_S2": -301.87, "J08_Door_S4": 868262.3, "J08_Door_S7": 0.0, "J08_Door_S8": -120, "J08_Door_S9": "Error1"}, "t": 1700000474.70424}
+{"bus": "can1", "id": "08DA685B", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 6, "J04_HVAC_S5": -41.5}, "t": 1700000474.705076}
+{"bus": "can1", "id": "00FE8195", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 1, "J06_Motor_S2": 894.0, "J06_Motor_S3": 2}, "t": 1700000474.717335}
+{"bus": "can1", "id": "04F6B6E3", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.202, "J03_Motor_S2": -4}, "t": 1700000474.718468}
+{"bus": "can0", "id": "1CDA854F", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 1, "J04_HVAC_S5": -41.5}, "t": 1700000474.725817}
+{"bus": "can0", "id": "0C46CE94", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4, "J01_Steer_S2": 0.001}, "t": 1700000474.729331}
+{"bus": "can1", "id": "04FF0F73", "message": "J08_Door", "signals": {"J08_Door_S1": -41.5, "J08_Door_S12": 13, "J08_Door_S2": -293.33, "J08_Door_S4": 1097125.6, "J08_Door_S7": 0.1, "J08_Door_S8": 120, "J08_Door_S9": "Run0"}, "t": 1700000474.73679}
+{"bus": "can0", "id": "08F6B668", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.107, "J03_Motor_S2": 26}, "t": 1700000474.740296}
+{"bus": "can0", "id": "04FE81DA", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 15, "J06_Motor_S2": 1994.5, "J06_Motor_S3": 0}, "t": 1700000474.746698}
+{"bus": "can1", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": 33867796.4, "J00_Battery_S4": -39.5}, "t": 1700000474.751951}
+{"bus": "can0", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8}, "t": 1700000474.764899}
+{"bus": "can1", "id": "10F6B641", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.252, "J03_Motor_S2": 42}, "t": 1700000474.774132}
+{"bus": "can1", "id": "1C6C9ED6", "message": "J07_Door", "signals": {"J07_Door_S1": -37.0, "J07_Door_S12": -121, "J07_Door_S16": -327.65000000000003, "J07_Door_S2": 2.465497392923019e-24, "J07_Door_S3": -288.54, "J07_Door_S7": -327.67}, "t": 1700000474.781847}
+{"bus": "can0", "id": "10FE8177", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 8, "J06_Motor_S2": 1606.0, "J06_Motor_S3": -2}, "t": 1700000474.790077}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -42.0, "J08_Door_S12": 21, "J08_Door_S2": -299.57, "J08_Door_S4": 1091307.8, "J08_Door_S7": 0.1, "J08_Door_S8": 0, "J08_Door_S9": "Error1"}, "t": 1700000474.791808}
+{"bus": "can1", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": 107096786.0, "J00_Battery_S4": -40.0}, "t": 1700000474.793433}
+{"bus": "can0", "id": "1CF295FC", "message": "J05_Body", "signals": {"J05_Body_S1": -4128, "J05_Body_S13": -327.68, "J05_Body_S16": -327.68, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.013000000000000001, "J05_Body_S5": 49}, "t": 1700000474.796413}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 0, "J06_Motor_S2": 1830.0, "J06_Motor_S3": -2}, "t": 1700000474.801838}
+{"bus": "can0", "id": "0C46E4BA", "message": "J01_Steer", "signals": {}, "t": 1700000474.802383}
+{"bus": "can1", "id": "18F6B641", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.001, "J03_Motor_S2": -35}, "t": 1700000474.806922}
+{"bus": "can0", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": -186337153.20000002, "J00_Battery_S4": -39.5}, "t": 1700000474.809327}
+{"bus": "can1", "id": "00FF0F7D", "message": "J08_Door", "signals": {"J08_Door_S1": -39.5, "J08_Door_S12": 11, "J08_Door_S2": -305.56, "J08_Door_S4": 495337.2, "J08_Door_S7": 0.0, "J08_Door_S8": -88, "J08_Door_S9": "Error1"}, "t": 1700000474.812415}
+{"bus": "can1", "id": "08F2951E", "message": "J05_Body", "signals": {"J05_Body_S1": 1786, "J05_Body_S13": -327.68, "J05_Body_S16": -327.68, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.01, "J05_Body_S5": 30}, "t": 1700000474.814792}
+{"bus": "can0", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 1054670703431, "J09_Battery_S12": 1, "J09_Battery_S15": -2, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -124, "J09_Battery_S46": "NotAvailable0", "J09_Battery_S5": 1}, "t": 1700000474.817632}
+{"bus": "can1", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.023, "J03_Motor_S2": 1}, "t": 1700000474.821448}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -41.5, "J08_Door_S12": 57, "J08_Door_S2": -311.31, "J08_Door_S4": 1390774.4000000001, "J08_Door_S7": 0.1, "J08_Door_S8": 126, "J08_Door_S9": "Run0"}, "t": 1700000474.825357}
+{"bus": "can1", "id": "04A587C7", "message": "J02_Motor", "signals": {"J02_Motor_S1": -3314, "J02_Motor_S2": -15, "J02_Motor_S3": -0.40625, "J02_Motor_S5": -10}, "t": 1700000474.833014}
+{"bus": "can0", "id": "00A50C81", "message": "J02_Motor", "signals": {"J02_Motor_S1": -181, "J02_Motor_S2": 82, "J02_Motor_S3": -0.46875, "J02_Motor_S5": 10}, "t": 1700000474.842798}
+{"bus": "can1", "id": "04FF218F", "message": "J09_Battery", "signals": {"J09_Battery_S1": 280080816205, "J09_Battery_S12": 0, "J09_Battery_S15": 2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -125, "J09_Battery_S46": "NotAvailable0", "J09_Battery_S5": 0}, "t": 1700000474.847797}
+{"bus": "can1", "id": "1CDA2EFD", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 12, "J04_HVAC_S5": -42.0}, "t": 1700000474.855695}
+{"bus": "can0", "id": "08DA9A6D", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 6, "J04_HVAC_S5": -39.0}, "t": 1700000474.86873}
+{"bus": "can0", "id": "10DA6AEF", "message": "J04_HVAC", "signals": {"J04_HVAC_S5": -41.5}, "t": 1700000474.878269}
+{"bus": "can0", "id": "1CF6B65C", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.005, "J03_Motor_S2": 58}, "t": 1700000474.87936}
+{"bus": "can1", "id": "0CA59537", "message": "J02_Motor", "signals": {"J02_Motor_S1": -1461, "J02_Motor_S2": -50, "J02_Motor_S3": -1.8125, "J02_Motor_S5": -10}, "t": 1700000474.883164}
+{"bus": "can0", "id": "10DA8D47", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 5, "J04_HVAC_S5": -39.5}, "t": 1700000474.893162}
+{"bus": "can1", "id": "08FF210E", "message": "J09_Battery", "signals": {"J09_Battery_S1": 680724547118, "J09_Battery_S12": 0, "J09_Battery_S15": 2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -124, "J09_Battery_S46": "Error2", "J09_Battery_S5": 0}, "t": 1700000474.896927}
+{"bus": "can0", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 15, "J04_HVAC_S4": 2.8000000000000003, "J04_HVAC_S5": -41.5, "J04_HVAC_S6": 185.1875}, "t": 1700000474.899952}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -36.0, "J07_Door_S12": -123, "J07_Door_S16": "Off2", "J07_Door_S2": -8.158517601486606e-30, "J07_Door_S3": -277.38, "J07_Door_S7": -327.65000000000003}, "t": 1700000474.902954}
+{"bus": "can0", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": "Init0", "J08_Door_S4": 824951.8}, "t": 1700000474.906052}
+{"bus": "can0", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": 772, "J02_Motor_S2": 18, "J02_Motor_S3": 0.34375, "J02_Motor_S5": 0}, "t": 1700000474.920696}
+{"bus": "can1", "id": "00FE8115", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 3, "J06_Motor_S2": 134.0, "J06_Motor_S3": -6}, "t": 1700000474.924211}
+{"bus": "can1", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": 147, "J02_Motor_S2": 49, "J02_Motor_S3": 1.875, "J02_Motor_S5": 12}, "t": 1700000474.927394}
+{"bus": "can0", "id": "0CFE8146", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 15, "J06_Motor_S2": 1586.0, "J06_Motor_S3": 4}, "t": 1700000474.933712}
+{"bus": "can0", "id": "0CF6B66F", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.199, "J03_Motor_S2": -6}, "t": 1700000474.938634}
+{"bus": "can0", "id": "0C6C4893", "message": "J07_Door", "signals": {"J07_Door_S1": "On15", "J07_Door_S12": -118, "J07_Door_S16": -327.64, "J07_Door_S2": -1.4525761619333095e+22, "J07_Door_S3": -304.72, "J07_Door_S7": -327.67}, "t": 1700000474.947149}
+{"bus": "can0", "id": "0C46D9E0", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4, "J01_Steer_S2": "Standby2"}, "t": 1700000474.953034}
+{"bus": "can1", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.148, "J03_Motor_S2": 25}, "t": 1700000474.955661}
+{"bus": "can0", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -36.0, "J07_Door_S12": -120, "J07_Door_S16": -327.65000000000003, "J07_Door_S2": -8.939954332376487e-10, "J07_Door_S3": -254.28, "J07_Door_S7": -327.68}, "t": 1700000474.961728}
+{"bus": "can0", "id": "044698B7", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "On3"}, "t": 1700000474.971602}
+{"bus": "can1", "id": "10DA1649", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 2, "J04_HVAC_S5": -42.0}, "t": 1700000474.97539}
+{"bus": "can1", "id": "04A5A143", "message": "J02_Motor", "signals": {}, "t": 1700000474.981751}
+{"bus": "can1", "id": "0CFF0FC3", "message": "J08_Door", "signals": {"J08_Door_S1": -42.0, "J08_Door_S12": 67, "J08_Door_S2": -316.94, "J08_Door_S4": 285587.2, "J08_Door_S7": 0.1, "J08_Door_S8": -20, "J08_Door_S9": "Error1"}, "t": 1700000474.983653}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -36.5, "J07_Door_S12": -123, "J07_Door_S16": -327.64, "J07_Door_S2": -30532354179072.0, "J07_Door_S3": -270.66, "J07_Door_S7": -327.66}, "t": 1700000474.986518}
+{"bus": "can1", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": 48404272.400000006, "J00_Battery_S4": -40.0}, "t": 1700000474.991341}
+{"bus": "can0", "id": "00A5DC0D", "message": "J02_Motor", "signals": {"J02_Motor_S1": -3445, "J02_Motor_S2": 101, "J02_Motor_S3": 0.5625, "J02_Motor_S5": -2}, "t": 1700000474.994607}
+{"bus": "can0", "id": "04FF21FE", "message": "J09_Battery", "signals": {"J09_Battery_S1": 202006508791, "J09_Battery_S12": 1, "J09_Battery_S15": "Fault0", "J09_Battery_S20": "Run1", "J09_Battery_S36": -124, "J09_Battery_S46": "Error2", "J09_Battery_S5": 1}, "t": 1700000475.002115}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": "On3"}, "t": 1700000475.009015}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4, "J01_Steer_S2": "On3"}, "t": 1700000475.01361}
+{"bus": "can1", "id": "10A50424", "message": "J02_Motor", "signals": {"J02_Motor_S1": 3906, "J02_Motor_S2": 28, "J02_Motor_S3": -0.65625, "J02_Motor_S5": 0}, "t": 1700000475.017205}
+{"bus": "can1", "id": "18F6B6F9", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.054, "J03_Motor_S2": 58}, "t": 1700000475.026846}
+{"bus": "can1", "id": "046C4E98", "message": "J07_Door", "signals": {"J07_Door_S1": -40.0, "J07_Door_S12": -124, "J07_Door_S16": "Off2", "J07_Door_S2": -1.6761137689153946e+35, "J07_Door_S3": -304.99, "J07_Door_S7": -327.68}, "t": 1700000475.034886}
+{"bus": "can1", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": -1511, "J02_Motor_S2": -33, "J02_Motor_S3": 0.5, "J02_Motor_S5": 4}, "t": 1700000475.037193}
+{"bus": "can1", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": 2608, "J05_Body_S13": -327.68, "J05_Body_S16": -327.68, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.011, "J05_Body_S5": 322}, "t": 1700000475.039623}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 11, "J06_Motor_S2": 639.5, "J06_Motor_S3": -8}, "t": 1700000475.044683}
+{"bus": "can0", "id": "1CF85F9C", "message": "J00_Battery", "signals": {"J00_Battery_S1": 54389973.6, "J00_Battery_S4": -40.0}, "t": 1700000475.052798}
+{"bus": "can1", "id": "1CF6B66A", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.225, "J03_Motor_S2": -17}, "t": 1700000475.06265}
+{"bus": "can1", "id": "00A55319", "message": "J02_Motor", "signals": {"J02_Motor_S1": -4011, "J02_Motor_S2": 1, "J02_Motor_S3": -1.34375, "J02_Motor_S5": -4}, "t": 1700000475.072016}
+{"bus": "can1", "id": "08F85F6E", "message": "J00_Battery", "signals": {"J00_Battery_S1": 116412529.60000001, "J00_Battery_S4": -40.0}, "t": 1700000475.079706}
+{"bus": "can0", "id": "04F85F0E", "message": "J00_Battery", "signals": {"J00_Battery_S1": 76908313.2, "J00_Battery_S4": -39.5}, "t": 1700000475.082114}
+{"bus": "can0", "id": "08FE81D2", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 1}, "t": 1700000475.085333}
+{"bus": "can0", "id": "00FF0FBC", "message": "J08_Door", "signals": {"J08_Door_S1": -38.5, "J08_Door_S4": 1676045.1}, "t": 1700000475.09353}
+{"bus": "can1", "id": "10F6B6CB", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.14100000000000001, "J03_Motor_S2": -28}, "t": 1700000475.093674}
+{"bus": "can0", "id": "1CDA00B7", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 14, "J04_HVAC_S5": -41.0}, "t": 1700000475.111291}
+{"bus": "can0", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": 1848, "J05_Body_S13": -327.68, "J05_Body_S16": -327.68, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.006, "J05_Body_S5": 707}, "t": 1700000475.125142}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -33.5, "J07_Door_S12": -120, "J07_Door_S16": "Off2", "J07_Door_S2": -1.98119742719499e+23, "J07_Door_S3": -282.89, "J07_Door_S7": -327.68}, "t": 1700000475.128065}
+{"bus": "can0", "id": "04DA172E", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 12, "J04_HVAC_S5": -39.0}, "t": 1700000475.130103}
+{"bus": "can1", "id": "14FF210A", "message": "J09_Battery", "signals": {"J09_Battery_S1": 30249714521, "J09_Battery_S12": 1, "J09_Battery_S15": "Fault0", "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": "Init3", "J09_Battery_S5": 1}, "t": 1700000475.141915}
+{"bus": "can1", "id": "14A5128D", "message": "J02_Motor", "signals": {"J02_Motor_S1": 829, "J02_Motor_S2": -20, "J02_Motor_S3": -0.0625, "J02_Motor_S5": -10}, "t": 1700000475.144421}
+{"bus": "can1", "id": "18F6B678", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.058, "J03_Motor_S2": -56}, "t": 1700000475.147389}
+{"bus": "can1", "id": "08F6B67F", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.20800000000000002, "J03_Motor_S2": 0}, "t": 1700000475.157151}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "On3"}, "t": 1700000475.160219}
+{"bus": "can1", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 2, "J04_HVAC_S5": -39.5}, "t": 1700000475.163899}
+{"bus": "can0", "id": "04FF2166", "message": "J09_Battery", "signals": {"J09_Battery_S1": 863049387532, "J09_Battery_S12": 1, "J09_Battery_S15": -2, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": "Init3", "J09_Battery_S5": 0}, "t": 1700000475.167169}
+{"bus": "can0", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S15": "Fault0"}, "t": 1700000475.174577}
+{"bus": "can0", "id": "14FF0F4E", "message": "J08_Door", "signals": {"J08_Door_S1": -39.5, "J08_Door_S12": 55, "J08_Door_S2": -312.98, "J08_Door_S4": 333753.60000000003, "J08_Door_S7": 0.1, "J08_Door_S8": 6, "J08_Door_S9": "Error1"}, "t": 1700000475.180441}
+{"bus": "can1", "id": "08469473", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4, "J01_Steer_S2": "Standby2"}, "t": 1700000475.187314}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -40.5, "J08_Door_S12": 41, "J08_Door_S2": -290.46000000000004, "J08_Door_S4": 1421516.2000000002, "J08_Door_S7": 0.0, "J08_Door_S8": 88, "J08_Door_S9": "Run0"}, "t": 1700000475.19224}
+{"bus": "can0", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": 3322, "J02_Motor_S2": -83, "J02_Motor_S3": 0.25, "J02_Motor_S5": 2}, "t": 1700000475.200481}
+{"bus": "can1", "id": "04FE81D4", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 6, "J06_Motor_S2": 267.5, "J06_Motor_S3": -4}, "t": 1700000475.201755}
+{"bus": "can1", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.097, "J03_Motor_S2": -41}, "t": 1700000475.207888}
+{"bus": "can0", "id": "10FF0F1F", "message": "J08_Door", "signals": {"J08_Door_S1": -41.5, "J08_Door_S12": 59, "J08_Door_S2": -297.24, "J08_Door_S4": 556661.6, "J08_Door_S7": 0.1, "J08_Door_S8": 34, "J08_Door_S9": "Run0"}, "t": 1700000475.215339}
+{"bus": "can1", "id": "0CFE8181", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 10, "J06_Motor_S2": 636.0, "J06_Motor_S3": -2}, "t": 1700000475.218903}
+{"bus": "can0", "id": "0CF85FC3", "message": "J00_Battery", "signals": {"J00_Battery_S1": -320840426.0, "J00_Battery_S4": -39.5}, "t": 1700000475.226554}
+{"bus": "can0", "id": "14DA0CB6", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 1, "J04_HVAC_S5": -38.5}, "t": 1700000475.235826}
+{"bus": "can0", "id": "10FF21ED", "message": "J09_Battery", "signals": {"J09_Battery_S1": 923214479081, "J09_Battery_S12": 1, "J09_Battery_S15": -2, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -124, "J09_Battery_S46": "Init3", "J09_Battery_S5": 1}, "t": 1700000475.24086}
+{"bus": "can0", "id": "1C46DA5F", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1", "J01_Steer_S2": "Init0"}, "t": 1700000475.250224}
+{"bus": "can1", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 9, "J04_HVAC_S2": 4, "J04_HVAC_S5": -40.5}, "t": 1700000475.2593}
+{"bus": "can0", "id": "18FF21D0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 754157957347, "J09_Battery_S12": 0, "J09_Battery_S15": -2, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": "Init3", "J09_Battery_S5": 0}, "t": 1700000475.267907}
+{"bus": "can0", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": -1149, "J02_Motor_S2": 111, "J02_Motor_S3": 1.3125, "J02_Motor_S5": 6}, "t": 1700000475.277345}
+{"bus": "can0", "id": "18F6B6D7", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.20400000000000001, "J03_Motor_S2": -12}, "t": 1700000475.292452}
+{"bus": "can1", "id": "18F295DE", "message": "J05_Body", "signals": {"J05_Body_S1": -251, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.014, "J05_Body_S5": 879}, "t": 1700000475.300364}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1", "J01_Steer_S2": "Init0"}, "t": 1700000475.31001}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -38.5, "J08_Door_S4": 817186.3}, "t": 1700000475.310928}
+{"bus": "can0", "id": "1046D0C5", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": 0.001}, "t": 1700000475.317943}
+{"bus": "can1", "id": "0CF6B6FB", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.177, "J03_Motor_S2": 12}, "t": 1700000475.32297}
+{"bus": "can0", "id": "10F29519", "message": "J05_Body", "signals": {"J05_Body_S1": 638, "J05_Body_S13": -327.68, "J05_Body_S16": -327.68, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.008, "J05_Body_S5": 589}, "t": 1700000475.3268}
+{"bus": "can1", "id": "14F85F18", "message": "J00_Battery", "signals": {"J00_Battery_S1": 119414860.80000001, "J00_Battery_S4": -39.5}, "t": 1700000475.331457}
+{"bus": "can1", "id": "00F6B6B4", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.003, "J03_Motor_S2": 57}, "t": 1700000475.331698}
+{"bus": "can1", "id": "18FF0FC6", "message": "J08_Door", "signals": {"J08_Door_S1": -39.0, "J08_Door_S12": 34, "J08_Door_S2": -295.03000000000003, "J08_Door_S4": 444445.5, "J08_Door_S7": 0.1, "J08_Door_S8": -112, "J08_Door_S9": "Run0"}, "t": 1700000475.337645}
+{"bus": "can0", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": 255656586.4, "J00_Battery_S4": -39.5}, "t": 1700000475.347397}
+{"bus": "can1", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 556324132916, "J09_Battery_S12": 0, "J09_Battery_S15": 2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -125, "J09_Battery_S46": 0.1, "J09_Battery_S5": 1}, "t": 1700000475.35708}
+{"bus": "can0", "id": "04FF2146", "message": "J09_Battery", "signals": {"J09_Battery_S1": 365192360236, "J09_Battery_S12": 0, "J09_Battery_S15": -4, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": "Error2", "J09_Battery_S5": 0}, "t": 1700000475.358688}
+{"bus": "can0", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1", "J01_Steer_S2": "Standby2"}, "t": 1700000475.35969}
+{"bus": "can0", "id": "08FE8176", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 10, "J06_Motor_S2": 803.0, "J06_Motor_S3": -2}, "t": 1700000475.363271}
+{"bus": "can0", "id": "00A57D12", "message": "J02_Motor", "signals": {"J02_Motor_S1": -169, "J02_Motor_S2": 127, "J02_Motor_S3": 1.03125, "J02_Motor_S5": 2}, "t": 1700000475.370237}
+{"bus": "can0", "id": "0CFE8175", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 10, "J06_Motor_S2": 1287.5, "J06_Motor_S3": -6}, "t": 1700000475.384331}
+{"bus": "can1", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.159, "J03_Motor_S2": -6}, "t": 1700000475.385401}
+{"bus": "can0", "id": "1CF295A2", "message": "J05_Body", "signals": {"J05_Body_S1": 3150, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": -0.03125, "J05_Body_S20": 0.0, "J05_Body_S5": -105}, "t": 1700000475.390917}
+{"bus": "can0", "id": "04F29559", "message": "J05_Body", "signals": {"J05_Body_S1": -1994, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.004, "J05_Body_S5": -97}, "t": 1700000475.407222}
+{"bus": "can1", "id": "14DA244F", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 7, "J04_HVAC_S5": -41.0}, "t": 1700000475.411224}
+{"bus": "can0", "id": "14F85F9E", "message": "J00_Battery", "signals": {"J00_Battery_S1": 174017952.8, "J00_Battery_S4": -39.5}, "t": 1700000475.41265}
+{"bus": "can1", "id": "0CF85F73", "message": "J00_Battery", "signals": {}, "t": 1700000475.413049}
+{"bus": "can1", "id": "1CFE81FF", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 1, "J06_Motor_S2": 366.5, "J06_Motor_S3": 0}, "t": 1700000475.422812}
+{"bus": "can0", "id": "04A5DDE8", "message": "J02_Motor", "signals": {"J02_Motor_S1": 1166, "J02_Motor_S2": -112, "J02_Motor_S3": 1.3125, "J02_Motor_S5": 14}, "t": 1700000475.431177}
+{"bus": "can1", "id": "0CFE817B", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 6, "J06_Motor_S2": 1927.5, "J06_Motor_S3": -2}, "t": 1700000475.432174}
+{"bus": "can0", "id": "00FF0F2F", "message": "J08_Door", "signals": {"J08_Door_S1": "Init0", "J08_Door_S12": 41, "J08_Door_S2": -300.72, "J08_Door_S4": 1314207.5, "J08_Door_S7": 0.1, "J08_Door_S8": -56, "J08_Door_S9": "Run0"}, "t": 1700000475.438236}
+{"bus": "can1", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 4, "J04_HVAC_S5": -40.5}, "t": 1700000475.444506}
+{"bus": "can0", "id": "10FE81B2", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 0, "J06_Motor_S2": 791.0, "J06_Motor_S3": 2}, "t": 1700000475.446658}
+{"bus": "can0", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -41.5, "J08_Door_S12": 51, "J08_Door_S2": -298.73, "J08_Door_S4": 168558.30000000002, "J08_Door_S7": 0.1, "J08_Door_S8": -50, "J08_Door_S9": "Error1"}, "t": 1700000475.450197}
+{"bus": "can0", "id": "18F2952A", "message": "J05_Body", "signals": {"J05_Body_S1": -3382, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.01, "J05_Body_S5": 589}, "t": 1700000475.451654}
+{"bus": "can0", "id": "0CF85F3E", "message": "J00_Battery", "signals": {"J00_Battery_S1": 309037145.2, "J00_Battery_S4": -40.0}, "t": 1700000475.454398}
+{"bus": "can1", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": 3403, "J05_Body_S13": -327.67, "J05_Body_S16": -327.68, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.005, "J05_Body_S5": 389}, "t": 1700000475.457885}
+{"bus": "can1", "id": "00F6B655", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.051000000000000004, "J03_Motor_S2": 12}, "t": 1700000475.460694}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": 0.001}, "t": 1700000475.470851}
+{"bus": "can1", "id": "00F29558", "message": "J05_Body", "signals": {"J05_Body_S1": 2614, "J05_Body_S13": -327.68, "J05_Body_S16": -327.68, "J05_Body_S2": -0.03125, "J05_Body_S20": 0.006, "J05_Body_S5": 428}, "t": 1700000475.480114}
+{"bus": "can0", "id": "1CF85FDE", "message": "J00_Battery", "signals": {"J00_Battery_S1": -216074776.8, "J00_Battery_S4": -40.0}, "t": 1700000475.489922}
+{"bus": "can0", "id": "14A5D5F1", "message": "J02_Motor", "signals": {"J02_Motor_S1": -2570, "J02_Motor_S2": 3, "J02_Motor_S3": -0.40625, "J02_Motor_S5": -8}, "t": 1700000475.499312}
+{"bus": "can0", "id": "1CFF21FF", "message": "J09_Battery", "signals": {"J09_Battery_S1": 296604696604, "J09_Battery_S12": 1, "J09_Battery_S15": 2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -125, "J09_Battery_S46": "Init3", "J09_Battery_S5": 1}, "t": 1700000475.50861}
+{"bus": "can0", "id": "04F29532", "message": "J05_Body", "signals": {"J05_Body_S1": 411, "J05_Body_S13": -327.67, "J05_Body_S16": -327.67, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.005, "J05_Body_S5": 148}, "t": 1700000475.520905}
+{"bus": "can1", "id": "04460E5E", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": "Init0"}, "t": 1700000475.525136}
+{"bus": "can1", "id": "04DAB643", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 10, "J04_HVAC_S5": -42.0}, "t": 1700000475.533658}
+{"bus": "can0", "id": "1CFE81FA", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 10, "J06_Motor_S2": 1495.0, "J06_Motor_S3": -4}, "t": 1700000475.53901}
+{"bus": "can1", "id": "006C714A", "message": "J07_Door", "signals": {"J07_Door_S1": -40.0, "J07_Door_S12": -118, "J07_Door_S16": "Off2", "J07_Door_S2": 2.050296179333238e+37, "J07_Door_S3": -265.09000000000003, "J07_Door_S7": -327.67}, "t": 1700000475.553102}
+{"bus": "can0", "id": "186CD6C2", "message": "J07_Door", "signals": {}, "t": 1700000475.561629}
+{"bus": "can1", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": 2713, "J02_Motor_S2": -87, "J02_Motor_S3": -1.625, "J02_Motor_S5": 12}, "t": 1700000475.566417}
+{"bus": "can1", "id": "10DAA361", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 8, "J04_HVAC_S5": -39.0}, "t": 1700000475.569511}
+{"bus": "can1", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 175275937147, "J09_Battery_S12": 1, "J09_Battery_S15": -4, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -124, "J09_Battery_S46": "Init3", "J09_Battery_S5": 0}, "t": 1700000475.5698}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 9, "J06_Motor_S2": 826.0, "J06_Motor_S3": 2}, "t": 1700000475.574519}
+{"bus": "can0", "id": "18DACC38", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 6, "J04_HVAC_S5": -39.0}, "t": 1700000475.584044}
+{"bus": "can1", "id": "14F29500", "message": "J05_Body", "signals": {"J05_Body_S1": -919, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.012, "J05_Body_S5": 19}, "t": 1700000475.589524}
+{"bus": "can0", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_S5": -39.0}, "t": 1700000475.594858}
+{"bus": "can0", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": 50619377.2, "J00_Battery_S4": -40.0}, "t": 1700000475.603317}
+{"bus": "can0", "id": "00FF0F51", "message": "J08_Door", "signals": {"J08_Door_S1": "Init0", "J08_Door_S12": 0, "J08_Door_S2": -288.77, "J08_Door_S4": 1197587.5, "J08_Door_S7": 0.1, "J08_Door_S8": 12, "J08_Door_S9": "Error1"}, "t": 1700000475.607408}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -41.5, "J08_Door_S12": 123, "J08_Door_S2": -322.13, "J08_Door_S4": 844981.1000000001, "J08_Door_S7": 0.0, "J08_Door_S8": 36, "J08_Door_S9": "Run0"}, "t": 1700000475.608628}
+{"bus": "can0", "id": "14DA5327", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 8, "J04_HVAC_S5": -38.5}, "t": 1700000475.614974}
+{"bus": "can1", "id": "084648BC", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": 0.001}, "t": 1700000475.624708}
+{"bus": "can0", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "Init0"}, "t": 1700000475.633107}
+{"bus": "can0", "id": "0CF6B68C", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.146, "J03_Motor_S2": 33}, "t": 1700000475.637557}
+{"bus": "can1", "id": "04F29540", "message": "J05_Body", "signals": {"J05_Body_S1": 1859, "J05_Body_S13": -327.67, "J05_Body_S16": -327.67, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.015, "J05_Body_S5": 256}, "t": 1700000475.645608}
+{"bus": "can0", "id": "1046C4E3", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": 0.001}, "t": 1700000475.655546}
+{"bus": "can0", "id": "0CFF2155", "message": "J09_Battery", "signals": {"J09_Battery_S15": -4}, "t": 1700000475.655686}
+{"bus": "can0", "id": "04FF0F80", "message": "J08_Door", "signals": {"J08_Door_S1": -40.5, "J08_Door_S12": 112, "J08_Door_S2": -326.36, "J08_Door_S4": 1101810.1, "J08_Door_S7": 0.0, "J08_Door_S8": 48, "J08_Door_S9": "Error1"}, "t": 1700000475.65732}
+{"bus": "can1", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.128, "J03_Motor_S2": 32}, "t": 1700000475.659755}
+{"bus": "can0", "id": "186C51B1", "message": "J07_Door", "signals": {"J07_Door_S1": -36.0, "J07_Door_S12": -120, "J07_Door_S16": -327.62, "J07_Door_S2": 0.0037665509153157473, "J07_Door_S3": -288.5, "J07_Door_S7": -327.67}, "t": 1700000475.673429}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 13, "J06_Motor_S2": 656.0, "J06_Motor_S3": 4}, "t": 1700000475.674812}
+{"bus": "can0", "id": "04F295F3", "message": "J05_Body", "signals": {"J05_Body_S1": 953, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.012, "J05_Body_S5": -105}, "t": 1700000475.676701}
+{"bus": "can1", "id": "18F85F10", "message": "J00_Battery", "signals": {"J00_Battery_S1": 196634020.4, "J00_Battery_S4": -39.5}, "t": 1700000475.677037}
+{"bus": "can0", "id": "18FF0FF0", "message": "J08_Door", "signals": {"J08_Door_S1": -40.5, "J08_Door_S12": 126, "J08_Door_S2": -319.0, "J08_Door_S4": 1204107.0, "J08_Door_S7": 0.1, "J08_Door_S8": 80, "J08_Door_S9": "Run0"}, "t": 1700000475.684469}
+{"bus": "can1", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.252, "J03_Motor_S2": 43}, "t": 1700000475.689699}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 2, "J06_Motor_S2": 1581.5, "J06_Motor_S3": 2}, "t": 1700000475.690284}
+{"bus": "can1", "id": "1CFE81E4", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 6, "J06_Motor_S2": 1570.0, "J06_Motor_S3": -4}, "t": 1700000475.703128}
+{"bus": "can1", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": -2318, "J02_Motor_S2": -102, "J02_Motor_S3": -1.71875, "J02_Motor_S5": -10}, "t": 1700000475.704318}
+{"bus": "can0", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 6, "J04_HVAC_S5": -39.5}, "t": 1700000475.706431}
+{"bus": "can0", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 15, "J04_HVAC_S4": 0.8, "J04_HVAC_S5": -39.0, "J04_HVAC_S6": 39.15625}, "t": 1700000475.709282}
+{"bus": "can0", "id": "00FF0F25", "message": "J08_Door", "signals": {"J08_Door_S1": -39.5, "J08_Door_S12": 120, "J08_Door_S2": -308.99, "J08_Door_S4": 1173826.9000000001, "J08_Door_S7": 0.0, "J08_Door_S8": -88, "J08_Door_S9": "Error1"}, "t": 1700000475.720153}
+{"bus": "can1", "id": "08FF21CB", "message": "J09_Battery", "signals": {"J09_Battery_S1": 857429478203, "J09_Battery_S12": 0, "J09_Battery_S15": -2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -124, "J09_Battery_S46": "NotAvailable0", "J09_Battery_S5": 1}, "t": 1700000475.729979}
+{"bus": "can0", "id": "04462334", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "Init0"}, "t": 1700000475.730231}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -41.0, "J08_Door_S12": 10, "J08_Door_S2": -302.29, "J08_Door_S4": 241192.40000000002, "J08_Door_S7": 0.1, "J08_Door_S8": -78, "J08_Door_S9": "Error1"}, "t": 1700000475.737483}
+{"bus": "can1", "id": "0CFF21BF", "message": "J09_Battery", "signals": {"J09_Battery_S1": 122819805785, "J09_Battery_S12": 0, "J09_Battery_S15": -2, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": "Init3", "J09_Battery_S5": 0}, "t": 1700000475.737855}
+{"bus": "can0", "id": "14FF0F04", "message": "J08_Door", "signals": {"J08_Door_S1": -38.5, "J08_Door_S12": 119, "J08_Door_S2": -300.57, "J08_Door_S4": 508891.7, "J08_Door_S7": 0.0, "J08_Door_S8": -52, "J08_Door_S9": "Error1"}, "t": 1700000475.746972}
+{"bus": "can1", "id": "04FF216B", "message": "J09_Battery", "signals": {"J09_Battery_S1": 972831424828, "J09_Battery_S12": 0, "J09_Battery_S15": "Fault0", "J09_Battery_S20": "Fault0", "J09_Battery_S36": -124, "J09_Battery_S46": "Error2", "J09_Battery_S5": 0}, "t": 1700000475.764065}
+{"bus": "can0", "id": "1CA59C41", "message": "J02_Motor", "signals": {"J02_Motor_S1": -3290, "J02_Motor_S2": -99, "J02_Motor_S3": -0.09375, "J02_Motor_S5": -16}, "t": 1700000475.770671}
+{"bus": "can0", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.123, "J03_Motor_S2": 19}, "t": 1700000475.774218}
+{"bus": "can1", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": -1794, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.008, "J05_Body_S5": -103}, "t": 1700000475.775363}
+{"bus": "can1", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 9, "J04_HVAC_S2": -3, "J04_HVAC_S5": -41.0}, "t": 1700000475.784594}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -38.0, "J07_Door_S12": -120, "J07_Door_S16": -327.67, "J07_Door_S2": 0.00015266491391230375, "J07_Door_S3": -317.65000000000003, "J07_Door_S7": -327.68}, "t": 1700000475.787538}
+{"bus": "can0", "id": "04FF215A", "message": "J09_Battery", "signals": {"J09_Battery_S1": 207016074994, "J09_Battery_S12": 0, "J09_Battery_S15": "Fault0", "J09_Battery_S20": "Run1", "J09_Battery_S36": -124, "J09_Battery_S46": "NotAvailable0", "J09_Battery_S5": 0}, "t": 1700000475.796451}
+{"bus": "can0", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 1, "J04_HVAC_S5": -39.0}, "t": 1700000475.7989}
+{"bus": "can0", "id": "086C18A4", "message": "J07_Door", "signals": {"J07_Door_S1": -35.0, "J07_Door_S12": -119, "J07_Door_S16": -327.64, "J07_Door_S2": -2811.80908203125, "J07_Door_S3": -273.99, "J07_Door_S7": -327.67}, "t": 1700000475.801273}
+{"bus": "can0", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -34.5, "J07_Door_S12": -118, "J07_Door_S16": "Off7", "J07_Door_S2": -5.269243200345722e-37, "J07_Door_S3": -306.91, "J07_Door_S7": -327.67}, "t": 1700000475.802315}
+{"bus": "can0", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 346197999890, "J09_Battery_S12": 1, "J09_Battery_S15": -2, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": 0.1, "J09_Battery_S5": 1}, "t": 1700000475.805859}
+{"bus": "can0", "id": "18F6B67C", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.036000000000000004, "J03_Motor_S2": -33}, "t": 1700000475.81222}
+{"bus": "can1", "id": "0C46232D", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1", "J01_Steer_S2": "Standby2"}, "t": 1700000475.818721}
+{"bus": "can1", "id": "18DAFB05", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 10, "J04_HVAC_S5": -39.5}, "t": 1700000475.827065}
+{"bus": "can1", "id": "0CF85F83", "message": "J00_Battery", "signals": {"J00_Battery_S1": -394247252.40000004, "J00_Battery_S4": -39.5}, "t": 1700000475.828739}
+{"bus": "can1", "id": "106CA22F", "message": "J07_Door", "signals": {"J07_Door_S1": "On15", "J07_Door_S12": -121, "J07_Door_S16": "Off2", "J07_Door_S2": -2034.1123046875, "J07_Door_S3": -258.21000000000004, "J07_Door_S7": -327.66}, "t": 1700000475.831854}
+{"bus": "can1", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 11, "J06_Motor_S2": 846.0, "J06_Motor_S3": 2}, "t": 1700000475.839786}
+{"bus": "can0", "id": "1CFE8112", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 6, "J06_Motor_S2": 2005.5, "J06_Motor_S3": 0}, "t": 1700000475.843424}
+{"bus": "can1", "id": "1CFE818E", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 14, "J06_Motor_S2": 1327.0, "J06_Motor_S3": 4}, "t": 1700000475.852395}
+{"bus": "can0", "id": "14DA3FE7", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 2, "J04_HVAC_S5": -38.5}, "t": 1700000475.85323}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -42.0, "J08_Door_S12": 89, "J08_Door_S2": -314.42, "J08_Door_S4": 300986.3, "J08_Door_S7": 0.0, "J08_Door_S8": 96, "J08_Door_S9": "Error1"}, "t": 1700000475.860838}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -37.0, "J07_Door_S12": -124, "J07_Door_S16": -327.63, "J07_Door_S2": -1.4377253609314078e-29, "J07_Door_S3": -305.02, "J07_Door_S7": -327.66}, "t": 1700000475.864988}
+{"bus": "can1", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": 400, "J05_Body_S13": -327.67, "J05_Body_S16": -327.67, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.002, "J05_Body_S5": 156}, "t": 1700000475.872033}
+{"bus": "can0", "id": "10FE81FD", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 6, "J06_Motor_S2": 222.0, "J06_Motor_S3": -8}, "t": 1700000475.880249}
+{"bus": "can0", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -42.0, "J08_Door_S12": 83, "J08_Door_S2": -306.01, "J08_Door_S4": 1204349.9000000001, "J08_Door_S7": 0.0, "J08_Door_S8": 34, "J08_Door_S9": "Run0"}, "t": 1700000475.886378}
+{"bus": "can0", "id": "08F6B6B0", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.248, "J03_Motor_S2": 23}, "t": 1700000475.887376}
+{"bus": "can0", "id": "08F6B6BD", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.176, "J03_Motor_S2": -20}, "t": 1700000475.895497}
+{"bus": "can0", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": -4193, "J02_Motor_S2": -87, "J02_Motor_S3": -1.125, "J02_Motor_S5": 14}, "t": 1700000475.896264}
+{"bus": "can1", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.07, "J03_Motor_S2": -21}, "t": 1700000475.905711}
+{"bus": "can1", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_S5": -40.0}, "t": 1700000475.923023}
+{"bus": "can1", "id": "10F6B6A6", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.003, "J03_Motor_S2": -58}, "t": 1700000475.924878}
+{"bus": "can1", "id": "10F295E7", "message": "J05_Body", "signals": {"J05_Body_S1": 539, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.002, "J05_Body_S5": 791}, "t": 1700000475.933581}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -38.5, "J08_Door_S12": 32, "J08_Door_S2": -323.79, "J08_Door_S4": 696106.1000000001, "J08_Door_S7": 0.0, "J08_Door_S8": -44, "J08_Door_S9": "Error1"}, "t": 1700000475.936181}
+{"bus": "can1", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 13, "J04_HVAC_S1": 1621.0, "J04_HVAC_S5": -39.5}, "t": 1700000475.940235}
+{"bus": "can0", "id": "18FF0F61", "message": "J08_Door", "signals": {"J08_Door_S1": "Init0"}, "t": 1700000475.944693}
+{"bus": "can1", "id": "14F2954C", "message": "J05_Body", "signals": {"J05_Body_S1": -3548, "J05_Body_S13": -327.68, "J05_Body_S16": -327.68, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.007, "J05_Body_S5": 484}, "t": 1700000475.946209}
+{"bus": "can1", "id": "18A5B498", "message": "J02_Motor", "signals": {"J02_Motor_S1": 675, "J02_Motor_S2": -114, "J02_Motor_S3": -1.9375, "J02_Motor_S5": 8}, "t": 1700000475.952981}
+{"bus": "can0", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S13": -327.67, "J05_Body_S2": -0.0625}, "t": 1700000475.957297}
+{"bus": "can1", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.038, "J03_Motor_S2": -58}, "t": 1700000475.963173}
+{"bus": "can0", "id": "106CCA40", "message": "J07_Door", "signals": {"J07_Door_S1": -39.0, "J07_Door_S12": -124, "J07_Door_S16": -327.64, "J07_Door_S2": 5.507444205404107e-18, "J07_Door_S3": -282.74, "J07_Door_S7": -327.65000000000003}, "t": 1700000475.970438}
+{"bus": "can0", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 425069289498, "J09_Battery_S12": 1, "J09_Battery_S15": -4, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -124, "J09_Battery_S46": "NotAvailable0", "J09_Battery_S5": 0}, "t": 1700000475.974754}
+{"bus": "can0", "id": "10DA324B", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 1, "J04_HVAC_S5": -39.0}, "t": 1700000475.981218}
+{"bus": "can1", "id": "0046D135", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": 0.001}, "t": 1700000475.987471}
+{"bus": "can0", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": -297260737.2, "J00_Battery_S4": -39.5}, "t": 1700000475.99346}
+{"bus": "can0", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -38.5, "J08_Door_S12": 91, "J08_Door_S2": -324.67, "J08_Door_S4": 1155382.6, "J08_Door_S7": 0.0, "J08_Door_S8": 122, "J08_Door_S9": "Run0"}, "t": 1700000476.001271}
+{"bus": "can1", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.156, "J03_Motor_S2": 60}, "t": 1700000476.00942}
+{"bus": "can1", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": 42045575.2, "J00_Battery_S4": -40.0}, "t": 1700000476.010284}
+{"bus": "can1", "id": "04DA61E2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 12, "J04_HVAC_S5": -40.5}, "t": 1700000476.013361}
+{"bus": "can0", "id": "10FF21BD", "message": "J09_Battery", "signals": {"J09_Battery_S1": 1093676162283, "J09_Battery_S12": 0, "J09_Battery_S15": "Fault0", "J09_Battery_S20": "Fault0", "J09_Battery_S36": -124, "J09_Battery_S46": "Init3", "J09_Battery_S5": 0}, "t": 1700000476.016886}
+{"bus": "can0", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": 0.001}, "t": 1700000476.018668}
+{"bus": "can0", "id": "14A5C1DA", "message": "J02_Motor", "signals": {"J02_Motor_S1": 1556, "J02_Motor_S2": 34, "J02_Motor_S3": -0.0625, "J02_Motor_S5": -8}, "t": 1700000476.024195}
+{"bus": "can1", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": 0.03125, "J05_Body_S5": 630}, "t": 1700000476.043177}
+{"bus": "can1", "id": "0846E8DD", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": "Standby2"}, "t": 1700000476.044603}
+{"bus": "can0", "id": "0846C51B", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1", "J01_Steer_S2": "Init0"}, "t": 1700000476.054047}
+{"bus": "can1", "id": "10F295E9", "message": "J05_Body", "signals": {"J05_Body_S1": -380, "J05_Body_S13": -327.67, "J05_Body_S16": -327.68, "J05_Body_S2": 0.0, "J05_Body_S20": 0.01, "J05_Body_S5": 204}, "t": 1700000476.057152}
+{"bus": "can1", "id": "0CF6B6B5", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.036000000000000004, "J03_Motor_S2": -3}, "t": 1700000476.06349}
+{"bus": "can1", "id": "1CF6B631", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.201, "J03_Motor_S2": -57}, "t": 1700000476.065831}
+{"bus": "can0", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 441297813621, "J09_Battery_S12": 0, "J09_Battery_S15": 2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -124, "J09_Battery_S46": "Error2", "J09_Battery_S5": 1}, "t": 1700000476.071066}
+{"bus": "can0", "id": "146C2077", "message": "J07_Door", "signals": {"J07_Door_S1": -33.5, "J07_Door_S12": -119, "J07_Door_S16": "Off7", "J07_Door_S2": 3.5244200255051287e-15, "J07_Door_S3": -306.15, "J07_Door_S7": -327.66}, "t": 1700000476.084733}
+{"bus": "can1", "id": "08FF0F31", "message": "J08_Door", "signals": {"J08_Door_S1": -41.0, "J08_Door_S12": 62, "J08_Door_S2": -309.32, "J08_Door_S4": 1177932.4000000001, "J08_Door_S7": 0.1, "J08_Door_S8": -62, "J08_Door_S9": "Error1"}, "t": 1700000476.087997}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -40.0, "J07_Door_S12": -120, "J07_Door_S16": -327.67, "J07_Door_S2": 212439.75, "J07_Door_S3": -272.84000000000003, "J07_Door_S7": -327.68}, "t": 1700000476.093117}
+{"bus": "can1", "id": "18F6B671", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.217, "J03_Motor_S2": -34}, "t": 1700000476.100353}
+{"bus": "can0", "id": "186CACA7", "message": "J07_Door", "signals": {"J07_Door_S1": -36.5, "J07_Door_S12": -118, "J07_Door_S16": -327.67, "J07_Door_S2": -3.953140469638103e+17, "J07_Door_S3": -283.76, "J07_Door_S7": -327.65000000000003}, "t": 1700000476.104551}
+{"bus": "can1", "id": "14F2952A", "message": "J05_Body", "signals": {"J05_Body_S1": -690, "J05_Body_S13": -327.67, "J05_Body_S16": -327.68, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.015, "J05_Body_S5": 226}, "t": 1700000476.114199}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -41.5, "J08_Door_S12": 99, "J08_Door_S2": -310.6, "J08_Door_S4": 508001.7, "J08_Door_S7": 0.0, "J08_Door_S8": -116, "J08_Door_S9": "Run0"}, "t": 1700000476.117805}
+{"bus": "can1", "id": "04A51B5F", "message": "J02_Motor", "signals": {"J02_Motor_S1": -3308, "J02_Motor_S2": 123, "J02_Motor_S3": -1.625, "J02_Motor_S5": 6}, "t": 1700000476.122187}
+{"bus": "can1", "id": "046CB660", "message": "J07_Door", "signals": {"J07_Door_S1": -39.5, "J07_Door_S12": -123, "J07_Door_S16": "Off0", "J07_Door_S2": -734775623024640.0, "J07_Door_S3": -271.44, "J07_Door_S7": -327.65000000000003}, "t": 1700000476.142994}
+{"bus": "can0", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 12, "J04_HVAC_S5": -42.0}, "t": 1700000476.151414}
+{"bus": "can1", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": -2952, "J05_Body_S13": -327.67, "J05_Body_S16": -327.68, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.001, "J05_Body_S5": -115}, "t": 1700000476.160622}
+{"bus": "can0", "id": "14F295B7", "message": "J05_Body", "signals": {"J05_Body_S1": 3039, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.005, "J05_Body_S5": 884}, "t": 1700000476.164711}
+{"bus": "can1", "id": "08F85F7A", "message": "J00_Battery", "signals": {"J00_Battery_S1": 235772412.0, "J00_Battery_S4": -40.0}, "t": 1700000476.169505}
+{"bus": "can1", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 199583423351, "J09_Battery_S12": 1, "J09_Battery_S15": -2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -124, "J09_Battery_S46": "Init3", "J09_Battery_S5": 1}, "t": 1700000476.178035}
+{"bus": "can1", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": 2337, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": 0.0, "J05_Body_S20": 0.013000000000000001, "J05_Body_S5": 299}, "t": 1700000476.183698}
+{"bus": "can1", "id": "18FF0F54", "message": "J08_Door", "signals": {"J08_Door_S1": "Init0", "J08_Door_S12": 16, "J08_Door_S2": -317.5, "J08_Door_S4": 435088.4, "J08_Door_S7": 0.1, "J08_Door_S8": -22, "J08_Door_S9": "Run0"}, "t": 1700000476.191751}
+{"bus": "can0", "id": "04F295C3", "message": "J05_Body", "signals": {"J05_Body_S1": 2008, "J05_Body_S13": -327.67, "J05_Body_S16": -327.67, "J05_Body_S2": -0.03125, "J05_Body_S20": 0.015, "J05_Body_S5": 664}, "t": 1700000476.19875}
+{"bus": "can0", "id": "1CA56EDB", "message": "J02_Motor", "signals": {"J02_Motor_S1": 3606, "J02_Motor_S2": 114, "J02_Motor_S3": -0.875, "J02_Motor_S5": 8}, "t": 1700000476.200084}
+{"bus": "can1", "id": "04F2953D", "message": "J05_Body", "signals": {"J05_Body_S1": 2885, "J05_Body_S13": -327.67, "J05_Body_S16": -327.68, "J05_Body_S2": -0.03125, "J05_Body_S20": 0.014, "J05_Body_S5": 630}, "t": 1700000476.203896}
+{"bus": "can1", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": -26191961.6, "J00_Battery_S4": -39.5}, "t": 1700000476.213642}
+{"bus": "can1", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 10, "J04_HVAC_S5": -42.0}, "t": 1700000476.215985}
+{"bus": "can1", "id": "0CF6B6BF", "message": "J03_Motor", "signals": {}, "t": 1700000476.217237}
+{"bus": "can1", "id": "04DAA56E", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 4, "J04_HVAC_S5": -39.0}, "t": 1700000476.23315}
+{"bus": "can0", "id": "10F2955B", "message": "J05_Body", "signals": {"J05_Body_S1": -3250, "J05_Body_S13": -327.67, "J05_Body_S16": -327.68, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.002, "J05_Body_S5": -49}, "t": 1700000476.238743}
+{"bus": "can1", "id": "10DAD567", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 13, "J04_HVAC_S1": 426.5, "J04_HVAC_S5": -39.5}, "t": 1700000476.239155}
+{"bus": "can0", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": -327980433.6, "J00_Battery_S4": -40.0}, "t": 1700000476.250124}
+{"bus": "can1", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 830671640662, "J09_Battery_S12": 0, "J09_Battery_S15": 2, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": "Error2", "J09_Battery_S5": 0}, "t": 1700000476.257779}
+{"bus": "can1", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 12, "J06_Motor_S2": 1021.0, "J06_Motor_S3": 4}, "t": 1700000476.259204}
+{"bus": "can1", "id": "10461C0F", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": "On3"}, "t": 1700000476.259311}
+{"bus": "can1", "id": "14F85F82", "message": "J00_Battery", "signals": {"J00_Battery_S1": 427141071.6, "J00_Battery_S4": -39.5}, "t": 1700000476.265589}
+{"bus": "can0", "id": "186CD7B2", "message": "J07_Door", "signals": {"J07_Door_S1": -33.5, "J07_Door_S12": -121, "J07_Door_S16": -327.65000000000003, "J07_Door_S2": 7.844075040454417e+28, "J07_Door_S3": -267.81, "J07_Door_S7": -327.66}, "t": 1700000476.268516}
+{"bus": "can0", "id": "1CA55934", "message": "J02_Motor", "signals": {"J02_Motor_S1": -2014, "J02_Motor_S2": -74, "J02_Motor_S3": -1.53125, "J02_Motor_S5": -6}, "t": 1700000476.269672}
+{"bus": "can1", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 454368329356, "J09_Battery_S12": 0, "J09_Battery_S15": "Fault0", "J09_Battery_S20": "Run1", "J09_Battery_S36": -125, "J09_Battery_S46": "Error2", "J09_Battery_S5": 0}, "t": 1700000476.278373}
+{"bus": "can0", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4, "J01_Steer_S2": "Standby2"}, "t": 1700000476.278451}
+{"bus": "can1", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 8, "J06_Motor_S2": 742.0, "J06_Motor_S3": -8}, "t": 1700000476.280317}
+{"bus": "can0", "id": "0CFF21D3", "message": "J09_Battery", "signals": {"J09_Battery_S1": 767866373471, "J09_Battery_S12": 0, "J09_Battery_S15": 2, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -124, "J09_Battery_S46": "Init3", "J09_Battery_S5": 1}, "t": 1700000476.287695}
+{"bus": "can0", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.232, "J03_Motor_S2": -57}, "t": 1700000476.288395}
+{"bus": "can0", "id": "10FF21B7", "message": "J09_Battery", "signals": {"J09_Battery_S1": 1026827397806, "J09_Battery_S12": 1, "J09_Battery_S15": 2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -125, "J09_Battery_S46": "NotAvailable0", "J09_Battery_S5": 1}, "t": 1700000476.291337}
+{"bus": "can0", "id": "18A50DC3", "message": "J02_Motor", "signals": {"J02_Motor_S1": -2884, "J02_Motor_S2": -7, "J02_Motor_S3": 0.59375, "J02_Motor_S5": 8}, "t": 1700000476.298835}
+{"bus": "can0", "id": "0CF295DC", "message": "J05_Body", "signals": {"J05_Body_S1": -2444, "J05_Body_S13": -327.68, "J05_Body_S16": -327.68, "J05_Body_S2": 0.0, "J05_Body_S20": 0.005, "J05_Body_S5": 807}, "t": 1700000476.300043}
+{"bus": "can1", "id": "1CF6B646", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.034, "J03_Motor_S2": 19}, "t": 1700000476.300956}
+{"bus": "can0", "id": "14F6B6EE", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.094, "J03_Motor_S2": 9}, "t": 1700000476.310119}
+{"bus": "can0", "id": "04DA0C0A", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 11, "J04_HVAC_S5": -41.0}, "t": 1700000476.318141}
+{"bus": "can0", "id": "0CF295F1", "message": "J05_Body", "signals": {"J05_Body_S1": 2518, "J05_Body_S13": -327.67, "J05_Body_S16": -327.68, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.003, "J05_Body_S5": -86}, "t": 1700000476.328532}
+{"bus": "can1", "id": "14FF21F4", "message": "J09_Battery", "signals": {"J09_Battery_S1": 801269108697, "J09_Battery_S12": 0, "J09_Battery_S15": "Fault0", "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": "Init3", "J09_Battery_S5": 0}, "t": 1700000476.336832}
+{"bus": "can0", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 0, "J04_HVAC_S5": -42.0}, "t": 1700000476.337919}
+{"bus": "can1", "id": "14FF0FB5", "message": "J08_Door", "signals": {"J08_Door_S1": -39.0, "J08_Door_S12": 79, "J08_Door_S2": -326.67, "J08_Door_S4": 629222.2000000001, "J08_Door_S7": 0.1, "J08_Door_S8": -106, "J08_Door_S9": "Error1"}, "t": 1700000476.347283}
+{"bus": "can0", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -36.0, "J07_Door_S12": -122, "J07_Door_S16": "Off0", "J07_Door_S2": -3.288474297014586e-14, "J07_Door_S3": -261.42, "J07_Door_S7": -327.65000000000003}, "t": 1700000476.366371}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -41.5, "J08_Door_S12": 40, "J08_Door_S2": -327.62, "J08_Door_S4": 1667748.2000000002, "J08_Door_S7": 0.1, "J08_Door_S8": -22, "J08_Door_S9": "Run0"}, "t": 1700000476.379067}
+{"bus": "can0", "id": "0846A2E5", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": 0.001}, "t": 1700000476.385184}
+{"bus": "can0", "id": "1C466F53", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": "Standby2"}, "t": 1700000476.391153}
+{"bus": "can0", "id": "1CFE81B3", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 13, "J06_Motor_S2": 1990.0, "J06_Motor_S3": -4}, "t": 1700000476.394386}
+{"bus": "can1", "id": "10F85FFE", "message": "J00_Battery", "signals": {"J00_Battery_S1": -161002372.0, "J00_Battery_S4": -39.5}, "t": 1700000476.400111}
+{"bus": "can1", "id": "044672D7", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1", "J01_Steer_S2": "On3"}, "t": 1700000476.406299}
+{"bus": "can1", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 7, "J06_Motor_S2": 543.0, "J06_Motor_S3": -6}, "t": 1700000476.40809}
+{"bus": "can0", "id": "10F85FC5", "message": "J00_Battery", "signals": {"J00_Battery_S1": 169717061.20000002, "J00_Battery_S4": -40.0}, "t": 1700000476.423352}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1", "J01_Steer_S2": "Standby2"}, "t": 1700000476.429632}
+{"bus": "can1", "id": "14A507E0", "message": "J02_Motor", "signals": {"J02_Motor_S1": 3266, "J02_Motor_S2": -37, "J02_Motor_S3": 1.6875, "J02_Motor_S5": 0}, "t": 1700000476.431647}
+{"bus": "can0", "id": "18FF0FF9", "message": "J08_Door", "signals": {"J08_Door_S1": -38.5, "J08_Door_S12": 10, "J08_Door_S2": -306.31, "J08_Door_S4": 516448.5, "J08_Door_S7": 0.1, "J08_Door_S8": -72, "J08_Door_S9": "Error1"}, "t": 1700000476.4363}
+{"bus": "can0", "id": "10F85FFB", "message": "J00_Battery", "signals": {"J00_Battery_S1": -109436576.80000001, "J00_Battery_S4": -39.5}, "t": 1700000476.442752}
+{"bus": "can1", "id": "00A51DDF", "message": "J02_Motor", "signals": {"J02_Motor_S1": 2007, "J02_Motor_S2": 70, "J02_Motor_S3": -1.75, "J02_Motor_S5": 10}, "t": 1700000476.443424}
+{"bus": "can0", "id": "14DA2FF3", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 0, "J04_HVAC_S5": -41.5}, "t": 1700000476.446553}
+{"bus": "can1", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": -457, "J05_Body_S13": -327.67, "J05_Body_S16": -327.68, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.001, "J05_Body_S5": 321}, "t": 1700000476.449856}
+{"bus": "can1", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 8, "J06_Motor_S2": 1872.0, "J06_Motor_S3": -4}, "t": 1700000476.450386}
+{"bus": "can1", "id": "006CED4E", "message": "J07_Door", "signals": {"J07_Door_S1": -34.5, "J07_Door_S12": -125, "J07_Door_S16": -327.63, "J07_Door_S2": 2.262973346887312e-36, "J07_Door_S3": -276.34000000000003, "J07_Door_S7": -327.68}, "t": 1700000476.45921}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -39.0, "J08_Door_S12": 9, "J08_Door_S2": -308.56, "J08_Door_S4": 1242690.7, "J08_Door_S7": 0.1, "J08_Door_S8": -96, "J08_Door_S9": "Run0"}, "t": 1700000476.464503}
+{"bus": "can1", "id": "1CF6B647", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.11800000000000001, "J03_Motor_S2": -52}, "t": 1700000476.469233}
+{"bus": "can0", "id": "04FE8159", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 3, "J06_Motor_S2": 618.0, "J06_Motor_S3": 0}, "t": 1700000476.475245}
+{"bus": "can0", "id": "10DAC7B4", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 8, "J04_HVAC_S5": -40.5}, "t": 1700000476.477832}
+{"bus": "can1", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 97846703583, "J09_Battery_S12": 0, "J09_Battery_S15": 2, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -124, "J09_Battery_S46": "Init3", "J09_Battery_S5": 1}, "t": 1700000476.482158}
+{"bus": "can1", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": -405334695.20000005, "J00_Battery_S4": -40.0}, "t": 1700000476.486395}
+{"bus": "can0", "id": "08F6B674", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.076, "J03_Motor_S2": -36}, "t": 1700000476.490148}
+{"bus": "can0", "id": "0846124E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4, "J01_Steer_S2": "Init0"}, "t": 1700000476.499715}
+{"bus": "can0", "id": "10DA4996", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 1, "J04_HVAC_S5": -39.5}, "t": 1700000476.5063}
+{"bus": "can0", "id": "1046E8A3", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "Standby2"}, "t": 1700000476.512113}
+{"bus": "can0", "id": "00F85F5F", "message": "J00_Battery", "signals": {"J00_Battery_S1": 52999652.0, "J00_Battery_S4": -40.0}, "t": 1700000476.512664}
+{"bus": "can0", "id": "0CFE81AD", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 0, "J06_Motor_S2": 365.0, "J06_Motor_S3": -4}, "t": 1700000476.514429}
+{"bus": "can0", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.227, "J03_Motor_S2": -6}, "t": 1700000476.519537}
+{"bus": "can1", "id": "04FF0FAB", "message": "J08_Door", "signals": {"J08_Door_S1": -39.0, "J08_Door_S12": 121, "J08_Door_S2": -320.16, "J08_Door_S4": 1359169.0, "J08_Door_S7": 0.0, "J08_Door_S8": 2, "J08_Door_S9": "Error1"}, "t": 1700000476.522736}
+{"bus": "can1", "id": "10A5C29C", "message": "J02_Motor", "signals": {"J02_Motor_S1": -3371, "J02_Motor_S2": 77, "J02_Motor_S3": 0.0625, "J02_Motor_S5": 2}, "t": 1700000476.526411}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -40.5, "J08_Door_S2": -292.67, "J08_Door_S4": 1399474.7000000002, "J08_Door_S7": 0.0}, "t": 1700000476.531078}
+{"bus": "can0", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 1085981248406, "J09_Battery_S12": 0, "J09_Battery_S15": "Fault0", "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": "Init3", "J09_Battery_S5": 1}, "t": 1700000476.535542}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1"}, "t": 1700000476.542498}
+{"bus": "can0", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -34.5, "J07_Door_S12": -124, "J07_Door_S16": "Off0", "J07_Door_S2": -4.1427955466133426e-07, "J07_Door_S3": -295.17, "J07_Door_S7": -327.66}, "t": 1700000476.556476}
+{"bus": "can0", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 858514997515, "J09_Battery_S12": 0, "J09_Battery_S15": 2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -125, "J09_Battery_S46": 0.1, "J09_Battery_S5": 0}, "t": 1700000476.55825}
+{"bus": "can0", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": "On15", "J07_Door_S12": -122, "J07_Door_S16": "Off0", "J07_Door_S2": 1.4226862426770375e+19, "J07_Door_S3": -312.01, "J07_Door_S7": -327.66}, "t": 1700000476.564074}
+{"bus": "can1", "id": "0046BC6C", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "Init0"}, "t": 1700000476.569476}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -39.5, "J08_Door_S12": 62, "J08_Door_S2": -310.06, "J08_Door_S4": 1000278.3, "J08_Door_S7": 0.1, "J08_Door_S8": -42, "J08_Door_S9": "Error1"}, "t": 1700000476.576376}
+{"bus": "can0", "id": "14FF0FE0", "message": "J08_Door", "signals": {"J08_Door_S1": -40.5, "J08_Door_S12": 50, "J08_Door_S2": -320.84000000000003, "J08_Door_S4": 1203184.7, "J08_Door_S7": 0.1, "J08_Door_S8": 24, "J08_Door_S9": "Run0"}, "t": 1700000476.583979}
+{"bus": "can1", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 865415461529, "J09_Battery_S12": 0, "J09_Battery_S15": "Fault0", "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": "Error2", "J09_Battery_S5": 1}, "t": 1700000476.585336}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 11, "J06_Motor_S2": 1475.0, "J06_Motor_S3": 2}, "t": 1700000476.591354}
+{"bus": "can0", "id": "14F85F21", "message": "J00_Battery", "signals": {"J00_Battery_S1": 319045500.0, "J00_Battery_S4": -39.5}, "t": 1700000476.598126}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 3, "J06_Motor_S2": -14.5, "J06_Motor_S3": -4}, "t": 1700000476.605505}
+{"bus": "can0", "id": "04DAEE28", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 1, "J04_HVAC_S5": -41.0}, "t": 1700000476.612747}
+{"bus": "can1", "id": "10F6B61A", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.23700000000000002, "J03_Motor_S2": 48}, "t": 1700000476.61815}
+{"bus": "can0", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": 2680, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.006, "J05_Body_S5": -16}, "t": 1700000476.625536}
+{"bus": "can1", "id": "04A52FF2", "message": "J02_Motor", "signals": {"J02_Motor_S1": 3148, "J02_Motor_S2": -64, "J02_Motor_S3": 0.09375, "J02_Motor_S5": 4}, "t": 1700000476.64017}
+{"bus": "can1", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": 2231, "J02_Motor_S2": 41, "J02_Motor_S3": -1.65625, "J02_Motor_S5": -14}, "t": 1700000476.642893}
+{"bus": "can1", "id": "0CFE81D3", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 4, "J06_Motor_S1": 114, "J06_Motor_S2": 1116.0, "J06_Motor_S3": 6}, "t": 1700000476.647384}
+{"bus": "can1", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": -391984786.8, "J00_Battery_S4": -40.0}, "t": 1700000476.650284}
+{"bus": "can0", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 8, "J04_HVAC_S5": -41.0}, "t": 1700000476.653753}
+{"bus": "can1", "id": "18466F11", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": "Init0"}, "t": 1700000476.65677}
+{"bus": "can1", "id": "14FF21E8", "message": "J09_Battery", "signals": {"J09_Battery_S1": 984633747333, "J09_Battery_S12": 1, "J09_Battery_S15": -2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -124, "J09_Battery_S46": "Init3", "J09_Battery_S5": 0}, "t": 1700000476.664171}
+{"bus": "can0", "id": "04FF21E3", "message": "J09_Battery", "signals": {"J09_Battery_S1": 377183391894, "J09_Battery_S12": 0, "J09_Battery_S15": 2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -124, "J09_Battery_S46": "Init3", "J09_Battery_S5": 0}, "t": 1700000476.673251}
+{"bus": "can0", "id": "1CF85F66", "message": "J00_Battery", "signals": {"J00_Battery_S1": -341860928.40000004, "J00_Battery_S4": -40.0}, "t": 1700000476.680663}
+{"bus": "can0", "id": "08DA7E4F", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 1, "J04_HVAC_S5": -40.5}, "t": 1700000476.686168}
+{"bus": "can0", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -36.5, "J07_Door_S12": -124, "J07_Door_S16": "Off7", "J07_Door_S2": -3.06508083106854e-31, "J07_Door_S3": -274.24, "J07_Door_S7": -327.67}, "t": 1700000476.686787}
+{"bus": "can0", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 1, "J04_HVAC_S5": -42.0}, "t": 1700000476.691262}
+{"bus": "can0", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "Init0"}, "t": 1700000476.704158}
+{"bus": "can1", "id": "04467D09", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4, "J01_Steer_S2": "On3"}, "t": 1700000476.704179}
+{"bus": "can0", "id": "08FE813B", "message": "J06_Motor", "signals": {}, "t": 1700000476.711548}
+{"bus": "can0", "id": "0046A1CB", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": "Standby2"}, "t": 1700000476.716866}
+{"bus": "can0", "id": "086CB611", "message": "J07_Door", "signals": {"J07_Door_S1": -37.0, "J07_Door_S12": -120, "J07_Door_S16": "Off2", "J07_Door_S2": 1.6308378358100365e+32, "J07_Door_S3": -319.2, "J07_Door_S7": -327.65000000000003}, "t": 1700000476.722803}
+{"bus": "can0", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.026000000000000002}, "t": 1700000476.730134}
+{"bus": "can1", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": -137132430.0, "J00_Battery_S4": -39.5}, "t": 1700000476.734321}
+{"bus": "can0", "id": "14F85F46", "message": "J00_Battery", "signals": {"J00_Battery_S1": 267837776.8, "J00_Battery_S4": -39.5}, "t": 1700000476.741857}
+{"bus": "can0", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {}, "t": 1700000476.745235}
+{"bus": "can0", "id": "00DA4078", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 6, "J04_HVAC_S5": -38.5}, "t": 1700000476.751701}
+{"bus": "can0", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": -631, "J02_Motor_S2": 102, "J02_Motor_S3": 1.28125, "J02_Motor_S5": 8}, "t": 1700000476.755665}
+{"bus": "can0", "id": "0C6CBE3A", "message": "J07_Door", "signals": {"J07_Door_S1": -34.5, "J07_Door_S12": -122, "J07_Door_S16": -327.63, "J07_Door_S2": 2.36633327896635e+34, "J07_Door_S3": -278.18, "J07_Door_S7": -327.68}, "t": 1700000476.765108}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 2, "J06_Motor_S2": 186.0, "J06_Motor_S3": 4}, "t": 1700000476.768455}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -33.5, "J07_Door_S12": -118, "J07_Door_S16": "Off7", "J07_Door_S2": 1.2261966265153394e-20, "J07_Door_S3": -278.91, "J07_Door_S7": -327.67}, "t": 1700000476.776454}
+{"bus": "can1", "id": "18FF0F7A", "message": "J08_Door", "signals": {"J08_Door_S1": -42.0, "J08_Door_S12": 86, "J08_Door_S2": -321.15000000000003, "J08_Door_S4": 380348.7, "J08_Door_S7": 0.0, "J08_Door_S8": -60, "J08_Door_S9": "Run0"}, "t": 1700000476.785454}
+{"bus": "can0", "id": "1C6C6938", "message": "J07_Door", "signals": {"J07_Door_S1": -36.5, "J07_Door_S12": -123, "J07_Door_S16": "Off2", "J07_Door_S2": 2.799367157377079e+32, "J07_Door_S3": -310.19, "J07_Door_S7": -327.67}, "t": 1700000476.788977}
+{"bus": "can0", "id": "18462571", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": "On3"}, "t": 1700000476.798014}
+{"bus": "can0", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -40.5, "J08_Door_S12": 48, "J08_Door_S2": -294.68, "J08_Door_S4": 1000313.0, "J08_Door_S7": 0.1, "J08_Door_S8": -16, "J08_Door_S9": "Error1"}, "t": 1700000476.805737}
+{"bus": "can1", "id": "08DA305C", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 11, "J04_HVAC_S5": -40.0}, "t": 1700000476.813893}
+{"bus": "can1", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 15, "J04_HVAC_S4": -0.4, "J04_HVAC_S5": -39.0, "J04_HVAC_S6": 96.78125}, "t": 1700000476.819216}
+{"bus": "can0", "id": "10F6B674", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.116, "J03_Motor_S2": -53}, "t": 1700000476.827682}
+{"bus": "can1", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": -2378, "J05_Body_S13": -327.68, "J05_Body_S16": -327.68, "J05_Body_S2": 0.0, "J05_Body_S20": 0.004, "J05_Body_S5": 686}, "t": 1700000476.834161}
+{"bus": "can1", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 7, "J04_HVAC_S5": -41.5}, "t": 1700000476.842554}
+{"bus": "can0", "id": "006CB8C7", "message": "J07_Door", "signals": {}, "t": 1700000476.845032}
+{"bus": "can0", "id": "0CF85F73", "message": "J00_Battery", "signals": {}, "t": 1700000476.85447}
+{"bus": "can0", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -40.5, "J08_Door_S12": 81, "J08_Door_S2": -287.72, "J08_Door_S4": 1499841.8, "J08_Door_S7": 0.0, "J08_Door_S8": 90, "J08_Door_S9": "Error1"}, "t": 1700000476.865331}
+{"bus": "can1", "id": "04FF21F8", "message": "J09_Battery", "signals": {"J09_Battery_S1": 18962633246, "J09_Battery_S12": 1, "J09_Battery_S15": 2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -124, "J09_Battery_S46": "NotAvailable0", "J09_Battery_S5": 0}, "t": 1700000476.873983}
+{"bus": "can1", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": 341985454.40000004, "J00_Battery_S4": -39.5}, "t": 1700000476.878797}
+{"bus": "can1", "id": "1CFF0F3F", "message": "J08_Door", "signals": {"J08_Door_S1": -39.0, "J08_Door_S12": 126, "J08_Door_S2": -318.7, "J08_Door_S4": 993118.8, "J08_Door_S7": 0.1, "J08_Door_S8": 30, "J08_Door_S9": "Run0"}, "t": 1700000476.880353}
+{"bus": "can1", "id": "10F85F3C", "message": "J00_Battery", "signals": {"J00_Battery_S1": -120783512.4, "J00_Battery_S4": -39.5}, "t": 1700000476.888572}
+{"bus": "can1", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 45785618465, "J09_Battery_S12": 0, "J09_Battery_S15": "Fault0", "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": "NotAvailable0", "J09_Battery_S5": 1}, "t": 1700000476.89675}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -40.0, "J07_Door_S12": -125, "J07_Door_S16": "Off0", "J07_Door_S2": -8.092163438531982e-22, "J07_Door_S3": -257.96000000000004, "J07_Door_S7": -327.68}, "t": 1700000476.898998}
+{"bus": "can0", "id": "1CA53B37", "message": "J02_Motor", "signals": {"J02_Motor_S1": -817, "J02_Motor_S2": 75, "J02_Motor_S3": -0.125, "J02_Motor_S5": 0}, "t": 1700000476.915131}
+{"bus": "can0", "id": "14F29578", "message": "J05_Body", "signals": {"J05_Body_S1": -616, "J05_Body_S13": -327.67, "J05_Body_S16": -327.67, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.009000000000000001, "J05_Body_S5": 575}, "t": 1700000476.923618}
+{"bus": "can0", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -39.0, "J08_Door_S12": 125, "J08_Door_S2": -295.96, "J08_Door_S4": 580082.9, "J08_Door_S7": 0.1, "J08_Door_S8": 126, "J08_Door_S9": "Error1"}, "t": 1700000476.928171}
+{"bus": "can0", "id": "18F85F51", "message": "J00_Battery", "signals": {"J00_Battery_S1": 278135548.0, "J00_Battery_S4": -39.5}, "t": 1700000476.935354}
+{"bus": "can1", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.242, "J03_Motor_S2": -42}, "t": 1700000476.940262}
+{"bus": "can0", "id": "18DA59A4", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 7, "J04_HVAC_S5": -40.5}, "t": 1700000476.942746}
+{"bus": "can1", "id": "18464940", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1", "J01_Steer_S2": "Init0"}, "t": 1700000476.943509}
+{"bus": "can0", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": -4020, "J02_Motor_S2": 16, "J02_Motor_S3": -1.15625, "J02_Motor_S5": 12}, "t": 1700000476.945788}
+{"bus": "can1", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 1, "J06_Motor_S2": 890.5, "J06_Motor_S3": -8}, "t": 1700000476.952362}
+{"bus": "can0", "id": "10FE81F9", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 7, "J06_Motor_S2": 468.5, "J06_Motor_S3": 2}, "t": 1700000476.956127}
+{"bus": "can0", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": 227191346.8, "J00_Battery_S4": -39.5}, "t": 1700000476.959071}
+{"bus": "can0", "id": "08465B1D", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1", "J01_Steer_S2": "On3"}, "t": 1700000476.960386}
+{"bus": "can1", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 7, "J04_HVAC_S5": -42.0}, "t": 1700000476.961394}
+{"bus": "can1", "id": "08FF2140", "message": "J09_Battery", "signals": {"J09_Battery_S1": 202761955572, "J09_Battery_S12": 0, "J09_Battery_S15": -2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -125, "J09_Battery_S46": "Init3", "J09_Battery_S5": 1}, "t": 1700000476.965885}
+{"bus": "can0", "id": "0C6C0EB2", "message": "J07_Door", "signals": {"J07_Door_S1": -38.0, "J07_Door_S12": -123, "J07_Door_S16": "Off0", "J07_Door_S2": 1.498340744411776e-20, "J07_Door_S3": -261.9, "J07_Door_S7": -327.65000000000003}, "t": 1700000476.973173}
+{"bus": "can0", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 356673907795, "J09_Battery_S12": 1, "J09_Battery_S15": "Fault0", "J09_Battery_S20": "Fault0", "J09_Battery_S36": -124, "J09_Battery_S46": "Error2", "J09_Battery_S5": 1}, "t": 1700000476.979936}
+{"bus": "can0", "id": "0CF85F73", "message": "J00_Battery", "signals": {"J00_Battery_S1": 181006711.20000002, "J00_Battery_S4": -39.5}, "t": 1700000476.984871}
+{"bus": "can0", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4, "J01_Steer_S2": "On3"}, "t": 1700000476.994524}
+{"bus": "can1", "id": "10FF21E4", "message": "J09_Battery", "signals": {"J09_Battery_S1": 396358818687, "J09_Battery_S12": 1, "J09_Battery_S15": "Fault0", "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": 0.1, "J09_Battery_S5": 0}, "t": 1700000476.994684}
+{"bus": "can1", "id": "04F85F93", "message": "J00_Battery", "signals": {"J00_Battery_S1": -249742747.60000002, "J00_Battery_S4": -39.5}, "t": 1700000476.999877}
+{"bus": "can1", "id": "086C0373", "message": "J07_Door", "signals": {"J07_Door_S1": -39.0, "J07_Door_S12": -120, "J07_Door_S16": -327.67, "J07_Door_S2": 8.371599926639371e-27, "J07_Door_S3": -283.08, "J07_Door_S7": -327.66}, "t": 1700000477.003064}
+{"bus": "can0", "id": "086C87CC", "message": "J07_Door", "signals": {"J07_Door_S1": -39.5, "J07_Door_S12": -118, "J07_Door_S16": -327.67, "J07_Door_S2": 3.3560986985097086e+25, "J07_Door_S3": -298.93, "J07_Door_S7": -327.66}, "t": 1700000477.005433}
+{"bus": "can1", "id": "14FF0F18", "message": "J08_Door", "signals": {"J08_Door_S1": "Init0", "J08_Door_S12": 39, "J08_Door_S2": -290.3, "J08_Door_S4": 170386.6, "J08_Door_S7": 0.0, "J08_Door_S8": 54, "J08_Door_S9": "Error1"}, "t": 1700000477.015604}
+{"bus": "can1", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 8, "J04_HVAC_S5": -41.5}, "t": 1700000477.023266}
+{"bus": "can1", "id": "10DA8D3B", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 0, "J04_HVAC_S5": -41.5}, "t": 1700000477.023524}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 7, "J06_Motor_S3": -8}, "t": 1700000477.024956}
+{"bus": "can0", "id": "1CDA99DA", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 2, "J04_HVAC_S5": -41.0}, "t": 1700000477.03333}
+{"bus": "can0", "id": "00DA14F4", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 2, "J04_HVAC_S5": -41.5}, "t": 1700000477.037388}
+{"bus": "can1", "id": "14F6B6A1", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.10400000000000001, "J03_Motor_S2": -25}, "t": 1700000477.039551}
+{"bus": "can1", "id": "0046C6A8", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": 0.001}, "t": 1700000477.046839}
+{"bus": "can1", "id": "00F6B6EB", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.115, "J03_Motor_S2": 14}, "t": 1700000477.048885}
+{"bus": "can1", "id": "18F85F42", "message": "J00_Battery", "signals": {"J00_Battery_S1": -57884001.2, "J00_Battery_S4": -40.0}, "t": 1700000477.053236}
+{"bus": "can0", "id": "0CF6B6BF", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.17500000000000002, "J03_Motor_S2": 15}, "t": 1700000477.066732}
+{"bus": "can0", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": "On0", "J01_Steer_S2": "On3"}, "t": 1700000477.068322}
+{"bus": "can1", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.011, "J03_Motor_S2": 9}, "t": 1700000477.07782}
+{"bus": "can0", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 96239079115, "J09_Battery_S12": 0, "J09_Battery_S15": -4, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": "Error2", "J09_Battery_S5": 0}, "t": 1700000477.09128}
+{"bus": "can1", "id": "08F6B652", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.075, "J03_Motor_S2": 8}, "t": 1700000477.100346}
+{"bus": "can0", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 3, "J04_HVAC_S5": -39.0}, "t": 1700000477.101912}
+{"bus": "can1", "id": "04F85F3A", "message": "J00_Battery", "signals": {"J00_Battery_S1": -326328124.0, "J00_Battery_S4": -40.0}, "t": 1700000477.111449}
+{"bus": "can1", "id": "04FF0FE2", "message": "J08_Door", "signals": {"J08_Door_S1": -41.0, "J08_Door_S12": 20, "J08_Door_S2": -302.23, "J08_Door_S4": 1500602.0, "J08_Door_S7": 0.1, "J08_Door_S8": -108, "J08_Door_S9": "Error1"}, "t": 1700000477.115093}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -38.5, "J08_Door_S12": 92, "J08_Door_S2": -311.79, "J08_Door_S4": 1596733.2000000002, "J08_Door_S7": 0.0, "J08_Door_S8": -42, "J08_Door_S9": "Error1"}, "t": 1700000477.128778}
+{"bus": "can0", "id": "1C463111", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1", "J01_Steer_S2": "Init0"}, "t": 1700000477.135938}
+{"bus": "can1", "id": "10F85FD5", "message": "J00_Battery", "signals": {"J00_Battery_S1": -35822881.2, "J00_Battery_S4": -40.0}, "t": 1700000477.142072}
+{"bus": "can1", "id": "1CFF2192", "message": "J09_Battery", "signals": {"J09_Battery_S1": 1095173688317, "J09_Battery_S12": 0, "J09_Battery_S15": -2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -125, "J09_Battery_S46": "Error2", "J09_Battery_S5": 0}, "t": 1700000477.154762}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S3": -272.66}, "t": 1700000477.161878}
+{"bus": "can0", "id": "08A5DE51", "message": "J02_Motor", "signals": {"J02_Motor_S1": 558, "J02_Motor_S2": -79, "J02_Motor_S3": -0.8125, "J02_Motor_S5": 2}, "t": 1700000477.171082}
+{"bus": "can1", "id": "04F85FA8", "message": "J00_Battery", "signals": {"J00_Battery_S1": 100896681.2, "J00_Battery_S4": -39.5}, "t": 1700000477.173078}
+{"bus": "can1", "id": "0CFF210E", "message": "J09_Battery", "signals": {"J09_Battery_S1": 573608111841, "J09_Battery_S12": 0, "J09_Battery_S15": 2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -124, "J09_Battery_S46": "Init3", "J09_Battery_S5": 1}, "t": 1700000477.182993}
+{"bus": "can0", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -41.0, "J08_Door_S12": 87, "J08_Door_S2": -305.22, "J08_Door_S4": 1037179.0, "J08_Door_S7": 0.1, "J08_Door_S8": 112, "J08_Door_S9": "Error1"}, "t": 1700000477.190036}
+{"bus": "can0", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4, "J01_Steer_S2": "Standby2"}, "t": 1700000477.195355}
+{"bus": "can0", "id": "1446A2EA", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "On3"}, "t": 1700000477.196065}
+{"bus": "can0", "id": "10FF0FD1", "message": "J08_Door", "signals": {"J08_Door_S1": "Init0"}, "t": 1700000477.199624}
+{"bus": "can1", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 11, "J06_Motor_S2": 1417.0, "J06_Motor_S3": 2}, "t": 1700000477.208174}
+{"bus": "can1", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {"J04_HVAC_Mux": 14, "J04_HVAC_S5": -41.0}, "t": 1700000477.212777}
+{"bus": "can0", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": "Fault5", "J07_Door_S12": -125, "J07_Door_S16": -327.62, "J07_Door_S2": 2.140169406486799e+27, "J07_Door_S3": -301.8, "J07_Door_S7": -327.67}, "t": 1700000477.21651}
+{"bus": "can0", "id": "18DA0AD2", "message": "J04_HVAC", "signals": {}, "t": 1700000477.226448}
+{"bus": "can0", "id": "00FE8185", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 10, "J06_Motor_S2": 421.5, "J06_Motor_S3": -6}, "t": 1700000477.227167}
+{"bus": "can1", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": -4063, "J02_Motor_S2": -50, "J02_Motor_S3": 1.125, "J02_Motor_S5": -2}, "t": 1700000477.234438}
+{"bus": "can1", "id": "1C6C18FB", "message": "J07_Door", "signals": {"J07_Door_S3": -298.89}, "t": 1700000477.245271}
+{"bus": "can0", "id": "00FE8199", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 7, "J06_Motor_S2": 1410.0, "J06_Motor_S3": 4}, "t": 1700000477.254609}
+{"bus": "can1", "id": "006CE69C", "message": "J07_Door", "signals": {"J07_Door_S1": -39.0, "J07_Door_S12": -122, "J07_Door_S16": "Off2", "J07_Door_S2": 2.767067095403842e+23, "J07_Door_S3": -312.83, "J07_Door_S7": -327.67}, "t": 1700000477.260534}
+{"bus": "can0", "id": "0CFE81C9", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 4, "J06_Motor_S1": 124, "J06_Motor_S2": 687.5, "J06_Motor_S3": 2}, "t": 1700000477.267109}
+{"bus": "can0", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": 828, "J02_Motor_S2": -26, "J02_Motor_S3": -0.25, "J02_Motor_S5": 12}, "t": 1700000477.268937}
+{"bus": "can0", "id": "1CFF0FBE", "message": "J08_Door", "signals": {"J08_Door_S1": -38.5, "J08_Door_S12": 35, "J08_Door_S2": -303.08, "J08_Door_S4": 887053.2000000001, "J08_Door_S7": 0.1, "J08_Door_S8": 112, "J08_Door_S9": "Run0"}, "t": 1700000477.274607}
+{"bus": "can1", "id": "14FE8109", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 4, "J06_Motor_S1": 178, "J06_Motor_S2": 1915.0, "J06_Motor_S3": 6}, "t": 1700000477.281034}
+{"bus": "can1", "id": "0CFF21F4", "message": "J09_Battery", "signals": {"J09_Battery_S1": 498957782969, "J09_Battery_S12": 0, "J09_Battery_S15": -4, "J09_Battery_S20": "Run1", "J09_Battery_S36": -125, "J09_Battery_S46": 0.1, "J09_Battery_S5": 1}, "t": 1700000477.285161}
+{"bus": "can1", "id": "10F29559", "message": "J05_Body", "signals": {"J05_Body_S1": -1275, "J05_Body_S13": -327.67, "J05_Body_S16": -327.68, "J05_Body_S2": -0.03125, "J05_Body_S20": 0.012, "J05_Body_S5": 459}, "t": 1700000477.29302}
+{"bus": "can0", "id": "08460999", "message": "J01_Steer", "signals": {"J01_Steer_S1": "Run1", "J01_Steer_S2": "Init0"}, "t": 1700000477.301778}
+{"bus": "can0", "id": "08FF0F9A", "message": "J08_Door", "signals": {"J08_Door_S1": -40.5, "J08_Door_S12": 108, "J08_Door_S2": -318.66, "J08_Door_S4": 1617600.8, "J08_Door_S7": 0.0, "J08_Door_S8": 42, "J08_Door_S9": "Error1"}, "t": 1700000477.309387}
+{"bus": "can0", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": 233, "J05_Body_S13": -327.67, "J05_Body_S16": -327.68, "J05_Body_S2": -0.0625, "J05_Body_S20": 0.015, "J05_Body_S5": 494}, "t": 1700000477.317797}
+{"bus": "can1", "id": "04A5A81D", "message": "J02_Motor", "signals": {"J02_Motor_S1": -3076, "J02_Motor_S2": 95, "J02_Motor_S3": -0.375, "J02_Motor_S5": -4}, "t": 1700000477.319623}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": "Init0", "J08_Door_S4": 1376537.4000000001}, "t": 1700000477.329364}
+{"bus": "can1", "id": "10A58E78", "message": "J02_Motor", "signals": {"J02_Motor_S1": -4149, "J02_Motor_S2": -94, "J02_Motor_S3": 1.34375, "J02_Motor_S5": 10}, "t": 1700000477.33438}
+{"bus": "can1", "id": "08A54437", "message": "J02_Motor", "signals": {"J02_Motor_S1": -2157, "J02_Motor_S2": -85, "J02_Motor_S3": -1.1875, "J02_Motor_S5": 14}, "t": 1700000477.336696}
+{"bus": "can0", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "Standby2"}, "t": 1700000477.343452}
+{"bus": "can0", "id": "04FF0FA0", "message": "J08_Door", "signals": {"J08_Door_S1": "Init0", "J08_Door_S12": 60, "J08_Door_S2": -317.96, "J08_Door_S4": 1173425.1, "J08_Door_S7": 0.1, "J08_Door_S8": -34, "J08_Door_S9": "Run0"}, "t": 1700000477.35289}
+{"bus": "can1", "id": "14F295F0", "message": "J05_Body", "signals": {"J05_Body_S1": -2936, "J05_Body_S13": -327.67, "J05_Body_S16": -327.67, "J05_Body_S2": 0.03125, "J05_Body_S20": 0.003, "J05_Body_S5": 557}, "t": 1700000477.366058}
+{"bus": "can0", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": -3451, "J02_Motor_S2": -93, "J02_Motor_S3": 1.875, "J02_Motor_S5": 0}, "t": 1700000477.374577}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S3": -282.01}, "t": 1700000477.384441}
+{"bus": "can1", "id": "1CA5B9EB", "message": "J02_Motor", "signals": {"J02_Motor_S1": 130, "J02_Motor_S2": -33, "J02_Motor_S3": -1.875, "J02_Motor_S5": 12}, "t": 1700000477.389546}
+{"bus": "can0", "id": "18F2955C", "message": "J05_Body", "signals": {"J05_Body_S1": -1915, "J05_Body_S13": -327.67, "J05_Body_S16": -327.68, "J05_Body_S2": -0.03125, "J05_Body_S20": 0.002, "J05_Body_S5": -51}, "t": 1700000477.39585}
+{"bus": "can0", "id": "1C4607C6", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "Standby2"}, "t": 1700000477.402754}
+{"bus": "can0", "id": "14F2956A", "message": "J05_Body", "signals": {"J05_Body_S1": 3165, "J05_Body_S13": -327.68, "J05_Body_S16": -327.67, "J05_Body_S2": -0.03125, "J05_Body_S20": 0.004, "J05_Body_S5": 265}, "t": 1700000477.413253}
+{"bus": "can0", "id": "0CFE81FB", "message": "J06_Motor", "signals": {}, "t": 1700000477.421111}
+{"bus": "can1", "id": "0CA5978B", "message": "J02_Motor", "signals": {"J02_Motor_S1": -740, "J02_Motor_S2": 126, "J02_Motor_S3": -1.6875, "J02_Motor_S5": 2}, "t": 1700000477.426214}
+{"bus": "can0", "id": "04FF0F7C", "message": "J08_Door", "signals": {"J08_Door_S1": -40.5, "J08_Door_S12": 117, "J08_Door_S2": -305.94, "J08_Door_S4": 362371.5, "J08_Door_S7": 0.1, "J08_Door_S8": -116, "J08_Door_S9": "Run0"}, "t": 1700000477.428679}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 12, "J06_Motor_S2": 544.0, "J06_Motor_S3": -2}, "t": 1700000477.437197}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -35.0, "J07_Door_S12": -120, "J07_Door_S16": "Off0", "J07_Door_S2": -3.706100797980845e+21, "J07_Door_S3": -265.58, "J07_Door_S7": -327.68}, "t": 1700000477.445215}
+{"bus": "can0", "id": "08F85FB9", "message": "J00_Battery", "signals": {"J00_Battery_S1": 375233037.6, "J00_Battery_S4": -39.5}, "t": 1700000477.449517}
+{"bus": "can0", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -33.0, "J07_Door_S12": -118, "J07_Door_S16": -327.67, "J07_Door_S2": -3.696895639951864e+31, "J07_Door_S3": -310.7, "J07_Door_S7": -327.66}, "t": 1700000477.451703}
+{"bus": "can0", "id": "1CFE8156", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 12, "J06_Motor_S2": 1922.5, "J06_Motor_S3": -4}, "t": 1700000477.459238}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {}, "t": 1700000477.465856}
+{"bus": "can1", "id": "0C46495E", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.4, "J01_Steer_S2": 0.001}, "t": 1700000477.471809}
+{"bus": "can1", "id": "0CF295CE", "message": "J05_Body", "signals": {"J05_Body_S1": 694, "J05_Body_S13": -327.67, "J05_Body_S16": -327.67, "J05_Body_S2": 0.0, "J05_Body_S20": 0.01, "J05_Body_S5": 162}, "t": 1700000477.472921}
+{"bus": "can0", "id": "10F85FA0", "message": "J00_Battery", "signals": {"J00_Battery_S1": 362700795.6, "J00_Battery_S4": -40.0}, "t": 1700000477.479347}
+{"bus": "can1", "id": "0C6C036A", "message": "J07_Door", "signals": {"J07_Door_S3": -322.11}, "t": 1700000477.48524}
+{"bus": "can0", "id": "10A507A4", "message": "J02_Motor", "signals": {"J02_Motor_S1": -1431, "J02_Motor_S2": -49, "J02_Motor_S3": 1.53125, "J02_Motor_S5": -6}, "t": 1700000477.493257}
+{"bus": "can0", "id": "0CF85F80", "message": "J00_Battery", "signals": {"J00_Battery_S1": -402480781.6, "J00_Battery_S4": -39.5}, "t": 1700000477.510336}
+{"bus": "can0", "id": "0CF29541", "message": "J05_Body", "signals": {"J05_Body_S1": 799, "J05_Body_S13": -327.67, "J05_Body_S16": -327.67, "J05_Body_S2": -0.03125, "J05_Body_S20": 0.003, "J05_Body_S5": 816}, "t": 1700000477.513909}
+{"bus": "can0", "id": "08F6B61A", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.163, "J03_Motor_S2": -62}, "t": 1700000477.519128}
+{"bus": "can0", "id": "18A5F20D", "message": "J02_Motor", "signals": {"J02_Motor_S1": -3635, "J02_Motor_S2": 20, "J02_Motor_S3": -0.65625, "J02_Motor_S5": -2}, "t": 1700000477.52391}
+{"bus": "can0", "id": "0CFE8172", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 10, "J06_Motor_S2": 28.5, "J06_Motor_S3": 0}, "t": 1700000477.532752}
+{"bus": "can1", "id": "0C4662D1", "message": "J01_Steer", "signals": {"J01_Steer_S1": -0.8, "J01_Steer_S2": "Standby2"}, "t": 1700000477.536088}
+{"bus": "can1", "id": "0CFF0F26", "message": "J08_Door", "signals": {"J08_Door_S1": -41.5, "J08_Door_S4": 1266824.4000000001}, "t": 1700000477.538777}
+{"bus": "can0", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -38.0, "J07_Door_S12": -120, "J07_Door_S16": -327.62, "J07_Door_S2": -3.7638545058449324e-11, "J07_Door_S3": -254.84, "J07_Door_S7": -327.65000000000003}, "t": 1700000477.549184}
+{"bus": "can0", "id": "10FF21C8", "message": "J09_Battery", "signals": {"J09_Battery_S1": 683919919757, "J09_Battery_S12": 1, "J09_Battery_S15": 2, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -125, "J09_Battery_S46": "Init3", "J09_Battery_S5": 1}, "t": 1700000477.549339}
+{"bus": "can1", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 808440629000, "J09_Battery_S12": 0, "J09_Battery_S15": -2, "J09_Battery_S20": "Run1", "J09_Battery_S36": -125, "J09_Battery_S46": 0.1, "J09_Battery_S5": 0}, "t": 1700000477.55896}
+{"bus": "can0", "id": "0CF6B629", "message": "J03_Motor", "signals": {"J03_Motor_S1": 0.23, "J03_Motor_S2": 59}, "t": 1700000477.564872}
+{"bus": "can1", "id": "0CFF21C0", "message": "J09_Battery", "signals": {"J09_Battery_S1": 762987471171, "J09_Battery_S12": 0, "J09_Battery_S15": 2, "J09_Battery_S20": "Fault0", "J09_Battery_S36": -124, "J09_Battery_S46": "NotAvailable0", "J09_Battery_S5": 1}, "t": 1700000477.574055}
+{"bus": "can0", "id": "14FE8144", "message": "J06_Motor", "signals": {"J06_Motor_Mux": 14, "J06_Motor_S2": 494.0, "J06_Motor_S3": -4}, "t": 1700000477.575707}
+{"bus": "can1", "id": "1CF2958E", "message": "J05_Body", "signals": {"J05_Body_S13": -327.68, "J05_Body_S16": -327.68, "J05_Body_S2": -0.03125}, "t": 1700000477.583574}
+{"bus": "can1", "id": "186CD6C2", "message": "J07_Door", "signals": {"J07_Door_S1": -36.5, "J07_Door_S12": -120, "J07_Door_S16": -327.63, "J07_Door_S2": -2.8397447904194993e-38, "J07_Door_S3": -273.03000000000003, "J07_Door_S7": -327.65000000000003}, "t": 1700000477.588816}

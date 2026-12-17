@@ -1,0 +1,689 @@
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 0.6875, "M01_HVAC_S2": -310.29, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 80, "M01_HVAC_S6": 10939927.49, "M01_HVAC_S7": 11090967.200000001, "M01_HVAC_S8": 0.1, "M01_HVAC_S9": 361.5}, "t": 1700000760.071238}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 366001444, "M04_Engine_S2": -8.002605745599586e+281, "M04_Engine_S3": 0.2}, "t": 1700000760.076759}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 3, "M03_HVAC_S2": "Run0"}, "t": 1700000760.085358}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 9, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": -29577, "M00_Motor_S3": 4.74044288514737e+286, "M00_Motor_S5": 193535.71875, "M00_Motor_S7": -327.68}, "t": 1700000760.08554}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -892753670, "M04_Engine_S2": 3.673169216088448e+64, "M04_Engine_S3": 0.2}, "t": 1700000760.090207}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 4.375, "M01_HVAC_S2": -323.13, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 149, "M01_HVAC_S6": 41491659.29, "M01_HVAC_S7": 17483301.48, "M01_HVAC_S8": 0.30000000000000004, "M01_HVAC_S9": 379.0}, "t": 1700000760.097015}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -475420668, "M06_Brake_S5": -0.002, "M06_Brake_S6": 3.5}, "t": 1700000760.106356}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -7.700129448690029e-294}, "t": 1700000760.110176}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 0, "M07_Door_S2": 154, "M07_Door_S21": -124}, "t": 1700000760.11834}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 8, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": -36731, "M00_Motor_S3": -6.520686799556159e+306, "M00_Motor_S5": 180412.5, "M00_Motor_S7": "Standby5"}, "t": 1700000760.121872}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 1.1875, "M01_HVAC_S2": -308.52, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 209, "M01_HVAC_S6": 4854808.5, "M01_HVAC_S7": 2988559.78, "M01_HVAC_S8": 0.4, "M01_HVAC_S9": 451.0}, "t": 1700000760.139155}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -6925882, "M02_Brake_S10": -0.4, "M02_Brake_S15": "Init1", "M02_Brake_S3": 101098.427, "M02_Brake_S31": "Init1", "M02_Brake_S6": "Off0"}, "t": 1700000760.140297}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -37.0, "M98_TwinExt_S2": -4818.5, "M98_TwinExt_S3": 4.6000000000000005, "M98_TwinExt_S4": 0.9375}, "t": 1700000760.143378}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 0, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": -21073, "M00_Motor_S3": 2.88244933857827e+223, "M00_Motor_S5": 2224.75, "M00_Motor_S7": "Standby5"}, "t": 1700000760.153471}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 177921717, "M04_Engine_S2": 5.719870036459264e-92, "M04_Engine_S3": 0.1}, "t": 1700000760.16419}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 7.399913142482681e-31}, "t": 1700000760.167082}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -3.486506588982606e-35}, "t": 1700000760.170178}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 12, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": 34639, "M00_Motor_S3": 5.0, "M00_Motor_S5": -207721.90625, "M00_Motor_S7": -327.66}, "t": 1700000760.178423}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 616199597, "M04_Engine_S2": 1.6685526843828587e+184, "M04_Engine_S3": 0.2}, "t": 1700000760.183969}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -40.0, "M05_Door_S2": -2.7896872574435943e+241, "M05_Door_S3": -82, "M05_Door_S4": "Error2"}, "t": 1700000760.187421}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.5, "M98_TwinExt_S2": -2172.5, "M98_TwinExt_S3": -1.5, "M98_TwinExt_S4": 0.4375}, "t": 1700000760.191786}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -38.5, "M98_TwinExt_S2": -1793.5, "M98_TwinExt_S3": 1.5, "M98_TwinExt_S4": 3.6875}, "t": 1700000760.194185}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 14, "M00_Motor_S1": "On1", "M00_Motor_S2": -38861, "M00_Motor_S3": -1.31863787114042e+43, "M00_Motor_S5": 152841.90625, "M00_Motor_S7": -327.76}, "t": 1700000760.199076}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -39.5, "M05_Door_S2": 4.0291288337596185e+257, "M05_Door_S3": 2, "M05_Door_S4": "Fault0"}, "t": 1700000760.202145}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.0, "M98_TwinExt_S2": 3546.5, "M98_TwinExt_S3": 4.7, "M98_TwinExt_S4": 2.8125}, "t": 1700000760.21184}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 4, "M03_HVAC_S2": "Run1"}, "t": 1700000760.216688}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 15, "M03_HVAC_S2": "Run1"}, "t": 1700000760.22189}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": "Run6", "M05_Door_S2": -8.388896687428666e+246, "M05_Door_S3": 69, "M05_Door_S4": "Fault0"}, "t": 1700000760.229975}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 1852807255, "M06_Brake_S5": 0.0, "M06_Brake_S6": -24.5}, "t": 1700000760.230891}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 577589697, "M06_Brake_S5": -0.001, "M06_Brake_S6": 13.5}, "t": 1700000760.238599}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 3, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": 3886, "M00_Motor_S3": 1.1920398683438926e+47, "M00_Motor_S5": -257937.34375, "M00_Motor_S7": -327.65000000000003}, "t": 1700000760.241699}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -1.2241896976505698e+19}, "t": 1700000760.246862}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 11931336, "M02_Brake_S10": 0.4, "M02_Brake_S15": "Off0", "M02_Brake_S3": 1773777.298, "M02_Brake_S31": "Init1", "M02_Brake_S6": -0.1}, "t": 1700000760.252061}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -37.0, "M98_TwinExt_S2": 279.0, "M98_TwinExt_S3": -5.9, "M98_TwinExt_S4": 1.28125}, "t": 1700000760.260498}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -1.9652293084118598e+247}, "t": 1700000760.263647}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -370811047, "M06_Brake_S5": 0.0, "M06_Brake_S6": -37.5}, "t": 1700000760.268873}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -38.5, "M98_TwinExt_S3": -8.1}, "t": 1700000760.272669}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 0.40625, "M01_HVAC_S2": -313.27, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 130, "M01_HVAC_S6": 40482872.44, "M01_HVAC_S7": 14192605.110000001, "M01_HVAC_S8": 0.4, "M01_HVAC_S9": 310.5}, "t": 1700000760.279299}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -32.5, "M05_Door_S3": 94}, "t": 1700000760.291291}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 12, "M00_Motor_S1": "On1", "M00_Motor_S2": -64322, "M00_Motor_S3": 2.787048939939499e+105, "M00_Motor_S5": 183384.5, "M00_Motor_S7": -327.7}, "t": 1700000760.300403}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {}, "t": 1700000760.30202}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1993908474, "M04_Engine_S2": 2.626691082028017e-198, "M04_Engine_S3": 0.2}, "t": 1700000760.308118}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 6, "M07_Door_S1": 1023613662, "M07_Door_S2": 712131, "M07_Door_S21": -120}, "t": 1700000760.317307}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 11, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": -62091, "M00_Motor_S3": 9.262217505280561e+22, "M00_Motor_S5": 209848.8125, "M00_Motor_S6": 35.0, "M00_Motor_S7": -327.65000000000003}, "t": 1700000760.319763}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 13, "M07_Door_S2": 661598, "M07_Door_S21": "Init6"}, "t": 1700000760.32868}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -36.0, "M05_Door_S2": 5.1727106801957285e+140, "M05_Door_S3": -98, "M05_Door_S4": -39.5}, "t": 1700000760.334942}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 9, "M00_Motor_S1": "On1", "M00_Motor_S2": 25057, "M00_Motor_S3": -8.639040200926747e+220, "M00_Motor_S5": -136881.875, "M00_Motor_S7": -327.74}, "t": 1700000760.341282}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 7.1875, "M01_HVAC_S2": -309.08, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 51, "M01_HVAC_S6": 33774119.65, "M01_HVAC_S7": 13536628.5, "M01_HVAC_S8": 0.30000000000000004, "M01_HVAC_S9": 240.0}, "t": 1700000760.351646}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 5, "M00_Motor_S1": "On1", "M00_Motor_S2": 2240, "M00_Motor_S3": 5.0, "M00_Motor_S5": -23210.3125, "M00_Motor_S7": -327.61}, "t": 1700000760.356554}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -3.699703255491526e-62}, "t": 1700000760.35737}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 2, "M07_Door_S2": 901063, "M07_Door_S21": "NotAvailable4"}, "t": 1700000760.364985}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 154095491, "M04_Engine_S2": -2.1976375019202725e-140, "M04_Engine_S3": 0.2}, "t": 1700000760.371569}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 7, "M03_HVAC_S2": "Run1"}, "t": 1700000760.374301}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -5.751747453387238e+146}, "t": 1700000760.387414}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 3, "M07_Door_S2": 616472, "M07_Door_S21": "Init6"}, "t": 1700000760.395951}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -434188353, "M04_Engine_S2": 4.524297093705944e+299, "M04_Engine_S3": 0.30000000000000004}, "t": 1700000760.411061}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -34.0, "M05_Door_S2": -5.955716068210411e-50, "M05_Door_S3": 34, "M05_Door_S4": "Fault3"}, "t": 1700000760.413906}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 1.1191768656968193e+304}, "t": 1700000760.414608}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 6, "M07_Door_S1": 368592494, "M07_Door_S2": 700167, "M07_Door_S21": "Init6"}, "t": 1700000760.422219}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 150097539, "M06_Brake_S5": -0.001, "M06_Brake_S6": 18.5}, "t": 1700000760.429343}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -67580810, "M06_Brake_S5": -0.001, "M06_Brake_S6": -38.0}, "t": 1700000760.436292}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 8525190, "M02_Brake_S10": 0.1, "M02_Brake_S15": "Init1", "M02_Brake_S3": 1431177.129, "M02_Brake_S31": "Init1", "M02_Brake_S6": -0.1}, "t": 1700000760.443085}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {}, "t": 1700000760.451797}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 0, "M07_Door_S2": 618872, "M07_Door_S21": -125}, "t": 1700000760.460013}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 4, "M07_Door_S2": 940400, "M07_Door_S21": -125}, "t": 1700000760.46433}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1904296482, "M04_Engine_S2": -2.141736233073236e+241, "M04_Engine_S3": 0.1}, "t": 1700000760.468454}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 2.5, "M01_HVAC_S2": -295.48, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 151, "M01_HVAC_S6": 28695907.1, "M01_HVAC_S7": 19132338.400000002, "M01_HVAC_S8": 0.7000000000000001, "M01_HVAC_S9": 397.0}, "t": 1700000760.470635}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {}, "t": 1700000760.472068}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -38.5, "M98_TwinExt_S2": -62.0, "M98_TwinExt_S3": -3.4000000000000004, "M98_TwinExt_S4": 0.3125}, "t": 1700000760.481612}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 3922798, "M02_Brake_S10": 0.7000000000000001, "M02_Brake_S15": "Off0", "M02_Brake_S3": -1081437.302, "M02_Brake_S31": "Init1", "M02_Brake_S6": -0.1}, "t": 1700000760.484852}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 9212938, "M02_Brake_S10": 0.6000000000000001, "M02_Brake_S15": "Init1", "M02_Brake_S3": -1465585.747, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Error1"}, "t": 1700000760.498025}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -38.5, "M05_Door_S2": -2.8303833878438623e+204, "M05_Door_S3": -34, "M05_Door_S4": "Fault3"}, "t": 1700000760.503407}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 5, "M03_HVAC_S2": "Run0"}, "t": 1700000760.510439}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 14, "M00_Motor_S1": "On1", "M00_Motor_S2": -13117, "M00_Motor_S3": 5.0, "M00_Motor_S5": 137564.3125, "M00_Motor_S7": -327.62}, "t": 1700000760.517801}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 8353384, "M02_Brake_S10": -0.7000000000000001, "M02_Brake_S15": "Off0", "M02_Brake_S3": 1071592.1400000001, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": -0.2}, "t": 1700000760.523322}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 15, "M07_Door_S2": 534834, "M07_Door_S21": "NotAvailable4", "M07_Door_S4": 1575, "M07_Door_S6": 10.700000000000001}, "t": 1700000760.532564}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 7, "M03_HVAC_S2": "Run0"}, "t": 1700000760.535568}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.0, "M98_TwinExt_S2": -2423.0, "M98_TwinExt_S3": 7.9, "M98_TwinExt_S4": 1.84375}, "t": 1700000760.541559}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 11, "M03_HVAC_S2": "Run1"}, "t": 1700000760.545773}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 6.50107663771708e-63}, "t": 1700000760.551589}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 0, "M07_Door_S2": 1006061, "M07_Door_S21": -123}, "t": 1700000760.552494}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -740308186, "M04_Engine_S2": 3.896732310251275e+132, "M04_Engine_S3": 0.1}, "t": 1700000760.564643}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1433098967, "M04_Engine_S2": 1.6979269551494363e-239, "M04_Engine_S3": 0.0}, "t": 1700000760.570374}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1895000554, "M04_Engine_S2": 1.0104166048257636e-115, "M04_Engine_S3": 0.30000000000000004}, "t": 1700000760.572099}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 9, "M07_Door_S2": 694802, "M07_Door_S21": -125}, "t": 1700000760.576032}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 7, "M07_Door_S2": 439572, "M07_Door_S21": "Run3"}, "t": 1700000760.580992}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 12, "M00_Motor_S1": "On1", "M00_Motor_S2": -55720, "M00_Motor_S3": -3.9026727578214416e+33, "M00_Motor_S5": -202941.09375, "M00_Motor_S7": -327.74}, "t": 1700000760.588326}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -755747734, "M04_Engine_S2": -6.121019064119881e-260, "M04_Engine_S3": 0.2}, "t": 1700000760.597104}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 0, "M03_HVAC_S2": "Run1"}, "t": 1700000760.605242}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 8, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": -15357, "M00_Motor_S3": 6.097769325075877e+212, "M00_Motor_S5": -170261.90625, "M00_Motor_S7": -327.75}, "t": 1700000760.612397}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 10, "M03_HVAC_S2": "Run0"}, "t": 1700000760.614858}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 0, "M03_HVAC_S2": "Run1"}, "t": 1700000760.623807}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 1197545773, "M06_Brake_S5": -0.002, "M06_Brake_S6": -7.5}, "t": 1700000760.630249}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -35.5, "M05_Door_S2": -2.307671008440221e+172, "M05_Door_S3": -92, "M05_Door_S4": -39.5}, "t": 1700000760.635836}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 678781040, "M06_Brake_S5": -0.002, "M06_Brake_S6": -27.0}, "t": 1700000760.646159}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 9, "M07_Door_S2": 78544, "M07_Door_S21": "Init6"}, "t": 1700000760.647596}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 2, "M03_HVAC_S2": "Run0"}, "t": 1700000760.648997}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 8, "M00_Motor_S1": "On1", "M00_Motor_S2": -47865, "M00_Motor_S3": 5.0, "M00_Motor_S5": 11395.84375, "M00_Motor_S7": -327.62}, "t": 1700000760.65625}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 3, "M07_Door_S2": 520194, "M07_Door_S21": "Init6"}, "t": 1700000760.664648}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 4, "M07_Door_S2": 259475, "M07_Door_S21": "NotAvailable4"}, "t": 1700000760.67289}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 4, "M03_HVAC_S2": "Run0"}, "t": 1700000760.682763}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.0, "M98_TwinExt_S2": 2541.0, "M98_TwinExt_S3": 0.4, "M98_TwinExt_S4": 0.15625}, "t": 1700000760.685061}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {}, "t": 1700000760.686774}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 1, "M03_HVAC_S2": "Run0"}, "t": 1700000760.692061}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.5, "M98_TwinExt_S2": -8916.0, "M98_TwinExt_S3": -6.300000000000001, "M98_TwinExt_S4": 2.25}, "t": 1700000760.697109}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1609439223, "M04_Engine_S2": 1.5716664335782397e-282, "M04_Engine_S3": 0.30000000000000004}, "t": 1700000760.702718}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 1147222441, "M06_Brake_S5": -0.001, "M06_Brake_S6": 22.0}, "t": 1700000760.703872}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -38.0, "M98_TwinExt_S2": -15981.5, "M98_TwinExt_S3": 11.5, "M98_TwinExt_S4": 3.59375}, "t": 1700000760.712398}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 0, "M03_HVAC_S2": "Run0"}, "t": 1700000760.718415}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -296859486, "M06_Brake_S5": -0.001, "M06_Brake_S6": -37.5}, "t": 1700000760.722976}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 16349078, "M02_Brake_S10": -0.6000000000000001, "M02_Brake_S15": "Init1", "M02_Brake_S3": 1442734.553, "M02_Brake_S31": "Init1", "M02_Brake_S6": -0.2}, "t": 1700000760.731819}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -155857143, "M04_Engine_S2": 5.232548334932156e-66}, "t": 1700000760.732261}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 1596500, "M02_Brake_S10": -0.8, "M02_Brake_S15": "Init1", "M02_Brake_S3": -678458.944, "M02_Brake_S31": "Init1", "M02_Brake_S6": "Error1"}, "t": 1700000760.734437}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 15, "M07_Door_S2": 614133, "M07_Door_S21": -120, "M07_Door_S4": 212, "M07_Door_S6": 8.8}, "t": 1700000760.747612}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 10, "M07_Door_S2": 598584, "M07_Door_S21": -123}, "t": 1700000760.755752}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -647793366, "M04_Engine_S2": -7.164538225813525e-296, "M04_Engine_S3": 0.1}, "t": 1700000760.758656}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -1230887595, "M06_Brake_S5": 0.001, "M06_Brake_S6": -30.5}, "t": 1700000760.765658}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 8, "M00_Motor_S1": "On1", "M00_Motor_S2": -30622, "M00_Motor_S3": -1.0145427195416847e+102, "M00_Motor_S5": -54600.3125, "M00_Motor_S7": -327.72}, "t": 1700000760.775054}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 0.40625, "M01_HVAC_S2": -325.84000000000003, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 14, "M01_HVAC_S6": 38713619.64, "M01_HVAC_S7": 9083033.24, "M01_HVAC_S8": 0.7000000000000001, "M01_HVAC_S9": -11.0}, "t": 1700000760.784745}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -40.0, "M05_Door_S2": -4.9189982006719173e-256, "M05_Door_S3": -127, "M05_Door_S4": -39.5}, "t": 1700000760.788463}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -38.5, "M98_TwinExt_S2": -6223.0, "M98_TwinExt_S3": -6.1000000000000005, "M98_TwinExt_S4": 1.15625}, "t": 1700000760.794854}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {}, "t": 1700000760.795971}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -486160306, "M06_Brake_S5": -0.002, "M06_Brake_S6": 15.5}, "t": 1700000760.80199}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 9, "M03_HVAC_S2": "Run1"}, "t": 1700000760.809397}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.5, "M98_TwinExt_S3": 9.600000000000001}, "t": 1700000760.823263}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -9988360, "M02_Brake_S10": 0.1, "M02_Brake_S15": "Init1", "M02_Brake_S3": 377985.498, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": -0.2}, "t": 1700000760.825277}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1465141218, "M04_Engine_S2": -1.3029559411258211e+113, "M04_Engine_S3": 0.30000000000000004}, "t": 1700000760.830327}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 11509118, "M02_Brake_S10": 0.7000000000000001, "M02_Brake_S15": "Off0", "M02_Brake_S3": -869160.348, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Error1"}, "t": 1700000760.8383}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 4, "M00_Motor_S1": "On1", "M00_Motor_S2": -56089, "M00_Motor_S3": -1.0281955777771298e+201, "M00_Motor_S5": 150258.0625, "M00_Motor_S7": -327.68}, "t": 1700000760.839764}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.5, "M98_TwinExt_S2": 4274.5, "M98_TwinExt_S3": 1.0, "M98_TwinExt_S4": 0.4375}, "t": 1700000760.843343}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 10, "M03_HVAC_S2": "Run1"}, "t": 1700000760.854875}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 1, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": -12099, "M00_Motor_S3": 5.0, "M00_Motor_S5": -50648.375, "M00_Motor_S7": -327.62}, "t": 1700000760.860699}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -36.5, "M98_TwinExt_S2": -3320.5, "M98_TwinExt_S3": -9.4, "M98_TwinExt_S4": 2.5625}, "t": 1700000760.867887}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 4785306, "M02_Brake_S10": "Standby3", "M02_Brake_S15": "Init1", "M02_Brake_S3": -1640484.645, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": -0.1}, "t": 1700000760.873623}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.0, "M98_TwinExt_S2": -10001.0, "M98_TwinExt_S3": 1.0, "M98_TwinExt_S4": 0.40625}, "t": 1700000760.875869}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 8, "M07_Door_S2": 486738, "M07_Door_S21": -125}, "t": 1700000760.88517}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -38.5, "M05_Door_S2": -1.1913122456481813e-250, "M05_Door_S3": 82, "M05_Door_S4": "Fault3"}, "t": 1700000760.886914}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -39.5, "M05_Door_S2": 1.1007530192150304e-63, "M05_Door_S3": -46, "M05_Door_S4": "Fault3"}, "t": 1700000760.887023}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1342609304, "M04_Engine_S2": -2.0294968403748067e-167, "M04_Engine_S3": 0.1}, "t": 1700000760.891345}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 1266036881, "M06_Brake_S5": -0.002, "M06_Brake_S6": -26.0}, "t": 1700000760.892046}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 3, "M03_HVAC_S2": "Run1"}, "t": 1700000760.897818}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -40.0, "M05_Door_S2": -7.518488925791283e+163, "M05_Door_S3": -28, "M05_Door_S4": "Fault0"}, "t": 1700000760.913033}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 2085617189, "M06_Brake_S5": -0.002, "M06_Brake_S6": 15.5}, "t": 1700000760.918399}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": "Run11", "M05_Door_S2": -8.5390087592719e-269, "M05_Door_S3": 7, "M05_Door_S4": "Error2"}, "t": 1700000760.926993}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 1019194358, "M06_Brake_S5": 0.0, "M06_Brake_S6": 17.5}, "t": 1700000760.937014}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 6, "M07_Door_S1": 502612347, "M07_Door_S2": 878125, "M07_Door_S21": "NotAvailable4"}, "t": 1700000760.941736}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 11, "M00_Motor_S1": "On1", "M00_Motor_S2": 41264, "M00_Motor_S3": 1.2303380539297833e+304, "M00_Motor_S5": 246201.0625, "M00_Motor_S6": 27.5, "M00_Motor_S7": -327.74}, "t": 1700000760.955827}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -40.0, "M05_Door_S2": 5.278026489105202e+34, "M05_Door_S3": -125, "M05_Door_S4": "Error2"}, "t": 1700000760.963875}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -38.0, "M05_Door_S2": -1.1285900975296145e-135, "M05_Door_S3": -42, "M05_Door_S4": "Fault3"}, "t": 1700000760.978351}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -35.5, "M05_Door_S2": 3.7244434503522507e+113, "M05_Door_S3": 19, "M05_Door_S4": "Fault0"}, "t": 1700000760.990666}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1764498000, "M04_Engine_S2": 1.3287779692305032e-53, "M04_Engine_S3": 0.1}, "t": 1700000760.995395}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 12, "M07_Door_S2": 788178, "M07_Door_S21": "Run3"}, "t": 1700000761.00244}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -1.5775783415412625e+145}, "t": 1700000761.007144}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -32.5, "M05_Door_S2": 5.8945141300429184e+228, "M05_Door_S3": 27, "M05_Door_S4": "Fault0"}, "t": 1700000761.013958}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -33.5, "M05_Door_S2": 1.4489862561334254e-13, "M05_Door_S3": 82, "M05_Door_S4": "Error2"}, "t": 1700000761.025259}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -36.5, "M98_TwinExt_S2": 6116.0, "M98_TwinExt_S3": 6.0, "M98_TwinExt_S4": 3.40625}, "t": 1700000761.027832}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -6.389872364428705e-230}, "t": 1700000761.030921}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -1283098895, "M06_Brake_S5": -0.001, "M06_Brake_S6": -17.5}, "t": 1700000761.038191}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 11, "M03_HVAC_S2": "Run1"}, "t": 1700000761.043227}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -7435678, "M02_Brake_S10": 0.6000000000000001, "M02_Brake_S15": "Off0", "M02_Brake_S3": -311762.168, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Error1"}, "t": 1700000761.048544}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 5, "M07_Door_S2": 902870, "M07_Door_S20": -219.57, "M07_Door_S21": -118, "M07_Door_S3": -2, "M07_Door_S5": 0.085}, "t": 1700000761.057044}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -4.3890205653978435e-197}, "t": 1700000761.063378}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 12, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": -29985, "M00_Motor_S3": 5.03629786135766, "M00_Motor_S5": 79229.34375, "M00_Motor_S7": -327.74}, "t": 1700000761.066278}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 2.78125, "M01_HVAC_S2": -288.16, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 186, "M01_HVAC_S6": 40127024.370000005, "M01_HVAC_S7": 1870923.06, "M01_HVAC_S8": 0.2, "M01_HVAC_S9": 191.5}, "t": 1700000761.074239}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 9785434, "M02_Brake_S10": -0.8, "M02_Brake_S15": "Off0", "M02_Brake_S3": 2044240.158, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": -0.2}, "t": 1700000761.084229}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 0, "M03_HVAC_S2": "Run1"}, "t": 1700000761.092002}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 501172947, "M06_Brake_S5": -0.002, "M06_Brake_S6": 1.0}, "t": 1700000761.10551}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 6.78125, "M01_HVAC_S2": -320.34000000000003, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 55, "M01_HVAC_S6": 39565959.95, "M01_HVAC_S7": 126350.93000000001, "M01_HVAC_S8": 0.30000000000000004, "M01_HVAC_S9": 445.0}, "t": 1700000761.113304}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 2.506995202450898e-78}, "t": 1700000761.118358}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 5, "M00_Motor_S1": "On1", "M00_Motor_S2": 25559, "M00_Motor_S3": 5.0, "M00_Motor_S5": 152480.34375, "M00_Motor_S7": -327.75}, "t": 1700000761.121389}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 14, "M00_Motor_S1": "On1", "M00_Motor_S2": 39782, "M00_Motor_S3": -6.817671382914895e+139, "M00_Motor_S5": 39508.40625, "M00_Motor_S7": -327.73}, "t": 1700000761.125592}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": "Run6", "M05_Door_S2": -1.4054265973816012e-219, "M05_Door_S3": -112, "M05_Door_S4": -39.5}, "t": 1700000761.128962}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -38.5, "M05_Door_S2": 1.138314717638647e-248, "M05_Door_S3": -103, "M05_Door_S4": "Fault0"}, "t": 1700000761.145262}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -33.5, "M05_Door_S3": -88}, "t": 1700000761.147685}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 581749606, "M04_Engine_S2": 1.4394187664163032e+259, "M04_Engine_S3": 0.0}, "t": 1700000761.155895}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 0, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": 61639, "M00_Motor_S3": -5.951722501473262e+189, "M00_Motor_S5": -14190.9375, "M00_Motor_S7": -327.73}, "t": 1700000761.177825}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -624195087, "M06_Brake_S5": 0.0, "M06_Brake_S6": 10.5}, "t": 1700000761.181933}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -1.1445928484346239e+198}, "t": 1700000761.184706}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 12958374, "M02_Brake_S10": 0.7000000000000001, "M02_Brake_S15": "Init1", "M02_Brake_S3": 1541210.235, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": -0.1}, "t": 1700000761.191973}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1433184883, "M04_Engine_S2": -6.418963296321512e+51, "M04_Engine_S3": 0.2}, "t": 1700000761.208444}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 10, "M07_Door_S2": 312361, "M07_Door_S21": "NotAvailable4"}, "t": 1700000761.21634}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -38.5, "M98_TwinExt_S3": -10.4}, "t": 1700000761.225584}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 1.0625, "M01_HVAC_S2": -320.08, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 100, "M01_HVAC_S6": 10340775.43, "M01_HVAC_S7": 3507941.9699999997, "M01_HVAC_S8": 0.30000000000000004, "M01_HVAC_S9": 141.5}, "t": 1700000761.232658}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 496155689, "M06_Brake_S5": 0.001, "M06_Brake_S6": 18.0}, "t": 1700000761.24722}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 1, "M03_HVAC_S2": "Run1"}, "t": 1700000761.260164}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -39.5, "M05_Door_S2": -3.432039374465317e+240, "M05_Door_S3": 89, "M05_Door_S4": -39.5}, "t": 1700000761.269991}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 15, "M03_HVAC_S2": "Run0"}, "t": 1700000761.271413}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {}, "t": 1700000761.280529}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -317163427, "M06_Brake_S5": 0.0, "M06_Brake_S6": -21.5}, "t": 1700000761.281581}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -1453140973, "M06_Brake_S5": 0.0, "M06_Brake_S6": -32.5}, "t": 1700000761.285607}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 1.584995250333625e+270}, "t": 1700000761.292365}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -38.5, "M98_TwinExt_S2": -8028.5, "M98_TwinExt_S3": 1.8, "M98_TwinExt_S4": 0.9375}, "t": 1700000761.299334}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 2145853185, "M06_Brake_S5": -0.001, "M06_Brake_S6": -39.5}, "t": 1700000761.300351}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1995104967, "M04_Engine_S2": -6.854072902840439e-262, "M04_Engine_S3": 0.1}, "t": 1700000761.305463}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 8, "M00_Motor_S1": "On1", "M00_Motor_S2": 17555, "M00_Motor_S3": 5.0, "M00_Motor_S5": 93098.875, "M00_Motor_S7": "Standby5"}, "t": 1700000761.30661}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1196245167, "M04_Engine_S2": 1.4926706299296405e+69, "M04_Engine_S3": 0.30000000000000004}, "t": 1700000761.309522}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 7019419, "M06_Brake_S5": -0.001, "M06_Brake_S6": 10.5}, "t": 1700000761.315171}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 11, "M07_Door_S2": 58609, "M07_Door_S21": "Init6"}, "t": 1700000761.317558}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -1592486773, "M06_Brake_S5": 0.001, "M06_Brake_S6": -24.0}, "t": 1700000761.323806}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 1167664433, "M06_Brake_S5": 0.001, "M06_Brake_S6": 17.5}, "t": 1700000761.332249}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 2811126, "M02_Brake_S10": -0.30000000000000004, "M02_Brake_S15": "Init1", "M02_Brake_S3": 36014.12, "M02_Brake_S31": "Init1", "M02_Brake_S6": "Off0"}, "t": 1700000761.340489}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 4, "M03_HVAC_S2": "Run0"}, "t": 1700000761.341905}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 3, "M03_HVAC_S2": "Run0"}, "t": 1700000761.347538}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 11, "M03_HVAC_S2": "Run0"}, "t": 1700000761.349378}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1147712523, "M04_Engine_S2": 2.4028783126556916e+31, "M04_Engine_S3": 0.2}, "t": 1700000761.353406}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 6.75, "M01_HVAC_S2": -313.95, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 177, "M01_HVAC_S6": 14852148.89, "M01_HVAC_S7": 13378273.72, "M01_HVAC_S8": 0.0, "M01_HVAC_S9": -13.5}, "t": 1700000761.355269}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -2117863883, "M06_Brake_S5": 0.0, "M06_Brake_S6": -23.5}, "t": 1700000761.364573}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 2.59375, "M01_HVAC_S2": -287.97, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 144, "M01_HVAC_S6": 6152494.390000001, "M01_HVAC_S7": 7286603.680000001, "M01_HVAC_S8": 0.4, "M01_HVAC_S9": -16.0}, "t": 1700000761.368722}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 2.0625, "M01_HVAC_S2": -294.36, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 95, "M01_HVAC_S6": 29376635.73, "M01_HVAC_S7": 7559664.960000001, "M01_HVAC_S8": 0.30000000000000004, "M01_HVAC_S9": 279.0}, "t": 1700000761.369581}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -35.5, "M05_Door_S2": -3.966752294840833e+26, "M05_Door_S3": 54, "M05_Door_S4": "Error2"}, "t": 1700000761.379301}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 8.869127078391239e-109}, "t": 1700000761.384341}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 15, "M07_Door_S2": 173159, "M07_Door_S21": "NotAvailable4", "M07_Door_S4": -1470, "M07_Door_S6": 5.300000000000001}, "t": 1700000761.387254}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 3598378, "M02_Brake_S10": 0.5, "M02_Brake_S15": "Off0", "M02_Brake_S3": 1280912.753, "M02_Brake_S31": "Init1", "M02_Brake_S6": "Off0"}, "t": 1700000761.396602}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -1.2346215396174749e+215}, "t": 1700000761.400647}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 305703355, "M04_Engine_S2": -5.0112654006033034e-200, "M04_Engine_S3": 0.2}, "t": 1700000761.406347}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 1.9375, "M01_HVAC_S2": -322.94, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 251, "M01_HVAC_S6": 17531894.400000002, "M01_HVAC_S7": 19058104.060000002, "M01_HVAC_S8": 0.30000000000000004, "M01_HVAC_S9": 34.5}, "t": 1700000761.41181}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 658617163, "M04_Engine_S2": 5.855884002715815e+245, "M04_Engine_S3": 0.1}, "t": 1700000761.421112}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 1, "M07_Door_S2": 246796, "M07_Door_S21": "NotAvailable4"}, "t": 1700000761.437603}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 13, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": -56999, "M00_Motor_S3": 5.205707543504768e+261, "M00_Motor_S5": -145404.84375, "M00_Motor_S7": -327.68}, "t": 1700000761.445237}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 3102208, "M02_Brake_S10": 0.5, "M02_Brake_S15": "Off0", "M02_Brake_S3": 97510.69, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": -0.2}, "t": 1700000761.45212}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 11333348, "M02_Brake_S10": 0.7000000000000001, "M02_Brake_S15": "Off0", "M02_Brake_S3": 800723.881, "M02_Brake_S31": "Init1", "M02_Brake_S6": "Off0"}, "t": 1700000761.453743}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 15595450, "M02_Brake_S10": 0.7000000000000001, "M02_Brake_S15": "Off0", "M02_Brake_S3": 194762.559, "M02_Brake_S31": "Init1", "M02_Brake_S6": -0.1}, "t": 1700000761.454693}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -695724720, "M04_Engine_S2": -7.882475078170245e-128, "M04_Engine_S3": 0.0}, "t": 1700000761.455066}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 9665988, "M02_Brake_S10": -0.30000000000000004, "M02_Brake_S15": "Init1", "M02_Brake_S3": -76656.14, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Off0"}, "t": 1700000761.458787}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {}, "t": 1700000761.468729}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -35.0, "M05_Door_S2": -3.6652712492331317e+92, "M05_Door_S3": -71, "M05_Door_S4": -39.5}, "t": 1700000761.470422}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1842457971, "M04_Engine_S2": 3.68916037014714e+19, "M04_Engine_S3": 0.1}, "t": 1700000761.471783}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 6, "M07_Door_S1": 877325566, "M07_Door_S2": 528849, "M07_Door_S21": -123}, "t": 1700000761.48248}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 2098800854, "M06_Brake_S5": -0.001, "M06_Brake_S6": 0.5}, "t": 1700000761.483957}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 7.726972963619386e+190}, "t": 1700000761.488342}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -15773738, "M02_Brake_S10": 0.4, "M02_Brake_S15": "Init1", "M02_Brake_S3": -2007002.869, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": -0.2}, "t": 1700000761.489138}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": "Run11", "M05_Door_S2": 5.26902878262268e-165, "M05_Door_S3": 70, "M05_Door_S4": "Fault0"}, "t": 1700000761.490875}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -40.0, "M98_TwinExt_S2": -9584.0, "M98_TwinExt_S3": -7.6000000000000005, "M98_TwinExt_S4": 3.8125}, "t": 1700000761.49297}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -38.0, "M05_Door_S2": -3.228517498247683e-286, "M05_Door_S3": 27, "M05_Door_S4": "Fault0"}, "t": 1700000761.496252}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 1.027389805758309e-271}, "t": 1700000761.507001}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -38.5, "M05_Door_S2": -5.059032133102675e-82, "M05_Door_S3": 63, "M05_Door_S4": "Fault0"}, "t": 1700000761.511386}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -2130361436, "M06_Brake_S5": -0.002, "M06_Brake_S6": -17.5}, "t": 1700000761.513989}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 291423013, "M06_Brake_S5": -0.002, "M06_Brake_S6": -3.0}, "t": 1700000761.514074}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": "Off7", "M05_Door_S2": -2.4938283949353444e-239, "M05_Door_S3": -117, "M05_Door_S4": "Error2"}, "t": 1700000761.518368}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 0, "M03_HVAC_S2": "Run0"}, "t": 1700000761.525293}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 13, "M03_HVAC_S2": "Run0"}, "t": 1700000761.526199}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -2.369949253876557e-214}, "t": 1700000761.531415}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1709683632, "M04_Engine_S2": -1.7407412907889937e+105, "M04_Engine_S3": 0.30000000000000004}, "t": 1700000761.53573}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 2013100457, "M06_Brake_S5": 0.0, "M06_Brake_S6": -21.0}, "t": 1700000761.540546}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 3, "M07_Door_S2": 47709, "M07_Door_S21": "Run3"}, "t": 1700000761.554393}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 11, "M00_Motor_S1": "On1", "M00_Motor_S2": -51639, "M00_Motor_S3": 5.93381925016554e+289, "M00_Motor_S5": -128174.1875, "M00_Motor_S6": 65.5, "M00_Motor_S7": -327.67}, "t": 1700000761.556875}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 0, "M03_HVAC_S2": "Run1"}, "t": 1700000761.563764}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -81357696, "M06_Brake_S5": 0.001, "M06_Brake_S6": -37.5}, "t": 1700000761.574848}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -38.5, "M05_Door_S2": 1717258.8863340965, "M05_Door_S3": -58, "M05_Door_S4": "Fault3"}, "t": 1700000761.583261}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 221339781, "M06_Brake_S5": 0.001, "M06_Brake_S6": -35.5}, "t": 1700000761.587444}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 3, "M00_Motor_S1": "On1", "M00_Motor_S2": -49706, "M00_Motor_S3": -4.749082424310172e+185, "M00_Motor_S5": -234326.84375, "M00_Motor_S7": -327.76}, "t": 1700000761.592238}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 6.125, "M01_HVAC_S2": -321.85, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 82, "M01_HVAC_S6": 40100556.9, "M01_HVAC_S7": 7897578.73, "M01_HVAC_S8": 0.7000000000000001, "M01_HVAC_S9": -7.5}, "t": 1700000761.593471}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 2, "M07_Door_S2": 141019, "M07_Door_S21": "Init6"}, "t": 1700000761.595418}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -9.847100042302644e+79}, "t": 1700000761.603574}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 5.3215942073537704e-157}, "t": 1700000761.611388}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 7.25, "M01_HVAC_S2": -297.72, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 54, "M01_HVAC_S6": 28246211.330000002, "M01_HVAC_S7": 2460492.1399999997, "M01_HVAC_S8": 0.0, "M01_HVAC_S9": 43.0}, "t": 1700000761.615152}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 0, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": -36180, "M00_Motor_S3": 5.0, "M00_Motor_S5": -27737.71875, "M00_Motor_S7": -327.64}, "t": 1700000761.628539}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 3, "M03_HVAC_S2": "Run0"}, "t": 1700000761.629289}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -37.5, "M05_Door_S2": -6.883712368389399e+41, "M05_Door_S3": 125, "M05_Door_S4": "Error2"}, "t": 1700000761.635451}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -2585146, "M02_Brake_S10": -0.1, "M02_Brake_S15": "Init1", "M02_Brake_S3": 1773723.636, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Error1"}, "t": 1700000761.641879}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -36.0, "M05_Door_S2": 5.842668887584801e+124, "M05_Door_S3": 88, "M05_Door_S4": -39.5}, "t": 1700000761.646321}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 1, "M03_HVAC_S2": "Run0"}, "t": 1700000761.649289}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 9, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": 46321, "M00_Motor_S3": 5.004770155328189, "M00_Motor_S5": 21082.875, "M00_Motor_S7": -327.74}, "t": 1700000761.650736}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -36.5, "M98_TwinExt_S2": -362.0, "M98_TwinExt_S3": -11.5, "M98_TwinExt_S4": 1.5}, "t": 1700000761.652135}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 5.53125, "M01_HVAC_S3": -39.5, "M01_HVAC_S6": 13607575.55, "M01_HVAC_S8": 0.6000000000000001, "M01_HVAC_S9": 57.5}, "t": 1700000761.659691}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 6, "M07_Door_S1": -239801530, "M07_Door_S2": 425863, "M07_Door_S21": -123}, "t": 1700000761.665138}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 6, "M07_Door_S1": 84483210, "M07_Door_S2": 287498, "M07_Door_S21": "NotAvailable4"}, "t": 1700000761.67012}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {}, "t": 1700000761.679761}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -40.0, "M05_Door_S2": 9.344583675157678e+21, "M05_Door_S3": 36, "M05_Door_S4": -39.5}, "t": 1700000761.685189}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -40.0, "M05_Door_S2": 2.3765643556771146e+283, "M05_Door_S3": 121, "M05_Door_S4": "Fault0"}, "t": 1700000761.690792}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 1810888941, "M06_Brake_S5": 0.001, "M06_Brake_S6": -18.0}, "t": 1700000761.691672}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 4, "M00_Motor_S1": "On1", "M00_Motor_S2": 39810, "M00_Motor_S3": 5.0, "M00_Motor_S5": -107683.1875, "M00_Motor_S7": -327.72}, "t": 1700000761.702292}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -11984976, "M02_Brake_S10": "Standby3", "M02_Brake_S15": "Off0", "M02_Brake_S3": 1382341.5590000001, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Error1"}, "t": 1700000761.705713}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 0, "M07_Door_S2": 710436, "M07_Door_S21": "NotAvailable4"}, "t": 1700000761.720723}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1472828772, "M04_Engine_S2": -9.477524677147008e-32}, "t": 1700000761.726888}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 5, "M03_HVAC_S2": "Run0"}, "t": 1700000761.72754}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 15, "M03_HVAC_S2": "Run0"}, "t": 1700000761.733099}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 15, "M07_Door_S2": 478309, "M07_Door_S21": -123, "M07_Door_S4": -1962, "M07_Door_S6": 0.0}, "t": 1700000761.733901}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -40.0, "M98_TwinExt_S2": 8287.0, "M98_TwinExt_S3": 2.3000000000000003, "M98_TwinExt_S4": 2.40625}, "t": 1700000761.740446}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 1, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": 15788, "M00_Motor_S3": -1.2273421311088154e+90, "M00_Motor_S5": -204291.25, "M00_Motor_S7": -327.73}, "t": 1700000761.741536}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 1.5502758149494717e+69}, "t": 1700000761.747135}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1684890786, "M04_Engine_S2": 1.2494732043855828e+292, "M04_Engine_S3": 0.30000000000000004}, "t": 1700000761.751881}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -35.5, "M05_Door_S2": 9.927180323673852e+121, "M05_Door_S3": -88, "M05_Door_S4": "Error2"}, "t": 1700000761.760726}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -35.0, "M05_Door_S2": 1.5957255024695417e-105, "M05_Door_S3": 99, "M05_Door_S4": "Fault3"}, "t": 1700000761.766431}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 5.78125, "M01_HVAC_S2": -300.48, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 27, "M01_HVAC_S6": 27862955.240000002, "M01_HVAC_S7": 14231073.43, "M01_HVAC_S8": 0.6000000000000001, "M01_HVAC_S9": 23.5}, "t": 1700000761.77178}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 868702149, "M04_Engine_S2": -2.73589980520701e-107, "M04_Engine_S3": 0.0}, "t": 1700000761.775725}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.0, "M98_TwinExt_S2": 9529.5, "M98_TwinExt_S3": 9.1}, "t": 1700000761.784414}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -37.5, "M98_TwinExt_S3": 9.9}, "t": 1700000761.787595}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 4, "M07_Door_S2": 1027504, "M07_Door_S21": "NotAvailable4"}, "t": 1700000761.790075}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 218619115, "M04_Engine_S2": 3.398786606233573e+128, "M04_Engine_S3": 0.2}, "t": 1700000761.792608}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 0, "M03_HVAC_S2": "Run1"}, "t": 1700000761.802562}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -1730404223, "M06_Brake_S5": 0.001, "M06_Brake_S6": 18.5}, "t": 1700000761.812219}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -35.5, "M05_Door_S2": 6.248635905492364e-153, "M05_Door_S3": 121, "M05_Door_S4": "Fault0"}, "t": 1700000761.816767}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {}, "t": 1700000761.817067}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 10, "M03_HVAC_S2": "Run1"}, "t": 1700000761.826652}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -5604150, "M02_Brake_S10": -0.7000000000000001, "M02_Brake_S15": "Init1", "M02_Brake_S3": 1549361.59, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Off0"}, "t": 1700000761.827059}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -39.5, "M05_Door_S2": 3.926580431318476e+19, "M05_Door_S3": 35, "M05_Door_S4": -39.5}, "t": 1700000761.828601}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1734680106, "M04_Engine_S2": 3.218574955117602e+218, "M04_Engine_S3": 0.0}, "t": 1700000761.837518}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -663281931, "M04_Engine_S2": -3.696592435599562e+277, "M04_Engine_S3": 0.30000000000000004}, "t": 1700000761.842591}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": "Run6", "M05_Door_S2": 1.0664948588698613e+176, "M05_Door_S3": 23, "M05_Door_S4": "Error2"}, "t": 1700000761.851744}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 15, "M03_HVAC_S2": "Run0"}, "t": 1700000761.859848}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -3156168, "M02_Brake_S10": 0.6000000000000001, "M02_Brake_S15": "Off0", "M02_Brake_S3": 2140547.387, "M02_Brake_S31": "Init1", "M02_Brake_S6": -0.1}, "t": 1700000761.861846}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 9, "M07_Door_S2": 10433, "M07_Door_S21": -118}, "t": 1700000761.869476}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 11, "M07_Door_S2": 629711, "M07_Door_S21": "Init6"}, "t": 1700000761.884401}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 4, "M00_Motor_S1": "On1", "M00_Motor_S2": 22074, "M00_Motor_S3": -2.8938274643835535e+189, "M00_Motor_S5": 157063.40625, "M00_Motor_S7": -327.71}, "t": 1700000761.89045}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_S2": "Run1"}, "t": 1700000761.899398}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 15, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": 53180, "M00_Motor_S3": -3582.7356235409434, "M00_Motor_S5": 207230.09375, "M00_Motor_S7": -327.62}, "t": 1700000761.91714}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 4628568, "M02_Brake_S10": 0.4, "M02_Brake_S15": "Init1", "M02_Brake_S3": 1837213.555, "M02_Brake_S31": "Init1", "M02_Brake_S6": -0.2}, "t": 1700000761.924907}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 12, "M00_Motor_S1": "On1", "M00_Motor_S2": -25186, "M00_Motor_S3": 2.5000807676405567e+71, "M00_Motor_S5": 15635.84375, "M00_Motor_S7": -327.7}, "t": 1700000761.928307}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 1, "M07_Door_S2": 936349, "M07_Door_S21": -125}, "t": 1700000761.930245}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -38.5, "M98_TwinExt_S2": 6611.5, "M98_TwinExt_S3": -11.3, "M98_TwinExt_S4": 1.90625}, "t": 1700000761.930682}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -40.0, "M98_TwinExt_S2": -3300.0, "M98_TwinExt_S3": 0.8, "M98_TwinExt_S4": 3.03125}, "t": 1700000761.939525}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -1.0405298256478311e+293}, "t": 1700000761.939722}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 13, "M03_HVAC_S2": "Run1"}, "t": 1700000761.949095}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -4.495072247865945e-41}, "t": 1700000761.958654}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -1270099106, "M06_Brake_S6": 4.0}, "t": 1700000761.964086}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 12, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": 28945, "M00_Motor_S3": 3.1800184542371427e+71, "M00_Motor_S5": 94470.375, "M00_Motor_S7": -327.75}, "t": 1700000761.973699}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 0, "M00_Motor_S1": "On1", "M00_Motor_S2": -37592, "M00_Motor_S3": 5.0, "M00_Motor_S5": 190129.0625, "M00_Motor_S7": -327.69}, "t": 1700000761.985803}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -4999726, "M02_Brake_S10": 0.2, "M02_Brake_S15": "Off0", "M02_Brake_S3": 613021.779, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Error1"}, "t": 1700000761.991978}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1934606239, "M04_Engine_S2": 7.562450003640648e+304, "M04_Engine_S3": 0.1}, "t": 1700000762.006697}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 851002461, "M06_Brake_S5": -0.002, "M06_Brake_S6": -32.5}, "t": 1700000762.007632}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -3004842, "M02_Brake_S10": -0.5, "M02_Brake_S15": "Init1", "M02_Brake_S3": -1348266.354, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Error1"}, "t": 1700000762.016505}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -35.5, "M05_Door_S2": 6.731466115537869e-56, "M05_Door_S3": -126, "M05_Door_S4": "Fault0"}, "t": 1700000762.017346}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 6.40625, "M01_HVAC_S2": -288.38, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 112, "M01_HVAC_S6": 36164097.95, "M01_HVAC_S7": 6892254.83, "M01_HVAC_S8": 0.6000000000000001, "M01_HVAC_S9": 144.5}, "t": 1700000762.018404}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1439704867, "M04_Engine_S2": 2.515507143637313e-166}, "t": 1700000762.018869}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 181470121, "M04_Engine_S2": -1.357346021471638e+231, "M04_Engine_S3": 0.2}, "t": 1700000762.020062}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 6, "M07_Door_S1": 473973526, "M07_Door_S2": 797215, "M07_Door_S21": "Init6"}, "t": 1700000762.022408}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.0, "M98_TwinExt_S2": 11870.0, "M98_TwinExt_S3": -4.3, "M98_TwinExt_S4": 3.40625}, "t": 1700000762.031979}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 11}, "t": 1700000762.039266}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 6, "M00_Motor_S1": "On1", "M00_Motor_S2": -46311, "M00_Motor_S3": -3.807206554656226e+166, "M00_Motor_S5": 36745.71875, "M00_Motor_S7": -327.68}, "t": 1700000762.04194}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -4986814, "M02_Brake_S10": -0.7000000000000001, "M02_Brake_S15": "Init1", "M02_Brake_S3": -552006.235, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Error1"}, "t": 1700000762.046835}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -37.5, "M05_Door_S2": -1.513430642509985e+47, "M05_Door_S3": -21, "M05_Door_S4": "Error2"}, "t": 1700000762.051918}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 6, "M03_HVAC_S1": -8.0, "M03_HVAC_S2": "Run1"}, "t": 1700000762.06152}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 4, "M03_HVAC_S2": "Run1"}, "t": 1700000762.070019}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -798434026, "M06_Brake_S5": -0.002, "M06_Brake_S6": -17.0}, "t": 1700000762.077463}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 0, "M07_Door_S2": 109716, "M07_Door_S21": -120}, "t": 1700000762.086056}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 8730583562271.636}, "t": 1700000762.092427}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -35.5, "M05_Door_S2": 1.0259295806200871e-27, "M05_Door_S3": -10, "M05_Door_S4": -39.5}, "t": 1700000762.101837}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 11, "M07_Door_S2": 826989, "M07_Door_S21": "Run3"}, "t": 1700000762.111644}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -756368286, "M04_Engine_S2": 3.32092750805997e+18, "M04_Engine_S3": 0.0}, "t": 1700000762.119923}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 6, "M07_Door_S1": -547854430, "M07_Door_S2": 325515, "M07_Door_S21": -120}, "t": 1700000762.127466}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 7, "M07_Door_S2": 252099, "M07_Door_S21": -118}, "t": 1700000762.127738}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1809044060, "M04_Engine_S2": 5.631067795819965e+280, "M04_Engine_S3": 0.0}, "t": 1700000762.133328}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 7.5, "M01_HVAC_S2": -322.07, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 37, "M01_HVAC_S6": 32963296.1, "M01_HVAC_S7": 7818121.350000001, "M01_HVAC_S8": 0.4, "M01_HVAC_S9": 397.0}, "t": 1700000762.139151}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {}, "t": 1700000762.142308}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 12, "M07_Door_S2": 725177, "M07_Door_S21": -123}, "t": 1700000762.147146}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 1.1530389903136516e+153}, "t": 1700000762.149151}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -6730900, "M02_Brake_S10": 0.7000000000000001, "M02_Brake_S15": "Off0", "M02_Brake_S3": 1049300.218, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Off0"}, "t": 1700000762.152132}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -2762912, "M02_Brake_S10": 0.5, "M02_Brake_S15": "Off0", "M02_Brake_S3": -1931327.192, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Off0"}, "t": 1700000762.162041}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -1.0389699708625385e+259}, "t": 1700000762.163331}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 5, "M03_HVAC_S2": "Run0"}, "t": 1700000762.173301}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -376800696, "M04_Engine_S2": 1.2052391399296405e-193, "M04_Engine_S3": 0.1}, "t": 1700000762.182842}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": "Run6", "M05_Door_S2": 5.321646590980685e-93, "M05_Door_S3": -92, "M05_Door_S4": -39.5}, "t": 1700000762.184331}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -35.5, "M05_Door_S2": -3.7088325431700907e+163, "M05_Door_S3": -115, "M05_Door_S4": "Error2"}, "t": 1700000762.193301}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 8.798720026854239e+208}, "t": 1700000762.202935}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 4, "M07_Door_S2": 90195, "M07_Door_S21": -120}, "t": 1700000762.206819}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1163432349, "M04_Engine_S2": 6.49779571330022e+155, "M04_Engine_S3": 0.1}, "t": 1700000762.210735}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -38.5, "M98_TwinExt_S2": -6159.5, "M98_TwinExt_S3": -4.0, "M98_TwinExt_S4": 2.78125}, "t": 1700000762.212314}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 8116812, "M02_Brake_S10": 0.1, "M02_Brake_S15": "Init1", "M02_Brake_S3": 46546.179000000004, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": -0.2}, "t": 1700000762.221222}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 8, "M03_HVAC_S2": "Run1"}, "t": 1700000762.2289}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 9.151575850746095e-10}, "t": 1700000762.236686}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1621868529, "M04_Engine_S2": 7.18967771115061e-126, "M04_Engine_S3": 0.1}, "t": 1700000762.240167}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 12, "M00_Motor_S1": "On1", "M00_Motor_S2": 48690, "M00_Motor_S3": 5.0, "M00_Motor_S5": -131226.59375, "M00_Motor_S7": -327.66}, "t": 1700000762.247774}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 12, "M00_Motor_S1": "On1", "M00_Motor_S2": -63492, "M00_Motor_S3": 1.2181130565142837e+298, "M00_Motor_S5": -54616.90625, "M00_Motor_S7": -327.71}, "t": 1700000762.266603}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 125892783, "M04_Engine_S2": -4.2872468044331016e+234, "M04_Engine_S3": 0.0}, "t": 1700000762.278338}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 6, "M07_Door_S1": 708377755, "M07_Door_S2": 456457, "M07_Door_S21": "Run3"}, "t": 1700000762.293999}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -36.0, "M05_Door_S2": -2.954789917414145e-220, "M05_Door_S3": -22, "M05_Door_S4": "Fault3"}, "t": 1700000762.298737}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -4.2486967926060944e+307}, "t": 1700000762.308204}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 1, "M03_HVAC_S2": "Run0"}, "t": 1700000762.31376}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1159702209, "M04_Engine_S2": 4.1427883621460474e+273, "M04_Engine_S3": 0.1}, "t": 1700000762.315452}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -32.5, "M05_Door_S2": -1.0686531606826574e-182, "M05_Door_S3": -35, "M05_Door_S4": "Error2"}, "t": 1700000762.321505}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 11, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": 13566, "M00_Motor_S3": 5.0, "M00_Motor_S5": 222380.21875, "M00_Motor_S6": -10.5, "M00_Motor_S7": -327.71}, "t": 1700000762.330508}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -37.0, "M98_TwinExt_S2": 13967.5, "M98_TwinExt_S3": -6.1000000000000005, "M98_TwinExt_S4": 1.65625}, "t": 1700000762.338999}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 259445663, "M04_Engine_S2": -1.0248305278070801e-05, "M04_Engine_S3": 0.0}, "t": 1700000762.341825}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 7, "M07_Door_S2": 777161, "M07_Door_S21": "Run3"}, "t": 1700000762.345086}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 0, "M07_Door_S2": 351780, "M07_Door_S21": "Run3"}, "t": 1700000762.348485}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 4.5, "M01_HVAC_S3": -40.0, "M01_HVAC_S6": 25708640.14, "M01_HVAC_S8": 0.0, "M01_HVAC_S9": 233.5}, "t": 1700000762.354683}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -34.0, "M05_Door_S2": -3.5793972179406853e-250, "M05_Door_S3": -63, "M05_Door_S4": "Fault0"}, "t": 1700000762.361014}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 2, "M07_Door_S2": 666897, "M07_Door_S21": "Init6"}, "t": 1700000762.374725}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -36.0, "M05_Door_S2": -7.044249664045459e-278, "M05_Door_S3": -88, "M05_Door_S4": "Fault0"}, "t": 1700000762.384616}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 6.21875, "M01_HVAC_S2": -287.65, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 156, "M01_HVAC_S6": 29654555.1, "M01_HVAC_S7": 13283182.58, "M01_HVAC_S8": 0.4, "M01_HVAC_S9": 141.5}, "t": 1700000762.389646}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 5.0, "M01_HVAC_S2": -314.37, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 191, "M01_HVAC_S6": 36942273.870000005, "M01_HVAC_S7": 3293862.5, "M01_HVAC_S8": 0.2, "M01_HVAC_S9": 408.5}, "t": 1700000762.399588}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1973898887, "M04_Engine_S2": -3.845593303414609e+162, "M04_Engine_S3": 0.2}, "t": 1700000762.402148}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 749908489, "M06_Brake_S5": 0.001, "M06_Brake_S6": 21.0}, "t": 1700000762.404529}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -40.0, "M98_TwinExt_S2": -8328.0, "M98_TwinExt_S3": -8.4, "M98_TwinExt_S4": 3.59375}, "t": 1700000762.414475}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -257934150, "M06_Brake_S5": -0.002, "M06_Brake_S6": -26.0}, "t": 1700000762.424451}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 3, "M03_HVAC_S2": "Run0"}, "t": 1700000762.430879}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -450388390, "M04_Engine_S2": -1.4205620297019133e-18, "M04_Engine_S3": 0.30000000000000004}, "t": 1700000762.434398}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 5, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": 30534, "M00_Motor_S3": 5.0, "M00_Motor_S5": 18101.0, "M00_Motor_S7": -327.61}, "t": 1700000762.435859}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -40.0, "M98_TwinExt_S2": 15246.0, "M98_TwinExt_S3": 9.9, "M98_TwinExt_S4": 3.59375}, "t": 1700000762.440193}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -1.5869150430446626e+108}, "t": 1700000762.449521}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -38.0, "M98_TwinExt_S2": -15086.5, "M98_TwinExt_S3": -7.0, "M98_TwinExt_S4": 0.53125}, "t": 1700000762.454463}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.5, "M98_TwinExt_S2": 8535.5, "M98_TwinExt_S3": -12.700000000000001, "M98_TwinExt_S4": 3.96875}, "t": 1700000762.462528}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -37.0, "M98_TwinExt_S2": 6183.5, "M98_TwinExt_S3": -12.8, "M98_TwinExt_S4": 3.21875}, "t": 1700000762.467808}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 15, "M07_Door_S2": 178584, "M07_Door_S21": "Init6", "M07_Door_S4": 488, "M07_Door_S6": 4.6000000000000005}, "t": 1700000762.473071}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 14279246, "M02_Brake_S10": 0.5, "M02_Brake_S15": "Off0", "M02_Brake_S3": -1509447.669, "M02_Brake_S31": "Init1", "M02_Brake_S6": "Off0"}, "t": 1700000762.474856}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 15, "M07_Door_S2": 733725, "M07_Door_S21": -125, "M07_Door_S4": 952, "M07_Door_S6": 6.0}, "t": 1700000762.478902}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1256682170, "M04_Engine_S2": 1.7147454753735587e+116, "M04_Engine_S3": 0.30000000000000004}, "t": 1700000762.483609}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 8134192, "M02_Brake_S10": -0.30000000000000004, "M02_Brake_S15": "Off0", "M02_Brake_S3": 1042916.466, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": -0.1}, "t": 1700000762.488896}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -1.1900539364852692e+184}, "t": 1700000762.501141}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 15, "M07_Door_S2": 571800, "M07_Door_S21": -123, "M07_Door_S4": 1877, "M07_Door_S6": 8.0}, "t": 1700000762.509887}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 14, "M03_HVAC_S2": "Run0"}, "t": 1700000762.5182}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 1.3542474548966157e-49}, "t": 1700000762.523212}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.5, "M98_TwinExt_S2": 6314.0, "M98_TwinExt_S3": 12.5, "M98_TwinExt_S4": 2.625}, "t": 1700000762.530151}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -38.0, "M05_Door_S2": 3.0854009639685542e+293, "M05_Door_S3": -22, "M05_Door_S4": "Fault0"}, "t": 1700000762.535293}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -35.5, "M05_Door_S2": 1.7165316059091113e+286, "M05_Door_S3": 30, "M05_Door_S4": "Error2"}, "t": 1700000762.541156}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 5, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": -28877, "M00_Motor_S3": 5.0, "M00_Motor_S5": 50697.4375, "M00_Motor_S7": -327.71}, "t": 1700000762.550216}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -36.5, "M98_TwinExt_S2": 8627.5, "M98_TwinExt_S3": 2.8000000000000003, "M98_TwinExt_S4": 2.4375}, "t": 1700000762.558915}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 7, "M03_HVAC_S2": "Run0"}, "t": 1700000762.578146}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -37.5, "M98_TwinExt_S2": 12471.0, "M98_TwinExt_S3": -6.2, "M98_TwinExt_S4": 0.75}, "t": 1700000762.581666}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -34.0, "M05_Door_S2": 4.948616325919763e+287, "M05_Door_S3": 45, "M05_Door_S4": "Fault0"}, "t": 1700000762.59499}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 548607115, "M04_Engine_S2": -1.5220494922806584e+247, "M04_Engine_S3": 0.30000000000000004}, "t": 1700000762.59949}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {}, "t": 1700000762.606919}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 11, "M00_Motor_S1": "On1", "M00_Motor_S2": 42891, "M00_Motor_S3": 8.593265856933733e+228, "M00_Motor_S5": 14101.1875, "M00_Motor_S6": 38.0, "M00_Motor_S7": -327.74}, "t": 1700000762.612888}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 2, "M07_Door_S2": 508736, "M07_Door_S21": -124}, "t": 1700000762.613245}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 5.972909207319211e-93}, "t": 1700000762.618595}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 2.375, "M01_HVAC_S2": -321.95, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 147, "M01_HVAC_S6": 42452121.99, "M01_HVAC_S7": 20748507.63, "M01_HVAC_S8": 0.30000000000000004, "M01_HVAC_S9": 32.5}, "t": 1700000762.626279}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_S1": "On1", "M00_Motor_S2": 23718, "M00_Motor_S7": -327.61}, "t": 1700000762.630282}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 2.9403739014962364e-229}, "t": 1700000762.63882}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -460497629, "M06_Brake_S5": -0.001, "M06_Brake_S6": -15.0}, "t": 1700000762.644243}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 11, "M03_HVAC_S2": "Run1"}, "t": 1700000762.648073}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -4613530, "M02_Brake_S10": -0.7000000000000001, "M02_Brake_S15": "Init1", "M02_Brake_S3": 1459509.491, "M02_Brake_S31": "Init1", "M02_Brake_S6": -0.1}, "t": 1700000762.649832}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 10, "M07_Door_S2": 330615, "M07_Door_S21": "Run3"}, "t": 1700000762.654506}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S6": -17.5}, "t": 1700000762.660686}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -11240388, "M02_Brake_S10": 0.5, "M02_Brake_S15": "Init1", "M02_Brake_S3": 1237602.98, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Off0"}, "t": 1700000762.668176}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 4.625, "M01_HVAC_S3": -40.0, "M01_HVAC_S6": 2098421.1199999996, "M01_HVAC_S8": 0.7000000000000001, "M01_HVAC_S9": 161.5}, "t": 1700000762.668237}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -37.0, "M98_TwinExt_S2": 13203.0, "M98_TwinExt_S3": 6.300000000000001, "M98_TwinExt_S4": 2.9375}, "t": 1700000762.675976}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -35.0, "M05_Door_S2": -8.817021312343035e+248, "M05_Door_S3": 31, "M05_Door_S4": -39.5}, "t": 1700000762.679454}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 11, "M07_Door_S2": 895014, "M07_Door_S21": "NotAvailable4"}, "t": 1700000762.683607}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 4, "M03_HVAC_S2": "Run1"}, "t": 1700000762.691581}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 10, "M00_Motor_S1": "On1", "M00_Motor_S2": -44871, "M00_Motor_S3": 5.0, "M00_Motor_S5": -30511.625, "M00_Motor_S7": -327.61}, "t": 1700000762.695782}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 5210994, "M02_Brake_S10": -0.2, "M02_Brake_S15": "Off0", "M02_Brake_S3": -66677.098, "M02_Brake_S31": "Init1", "M02_Brake_S6": "Off0"}, "t": 1700000762.697616}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 918665777, "M04_Engine_S2": -1.4984066790739407e-229, "M04_Engine_S3": 0.2}, "t": 1700000762.705363}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": "Off7", "M05_Door_S2": 7.592078240517669e+166, "M05_Door_S3": -96, "M05_Door_S4": "Fault0"}, "t": 1700000762.714122}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -38.5, "M05_Door_S2": 1.6612484414538424e-196, "M05_Door_S3": -62, "M05_Door_S4": "Fault0"}, "t": 1700000762.714264}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1446265033, "M04_Engine_S2": 4.268675795126624e+126, "M04_Engine_S3": 0.2}, "t": 1700000762.721848}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 393282, "M02_Brake_S10": -0.2, "M02_Brake_S15": "Off0", "M02_Brake_S3": -325758.009, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Error1"}, "t": 1700000762.727905}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {}, "t": 1700000762.736341}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 1499643193, "M06_Brake_S5": 0.0, "M06_Brake_S6": -19.5}, "t": 1700000762.742932}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 3.75, "M01_HVAC_S2": -308.72, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 36, "M01_HVAC_S6": 21963503.05, "M01_HVAC_S7": 7196648.090000001, "M01_HVAC_S8": 0.1, "M01_HVAC_S9": 398.0}, "t": 1700000762.752797}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 7, "M00_Motor_S1": "On1", "M00_Motor_S2": 39258, "M00_Motor_S3": 5.0, "M00_Motor_S4": "On3", "M00_Motor_S5": 62325.28125, "M00_Motor_S7": -327.66}, "t": 1700000762.764079}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -38.5, "M98_TwinExt_S2": -3027.5, "M98_TwinExt_S3": -2.3000000000000003, "M98_TwinExt_S4": 2.125}, "t": 1700000762.779173}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 1, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": -52176, "M00_Motor_S3": 5.0, "M00_Motor_S5": 211914.75, "M00_Motor_S7": "Standby5"}, "t": 1700000762.78392}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 12, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": -43636, "M00_Motor_S3": 4.402290298420185, "M00_Motor_S5": 162717.78125, "M00_Motor_S7": -327.64}, "t": 1700000762.79352}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 0, "M07_Door_S2": 618884, "M07_Door_S21": -120}, "t": 1700000762.802959}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -38.5, "M98_TwinExt_S2": -14834.5, "M98_TwinExt_S3": 1.8, "M98_TwinExt_S4": 1.84375}, "t": 1700000762.811566}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 115122173, "M06_Brake_S5": -0.001, "M06_Brake_S6": -2.0}, "t": 1700000762.819328}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 9, "M03_HVAC_S2": "Run1"}, "t": 1700000762.822805}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 3, "M07_Door_S2": 313236, "M07_Door_S21": "NotAvailable4"}, "t": 1700000762.828072}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 0, "M03_HVAC_S2": "Run1"}, "t": 1700000762.83324}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 5.8125, "M01_HVAC_S2": -323.77, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 32, "M01_HVAC_S6": 6895433.550000001, "M01_HVAC_S7": 642766.07, "M01_HVAC_S8": 0.1, "M01_HVAC_S9": 413.5}, "t": 1700000762.83559}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 5.9375, "M01_HVAC_S2": -299.05, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 97, "M01_HVAC_S6": 23954496.44, "M01_HVAC_S7": 14763441.440000001, "M01_HVAC_S8": 0.7000000000000001, "M01_HVAC_S9": 310.0}, "t": 1700000762.842412}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1089255589, "M04_Engine_S2": -5.3818852184063906e-279, "M04_Engine_S3": 0.2}, "t": 1700000762.854387}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 4, "M03_HVAC_S2": "Run0"}, "t": 1700000762.863507}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 4.5591314691850974e-225}, "t": 1700000762.864542}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 6, "M07_Door_S1": -602182799, "M07_Door_S2": 520351, "M07_Door_S21": "Init6"}, "t": 1700000762.871907}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -8.807391483458267e+251}, "t": 1700000762.8737}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 1970966319, "M06_Brake_S5": -0.002, "M06_Brake_S6": -23.0}, "t": 1700000762.879899}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -1.6861554587092862e-87}, "t": 1700000762.888246}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -1231475744, "M06_Brake_S5": 0.001, "M06_Brake_S6": -12.0}, "t": 1700000762.897179}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 11324488, "M02_Brake_S10": "Standby3", "M02_Brake_S15": "Off0", "M02_Brake_S3": 590233.878, "M02_Brake_S31": "Init1", "M02_Brake_S6": "Error1"}, "t": 1700000762.902234}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 1689878046, "M06_Brake_S5": -0.001, "M06_Brake_S6": -37.5}, "t": 1700000762.902268}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 3, "M03_HVAC_S2": "Run0"}, "t": 1700000762.910161}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 14765248, "M02_Brake_S10": -0.5, "M02_Brake_S15": "Init1", "M02_Brake_S3": -1768032.0960000001, "M02_Brake_S31": "Init1", "M02_Brake_S6": "Off0"}, "t": 1700000762.918528}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 1.4797412418028874e+268}, "t": 1700000762.926009}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 359253409, "M06_Brake_S5": 0.001, "M06_Brake_S6": -15.0}, "t": 1700000762.926232}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -38.5, "M05_Door_S2": -6.417959751840012e-137, "M05_Door_S3": -124, "M05_Door_S4": "Fault0"}, "t": 1700000762.932404}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.0, "M98_TwinExt_S2": -9184.5, "M98_TwinExt_S3": 1.3, "M98_TwinExt_S4": 2.34375}, "t": 1700000762.933981}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -40.0, "M98_TwinExt_S2": 1527.5, "M98_TwinExt_S3": -6.4, "M98_TwinExt_S4": 0.65625}, "t": 1700000762.940099}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -40.0, "M98_TwinExt_S2": -2846.0, "M98_TwinExt_S3": 8.5, "M98_TwinExt_S4": 3.71875}, "t": 1700000762.948956}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -815332740, "M04_Engine_S2": 6.9995399584223365e-34, "M04_Engine_S3": 0.2}, "t": 1700000762.955093}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 13, "M00_Motor_S1": "On1", "M00_Motor_S2": -44371, "M00_Motor_S3": 5.0, "M00_Motor_S5": -45057.78125, "M00_Motor_S7": -327.76}, "t": 1700000762.959154}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -37.5, "M98_TwinExt_S2": 8457.5, "M98_TwinExt_S3": 8.0, "M98_TwinExt_S4": 0.34375}, "t": 1700000762.96343}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 7, "M03_HVAC_S2": "Run1"}, "t": 1700000762.973578}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -39.0, "M05_Door_S2": -3.63912395107882e-88, "M05_Door_S3": 12, "M05_Door_S4": "Fault3"}, "t": 1700000762.97865}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 5.96875, "M01_HVAC_S2": -295.77, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 29, "M01_HVAC_S6": 18104404.42, "M01_HVAC_S7": 8795533.01, "M01_HVAC_S8": 0.4, "M01_HVAC_S9": 198.0}, "t": 1700000762.981767}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 5.65625, "M01_HVAC_S2": -316.94, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 247, "M01_HVAC_S6": 38288038.22, "M01_HVAC_S7": 7593732.0, "M01_HVAC_S8": 0.0, "M01_HVAC_S9": 427.5}, "t": 1700000762.991504}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1181881757, "M04_Engine_S2": 4.9053557690812574e+123, "M04_Engine_S3": 0.1}, "t": 1700000762.998019}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 6.65625, "M01_HVAC_S2": -287.29, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 54, "M01_HVAC_S6": 31729915.150000002, "M01_HVAC_S7": 15354984.47, "M01_HVAC_S8": 0.4, "M01_HVAC_S9": 452.0}, "t": 1700000762.998224}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -2031439751, "M04_Engine_S2": 1.0771833810137632e+109, "M04_Engine_S3": 0.30000000000000004}, "t": 1700000763.000845}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 14, "M07_Door_S2": 634897, "M07_Door_S21": "Init6"}, "t": 1700000763.009544}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 11, "M07_Door_S2": 801209, "M07_Door_S21": -118}, "t": 1700000763.014987}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 1, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": 14219, "M00_Motor_S3": -2.664528218047538e+96, "M00_Motor_S5": 200556.0, "M00_Motor_S7": -327.71}, "t": 1700000763.020628}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 13, "M07_Door_S2": 818024, "M07_Door_S21": -118}, "t": 1700000763.024947}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 1, "M03_HVAC_S2": "Run0"}, "t": 1700000763.025792}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 1597777903, "M06_Brake_S5": -0.002, "M06_Brake_S6": -17.5}, "t": 1700000763.035205}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -36.0, "M05_Door_S2": 3.6460948246220605e-32, "M05_Door_S3": -98, "M05_Door_S4": "Error2"}, "t": 1700000763.036922}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1291354033, "M04_Engine_S2": -1.1349637250256788e+107, "M04_Engine_S3": 0.0}, "t": 1700000763.041554}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 1.875, "M01_HVAC_S2": -289.16, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 97, "M01_HVAC_S6": 21101590.34, "M01_HVAC_S7": 15343607.57, "M01_HVAC_S8": 0.5, "M01_HVAC_S9": 416.5}, "t": 1700000763.050956}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.5, "M98_TwinExt_S2": 13893.5, "M98_TwinExt_S3": 11.0, "M98_TwinExt_S4": 2.375}, "t": 1700000763.052012}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -6211672, "M02_Brake_S10": 0.2, "M02_Brake_S15": "Off0", "M02_Brake_S3": -1922836.066, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": -0.1}, "t": 1700000763.052179}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -37.5, "M05_Door_S2": 1.2317285954191135e+296, "M05_Door_S3": -8, "M05_Door_S4": "Error2"}, "t": 1700000763.06205}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -362633843, "M04_Engine_S2": 1.76172158255964e-52, "M04_Engine_S3": 0.30000000000000004}, "t": 1700000763.067774}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 2038161501, "M06_Brake_S5": 0.001, "M06_Brake_S6": 22.0}, "t": 1700000763.07629}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 6, "M07_Door_S1": 282340958, "M07_Door_S2": 101790, "M07_Door_S21": "Init6"}, "t": 1700000763.083352}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 4, "M00_Motor_S1": "On1", "M00_Motor_S2": 29042, "M00_Motor_S3": 3.4601668953703345e+103, "M00_Motor_S5": 108046.0625, "M00_Motor_S7": -327.71}, "t": 1700000763.0865}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 12, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": -60591, "M00_Motor_S3": 5.0, "M00_Motor_S5": -152001.875, "M00_Motor_S7": -327.67}, "t": 1700000763.092564}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -36.5, "M98_TwinExt_S2": 5110.0, "M98_TwinExt_S3": 9.5, "M98_TwinExt_S4": 2.6875}, "t": 1700000763.094804}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -33.0, "M05_Door_S2": -2.7625180691385776e-39, "M05_Door_S3": -79, "M05_Door_S4": "Fault3"}, "t": 1700000763.097823}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -270740150, "M06_Brake_S5": -0.002, "M06_Brake_S6": -20.0}, "t": 1700000763.103845}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -1757309196, "M06_Brake_S5": -0.002, "M06_Brake_S6": 23.0}, "t": 1700000763.11352}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": "Run11", "M05_Door_S2": 3.4334289589503615e+246, "M05_Door_S3": 84, "M05_Door_S4": "Error2"}, "t": 1700000763.113633}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -38.5, "M98_TwinExt_S2": -1246.0, "M98_TwinExt_S3": -10.8, "M98_TwinExt_S4": 1.1875}, "t": 1700000763.114685}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 5424624, "M02_Brake_S10": -0.4, "M02_Brake_S15": "Init1", "M02_Brake_S3": 1963152.729, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": -0.1}, "t": 1700000763.118593}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 1, "M07_Door_S2": 428427, "M07_Door_S21": "NotAvailable4"}, "t": 1700000763.124602}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 1, "M00_Motor_S1": "On1", "M00_Motor_S2": 59492, "M00_Motor_S3": 5.0, "M00_Motor_S5": -55470.8125, "M00_Motor_S7": -327.73}, "t": 1700000763.131807}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 1823850862, "M06_Brake_S5": -0.001, "M06_Brake_S6": -2.5}, "t": 1700000763.140612}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 1, "M03_HVAC_S2": "Run0"}, "t": 1700000763.149924}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 15102514, "M02_Brake_S10": -0.6000000000000001, "M02_Brake_S15": "Init1", "M02_Brake_S3": 1013548.207, "M02_Brake_S31": "Init1", "M02_Brake_S6": -0.1}, "t": 1700000763.158298}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1140005434, "M04_Engine_S2": 4.229480361745567e+272, "M04_Engine_S3": 0.1}, "t": 1700000763.161027}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {}, "t": 1700000763.162526}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 0, "M07_Door_S2": 846647, "M07_Door_S21": "Init6"}, "t": 1700000763.165865}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_S2": "Run0"}, "t": 1700000763.179016}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": "Off7", "M05_Door_S2": -3.241822986604908e+304, "M05_Door_S3": -127, "M05_Door_S4": "Fault0"}, "t": 1700000763.188344}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1734527559, "M04_Engine_S2": 6.583817870212483e+153, "M04_Engine_S3": 0.1}, "t": 1700000763.189964}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 3, "M03_HVAC_S2": "Run1"}, "t": 1700000763.197709}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.0, "M98_TwinExt_S2": -14328.5, "M98_TwinExt_S3": -5.2, "M98_TwinExt_S4": 3.0625}, "t": 1700000763.201344}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -2.9996342995885264e-304}, "t": 1700000763.205217}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_S2": "Run1"}, "t": 1700000763.207025}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -624770837, "M04_Engine_S2": 1.5521146038449953e+125, "M04_Engine_S3": 0.30000000000000004}, "t": 1700000763.207327}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {}, "t": 1700000763.213653}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.0, "M98_TwinExt_S3": -0.6000000000000001}, "t": 1700000763.222662}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 3.8264861456765694e+300}, "t": 1700000763.22604}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -1987828104, "M06_Brake_S5": -0.001, "M06_Brake_S6": 0.5}, "t": 1700000763.227935}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -2.0013166132597088e-29}, "t": 1700000763.234583}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -834665803, "M04_Engine_S2": 1.9046591348586279e+258, "M04_Engine_S3": 0.2}, "t": 1700000763.238615}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 1657194622, "M06_Brake_S5": 0.001, "M06_Brake_S6": 5.5}, "t": 1700000763.246088}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -5.970019895091368e+27}, "t": 1700000763.254889}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 2, "M03_HVAC_S2": "Run0"}, "t": 1700000763.262714}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -38.0, "M98_TwinExt_S2": 13742.5, "M98_TwinExt_S3": -11.600000000000001, "M98_TwinExt_S4": 3.59375}, "t": 1700000763.264683}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 2, "M07_Door_S2": 238652, "M07_Door_S21": -124}, "t": 1700000763.272699}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 1254879027, "M06_Brake_S5": 0.001, "M06_Brake_S6": -20.0}, "t": 1700000763.275672}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -1.1953661610036568e-39}, "t": 1700000763.277163}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -34.0, "M05_Door_S2": -6.755930677791948e+77, "M05_Door_S3": 21, "M05_Door_S4": "Fault3"}, "t": 1700000763.286232}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 15, "M07_Door_S2": 895113, "M07_Door_S21": -125, "M07_Door_S4": 1159, "M07_Door_S6": 11.0}, "t": 1700000763.296191}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 1684365433, "M06_Brake_S5": 0.001, "M06_Brake_S6": -10.0}, "t": 1700000763.303541}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 5.59375, "M01_HVAC_S3": -40.0, "M01_HVAC_S6": 41873088.75, "M01_HVAC_S8": 0.2, "M01_HVAC_S9": 155.5}, "t": 1700000763.312506}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 3, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": -60074, "M00_Motor_S3": -4.1820114663516224e+39, "M00_Motor_S5": 12469.6875, "M00_Motor_S7": -327.65000000000003}, "t": 1700000763.31943}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -33.5, "M05_Door_S2": 3.4991120660509006e-300, "M05_Door_S3": -126, "M05_Door_S4": -39.5}, "t": 1700000763.327395}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 0, "M00_Motor_S1": "On1", "M00_Motor_S2": 20543, "M00_Motor_S3": 5.881115530897976e+281, "M00_Motor_S5": 97871.28125, "M00_Motor_S7": -327.7}, "t": 1700000763.331206}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 6.84375, "M01_HVAC_S2": -303.04, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 246, "M01_HVAC_S6": 19771897.5, "M01_HVAC_S7": 6227782.890000001, "M01_HVAC_S8": 0.0, "M01_HVAC_S9": 9.0}, "t": 1700000763.34049}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 9, "M03_HVAC_S2": "Run1"}, "t": 1700000763.347618}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 1, "M03_HVAC_S2": "Run0"}, "t": 1700000763.353451}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -36.5, "M98_TwinExt_S2": -13347.5, "M98_TwinExt_S3": 0.30000000000000004, "M98_TwinExt_S4": 3.28125}, "t": 1700000763.354418}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1740193544, "M04_Engine_S2": 1.0021632062542186e+197, "M04_Engine_S3": 0.2}, "t": 1700000763.363931}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -36.0, "M05_Door_S2": -8.518157582052707e-20, "M05_Door_S3": -2, "M05_Door_S4": "Fault3"}, "t": 1700000763.36978}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1648191765, "M04_Engine_S2": -1.7588545025618933e+178, "M04_Engine_S3": 0.2}, "t": 1700000763.370212}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 5, "M07_Door_S2": 754099, "M07_Door_S20": -162.35, "M07_Door_S21": "Run3", "M07_Door_S3": -2, "M07_Door_S5": 0.028}, "t": 1700000763.385025}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -1906117309, "M06_Brake_S5": 0.001, "M06_Brake_S6": -11.0}, "t": 1700000763.389447}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 13, "M00_Motor_S1": "On1", "M00_Motor_S2": 46064, "M00_Motor_S3": -5.440311991182883e+214, "M00_Motor_S5": 45228.28125, "M00_Motor_S7": -327.64}, "t": 1700000763.391982}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 13, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": 17127, "M00_Motor_S3": 5.0, "M00_Motor_S5": -11012.53125, "M00_Motor_S7": -327.76}, "t": 1700000763.400714}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -40.0, "M98_TwinExt_S2": 5790.0, "M98_TwinExt_S3": 10.200000000000001, "M98_TwinExt_S4": 2.59375}, "t": 1700000763.40796}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S10": 0.0}, "t": 1700000763.416203}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1781362847, "M04_Engine_S2": -1.2285324768078394e+32, "M04_Engine_S3": 0.2}, "t": 1700000763.417353}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 887935647, "M06_Brake_S5": -0.001, "M06_Brake_S6": -26.0}, "t": 1700000763.424685}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 368088602, "M04_Engine_S2": -2.492854671036665e+19, "M04_Engine_S3": 0.1}, "t": 1700000763.425755}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -36826725, "M04_Engine_S2": 1.7444999079982604e+257, "M04_Engine_S3": 0.2}, "t": 1700000763.434808}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -5.090582492905773e-112}, "t": 1700000763.443312}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 6, "M07_Door_S1": -725698226, "M07_Door_S2": 461325, "M07_Door_S21": "Run3"}, "t": 1700000763.446907}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 349185680, "M06_Brake_S5": 0.001, "M06_Brake_S6": -36.5}, "t": 1700000763.448656}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 0.1875, "M01_HVAC_S2": -303.78000000000003, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 147, "M01_HVAC_S6": 28329226.85, "M01_HVAC_S7": 20353836.01, "M01_HVAC_S8": 0.1, "M01_HVAC_S9": 52.5}, "t": 1700000763.460128}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -33.5, "M05_Door_S2": 1.6707796385595398e-211, "M05_Door_S3": 44, "M05_Door_S4": "Error2"}, "t": 1700000763.467664}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -2109496448, "M04_Engine_S2": -4.1829329991596e-216, "M04_Engine_S3": 0.0}, "t": 1700000763.474389}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 1527106, "M02_Brake_S10": 0.2, "M02_Brake_S15": "Init1", "M02_Brake_S3": -1582986.705, "M02_Brake_S31": "Init1", "M02_Brake_S6": -0.2}, "t": 1700000763.486517}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 4, "M03_HVAC_S2": "Run0"}, "t": 1700000763.488779}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -33.5, "M05_Door_S2": 7.019614786783885e-79, "M05_Door_S3": -109, "M05_Door_S4": "Fault3"}, "t": 1700000763.490409}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -12952766, "M02_Brake_S10": "Standby3", "M02_Brake_S15": "Init1", "M02_Brake_S3": 1051757.991, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": -0.2}, "t": 1700000763.494666}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 1.8467798589197793e+156}, "t": 1700000763.496855}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 1, "M00_Motor_S1": "On1", "M00_Motor_S2": -16042, "M00_Motor_S3": 2.707119908266119e+221, "M00_Motor_S5": 148180.0, "M00_Motor_S7": -327.74}, "t": 1700000763.499435}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 5.21875, "M01_HVAC_S2": -293.24, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 64, "M01_HVAC_S6": 18797291.86, "M01_HVAC_S7": 1563496.61, "M01_HVAC_S8": 0.30000000000000004, "M01_HVAC_S9": 108.5}, "t": 1700000763.505051}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": "Off7", "M05_Door_S2": -1.737605875405608e+30, "M05_Door_S3": 76, "M05_Door_S4": "Fault0"}, "t": 1700000763.513252}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 2, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": 36343, "M00_Motor_S3": 1.1729589768118955e+260, "M00_Motor_S5": 238898.15625, "M00_Motor_S7": -327.71}, "t": 1700000763.516114}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 9, "M07_Door_S2": 1014504, "M07_Door_S21": "NotAvailable4"}, "t": 1700000763.525833}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -36.0, "M05_Door_S2": 1.7815071306209687e-68, "M05_Door_S3": -74, "M05_Door_S4": "Fault0"}, "t": 1700000763.526606}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 7.095714284197297e-141}, "t": 1700000763.531068}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -39.5, "M05_Door_S2": 1.0960847225735192e-273, "M05_Door_S3": 0, "M05_Door_S4": "Error2"}, "t": 1700000763.532856}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -33.5, "M05_Door_S3": 99, "M05_Door_S4": -39.5}, "t": 1700000763.533377}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 11, "M00_Motor_S1": "On1", "M00_Motor_S2": -49353, "M00_Motor_S3": -9.895518558772173e+41, "M00_Motor_S5": 42497.8125, "M00_Motor_S6": -11.0, "M00_Motor_S7": -327.62}, "t": 1700000763.54114}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 4, "M03_HVAC_S2": "Run1"}, "t": 1700000763.546059}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 2101260, "M02_Brake_S10": "Standby3", "M02_Brake_S15": "Init1", "M02_Brake_S3": 1348463.106, "M02_Brake_S31": "Init1", "M02_Brake_S6": -0.2}, "t": 1700000763.555954}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -1.1763918738453382e+142}, "t": 1700000763.565372}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 13, "M07_Door_S2": 463004, "M07_Door_S21": "NotAvailable4"}, "t": 1700000763.57444}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -4707936, "M02_Brake_S10": -0.30000000000000004, "M02_Brake_S15": "Off0", "M02_Brake_S3": -1923344.4510000001, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Off0"}, "t": 1700000763.582509}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1728482733}, "t": 1700000763.584944}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -386365573, "M06_Brake_S5": -0.002, "M06_Brake_S6": 3.5}, "t": 1700000763.587156}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 86941873, "M06_Brake_S5": 0.001, "M06_Brake_S6": -20.0}, "t": 1700000763.590212}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 4.4375, "M01_HVAC_S2": -321.32, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 236, "M01_HVAC_S6": 5052904.4, "M01_HVAC_S7": 9701885.32, "M01_HVAC_S8": 0.30000000000000004, "M01_HVAC_S9": -30.5}, "t": 1700000763.599941}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 0.5625, "M01_HVAC_S2": -310.66, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 172, "M01_HVAC_S6": 11599631.85, "M01_HVAC_S7": 10004376.43, "M01_HVAC_S8": 0.0, "M01_HVAC_S9": 356.5}, "t": 1700000763.601819}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 12569108, "M02_Brake_S10": -0.4, "M02_Brake_S15": "Off0", "M02_Brake_S3": 1835196.753, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Off0"}, "t": 1700000763.606272}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -13282652, "M02_Brake_S10": -0.1, "M02_Brake_S15": "Off0", "M02_Brake_S3": 1265916.196, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": -0.1}, "t": 1700000763.613739}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 960319211, "M04_Engine_S2": -49786.06094874507, "M04_Engine_S3": 0.2}, "t": 1700000763.621413}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -2.9925742741557653e-302}, "t": 1700000763.627217}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 5.900973129383503e+235}, "t": 1700000763.627683}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 870220853, "M06_Brake_S5": -0.001, "M06_Brake_S6": -1.5}, "t": 1700000763.63029}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -40.0, "M98_TwinExt_S2": -6065.0, "M98_TwinExt_S3": 0.6000000000000001, "M98_TwinExt_S4": 2.75}, "t": 1700000763.634802}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 7.78125, "M01_HVAC_S2": -317.85, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 246, "M01_HVAC_S6": 22868606.89, "M01_HVAC_S7": 6131573.470000001, "M01_HVAC_S8": 0.6000000000000001, "M01_HVAC_S9": 403.0}, "t": 1700000763.641616}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S3": -40.0, "M01_HVAC_S8": 0.30000000000000004, "M01_HVAC_S9": 225.0}, "t": 1700000763.651374}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 2, "M00_Motor_S1": "On1", "M00_Motor_S2": 54637, "M00_Motor_S3": 4.999999989775957, "M00_Motor_S5": 198548.40625, "M00_Motor_S7": -327.73}, "t": 1700000763.668686}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -456212741, "M06_Brake_S5": 0.0, "M06_Brake_S6": 6.0}, "t": 1700000763.669373}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -6824194, "M02_Brake_S10": 0.5, "M02_Brake_S15": "Off0", "M02_Brake_S3": -1891395.332, "M02_Brake_S31": "Init1", "M02_Brake_S6": -0.2}, "t": 1700000763.677689}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1793569500, "M04_Engine_S2": -6.43194989675541e+116, "M04_Engine_S3": 0.0}, "t": 1700000763.678788}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 0.375, "M01_HVAC_S2": -295.96, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 68, "M01_HVAC_S6": 4417309.510000001, "M01_HVAC_S7": 11444836.13, "M01_HVAC_S8": 0.5, "M01_HVAC_S9": 217.5}, "t": 1700000763.695527}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 6.0, "M01_HVAC_S2": -326.63, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 225, "M01_HVAC_S6": 21928091.88, "M01_HVAC_S7": 1815939.56, "M01_HVAC_S8": 0.1, "M01_HVAC_S9": 302.5}, "t": 1700000763.697832}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 5, "M00_Motor_S1": "On1", "M00_Motor_S2": 22805, "M00_Motor_S3": 5.0, "M00_Motor_S5": 149292.625, "M00_Motor_S7": -327.75}, "t": 1700000763.706214}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 15, "M07_Door_S2": 351260, "M07_Door_S21": "NotAvailable4", "M07_Door_S4": -123, "M07_Door_S6": 8.4}, "t": 1700000763.711398}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 14, "M03_HVAC_S2": "Run0"}, "t": 1700000763.718593}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_S2": "Run0"}, "t": 1700000763.726175}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 13, "M03_HVAC_S2": "Run0"}, "t": 1700000763.735538}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 5, "M03_HVAC_S2": "Run1"}, "t": 1700000763.747717}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -931451238, "M06_Brake_S5": -0.001, "M06_Brake_S6": 4.0}, "t": 1700000763.753458}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -38.0, "M98_TwinExt_S2": 7601.5, "M98_TwinExt_S3": -1.8, "M98_TwinExt_S4": 0.5}, "t": 1700000763.768623}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_S2": "Run0"}, "t": 1700000763.771367}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 5, "M03_HVAC_S2": "Run1"}, "t": 1700000763.785834}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 10, "M00_Motor_S1": "On1", "M00_Motor_S2": -1659, "M00_Motor_S3": -1.42590242337602e+178, "M00_Motor_S5": 249575.84375, "M00_Motor_S7": -327.61}, "t": 1700000763.802674}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_S2": "Run1"}, "t": 1700000763.805798}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 3, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": 10777, "M00_Motor_S3": 9.344870882962071e+182, "M00_Motor_S5": -133085.375, "M00_Motor_S7": -327.68}, "t": 1700000763.806688}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -32.5, "M05_Door_S2": 5.193741399489548e-203, "M05_Door_S3": 71, "M05_Door_S4": -39.5}, "t": 1700000763.811952}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 1.7418003267527197e-136}, "t": 1700000763.813462}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1320298297, "M04_Engine_S2": 4.060217007712736e-159, "M04_Engine_S3": 0.0}, "t": 1700000763.815973}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 8, "M03_HVAC_S2": "Run0"}, "t": 1700000763.825688}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.0, "M98_TwinExt_S2": -15923.0, "M98_TwinExt_S3": -3.1, "M98_TwinExt_S4": 3.375}, "t": 1700000763.834089}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": "Off7", "M05_Door_S2": -6.623151400242821e-108, "M05_Door_S3": -105, "M05_Door_S4": "Fault0"}, "t": 1700000763.84167}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 1.21875, "M01_HVAC_S2": -312.19, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 186, "M01_HVAC_S6": 3704757.63, "M01_HVAC_S7": 7110664.74, "M01_HVAC_S8": 0.1, "M01_HVAC_S9": 32.0}, "t": 1700000763.855351}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 2, "M03_HVAC_S2": "Run0"}, "t": 1700000763.857443}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 3.71875, "M01_HVAC_S2": -302.55, "M01_HVAC_S3": -39.5, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 99, "M01_HVAC_S6": 17982588.92, "M01_HVAC_S7": 16912559.07, "M01_HVAC_S8": 0.5, "M01_HVAC_S9": 37.0}, "t": 1700000763.86517}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -34.0, "M05_Door_S2": -1.1771952768774346e-206, "M05_Door_S3": 41, "M05_Door_S4": "Fault0"}, "t": 1700000763.872974}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -34.0, "M05_Door_S2": -2.063482134083032e+42, "M05_Door_S3": 122, "M05_Door_S4": "Error2"}, "t": 1700000763.877874}
+{"bus": "can0", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -37.5, "M98_TwinExt_S3": 9.1}, "t": 1700000763.883737}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -35.5, "M05_Door_S2": 3.7763148572025265e+152, "M05_Door_S3": 96, "M05_Door_S4": -39.5}, "t": 1700000763.890633}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 3, "M07_Door_S2": 390297, "M07_Door_S21": "Init6"}, "t": 1700000763.891907}
+{"bus": "can1", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 13, "M03_HVAC_S2": "Run0"}, "t": 1700000763.89288}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 507437592, "M04_Engine_S2": 3.1207324049810608e+177, "M04_Engine_S3": 0.2}, "t": 1700000763.894262}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -1.0630434789759349e-35}, "t": 1700000763.903917}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -3624786, "M02_Brake_S10": -0.1, "M02_Brake_S15": "Off0", "M02_Brake_S3": 1134932.693, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Error1"}, "t": 1700000763.913896}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -1082366910, "M06_Brake_S5": 0.0, "M06_Brake_S6": 19.0}, "t": 1700000763.918782}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 16030434, "M02_Brake_S10": 0.4, "M02_Brake_S15": "Init1", "M02_Brake_S3": -1616473.164, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Error1"}, "t": 1700000763.9244}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": 825132753, "M06_Brake_S5": -0.002, "M06_Brake_S6": -28.0}, "t": 1700000763.927073}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -914762597}, "t": 1700000763.928005}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 7, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": -57300, "M00_Motor_S3": 3.033390608678491e+82, "M00_Motor_S4": 0.4, "M00_Motor_S5": -225353.09375, "M00_Motor_S7": -327.61}, "t": 1700000763.930901}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 7.15625, "M01_HVAC_S2": -296.06, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 254, "M01_HVAC_S6": 9847106.67, "M01_HVAC_S7": 3712080.64, "M01_HVAC_S8": 0.1, "M01_HVAC_S9": 249.0}, "t": 1700000763.932683}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.5, "M98_TwinExt_S2": 2809.0, "M98_TwinExt_S3": -2.3000000000000003, "M98_TwinExt_S4": 2.3125}, "t": 1700000763.93517}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1191083812, "M04_Engine_S2": -4.597897148780625e+275, "M04_Engine_S3": 0.1}, "t": 1700000763.939507}
+{"bus": "can0", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 10732268, "M02_Brake_S10": -0.7000000000000001, "M02_Brake_S15": "Off0", "M02_Brake_S3": -1006069.329, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": -0.2}, "t": 1700000763.942868}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -6641010, "M02_Brake_S10": -0.5, "M02_Brake_S15": "Off0", "M02_Brake_S3": 1280199.252, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Error1"}, "t": 1700000763.951944}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1527001454, "M04_Engine_S2": -1.0097786028592767e+213, "M04_Engine_S3": 0.2}, "t": 1700000763.957487}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 14, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": -40301, "M00_Motor_S3": "NaN", "M00_Motor_S5": -159187.90625, "M00_Motor_S7": -327.61}, "t": 1700000763.961314}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 1317137834, "M04_Engine_S2": -1.4461372203004183e+227, "M04_Engine_S3": 0.2}, "t": 1700000763.963546}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -33.0, "M05_Door_S2": -8.90178715108574e+293, "M05_Door_S3": -77, "M05_Door_S4": -39.5}, "t": 1700000763.965873}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 9, "M07_Door_S2": 559039, "M07_Door_S21": "Init6"}, "t": 1700000763.975689}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -36.0, "M05_Door_S2": 1.6780653242268582e+204, "M05_Door_S3": -45, "M05_Door_S4": "Fault0"}, "t": 1700000763.985203}
+{"bus": "can0", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 2, "M07_Door_S2": 20992, "M07_Door_S21": -123}, "t": 1700000763.990178}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 7, "M07_Door_S2": 623113, "M07_Door_S21": -120}, "t": 1700000763.994336}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -37.5, "M05_Door_S2": 6.652372960627523e+214, "M05_Door_S3": -105, "M05_Door_S4": "Fault3"}, "t": 1700000763.994621}
+{"bus": "can0", "id": "04571361", "message": "M03_HVAC", "signals": {"M03_HVAC_Mux": 5, "M03_HVAC_S2": "Run1"}, "t": 1700000763.996804}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 2, "M00_Motor_S1": "On1", "M00_Motor_S2": 1266, "M00_Motor_S3": -2.836540552551491e+96, "M00_Motor_S5": -30564.5, "M00_Motor_S7": -327.67}, "t": 1700000763.999742}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 6.448137499758216e-247}, "t": 1700000764.00797}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -1170824204, "M06_Brake_S5": -0.002, "M06_Brake_S6": 2.0}, "t": 1700000764.009575}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 2939706, "M02_Brake_S10": 0.6000000000000001, "M02_Brake_S15": "Off0", "M02_Brake_S3": 311329.61, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": "Error1"}, "t": 1700000764.018904}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 0.84375, "M01_HVAC_S2": -310.92, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 2, "M01_HVAC_S6": 11194409.63, "M01_HVAC_S7": 2416696.84, "M01_HVAC_S8": 0.2, "M01_HVAC_S9": -23.0}, "t": 1700000764.024297}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 0, "M07_Door_S2": 422853, "M07_Door_S21": -125}, "t": 1700000764.033348}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -862806486, "M04_Engine_S2": -1.9018803282340958e+272, "M04_Engine_S3": 0.30000000000000004}, "t": 1700000764.040842}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1826782083, "M04_Engine_S2": 2.8454655440778464e-276, "M04_Engine_S3": 0.2}, "t": 1700000764.04381}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 3.2862936653538643e+209}, "t": 1700000764.045094}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": "Off7", "M05_Door_S2": 1.3631871949287881e-215, "M05_Door_S3": 18, "M05_Door_S4": -39.5}, "t": 1700000764.052638}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 2, "M00_Motor_S1": "NotAvailable0", "M00_Motor_S2": 50335, "M00_Motor_S3": 5.0, "M00_Motor_S5": -251539.15625, "M00_Motor_S7": -327.7}, "t": 1700000764.055311}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -38.0, "M98_TwinExt_S2": 11029.5, "M98_TwinExt_S3": -12.100000000000001, "M98_TwinExt_S4": 1.53125}, "t": 1700000764.063169}
+{"bus": "can1", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -36.0, "M05_Door_S2": -8.722794753876338e+179, "M05_Door_S3": -10, "M05_Door_S4": "Fault3"}, "t": 1700000764.071526}
+{"bus": "can0", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": 9.96095153393417e+243}, "t": 1700000764.079115}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": "Run6", "M05_Door_S3": -117}, "t": 1700000764.081897}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -39.5, "M98_TwinExt_S2": 3526.5, "M98_TwinExt_S3": -0.2, "M98_TwinExt_S4": 0.3125}, "t": 1700000764.082266}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": 852862713, "M04_Engine_S2": 1.5931381860193984e-229, "M04_Engine_S3": 0.2}, "t": 1700000764.084488}
+{"bus": "can1", "id": "170", "message": "M99_TwinStd", "signals": {"M99_TwinStd_S1": -8.072233809987801e+49}, "t": 1700000764.091357}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": "Run6", "M05_Door_S2": 1.7576852236789894e+72, "M05_Door_S3": -40, "M05_Door_S4": "Error2"}, "t": 1700000764.092525}
+{"bus": "can1", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 9, "M00_Motor_S1": "On1", "M00_Motor_S2": 43906, "M00_Motor_S3": 5.0, "M00_Motor_S5": 159145.8125, "M00_Motor_S7": -327.66}, "t": 1700000764.096287}
+{"bus": "can1", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S1": -1787499228, "M06_Brake_S5": 0.0, "M06_Brake_S6": -31.0}, "t": 1700000764.099966}
+{"bus": "can0", "id": "797", "message": "M00_Motor", "signals": {"M00_Motor_Mux": 0, "M00_Motor_S1": "On1", "M00_Motor_S2": 37448, "M00_Motor_S3": 8.563063560905076e+168, "M00_Motor_S5": -117708.96875, "M00_Motor_S7": -327.76}, "t": 1700000764.101083}
+{"bus": "can1", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 1.0, "M01_HVAC_S2": -310.85, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Run1", "M01_HVAC_S5": 53, "M01_HVAC_S6": 28162074.87, "M01_HVAC_S7": 11968717.82, "M01_HVAC_S8": 0.6000000000000001, "M01_HVAC_S9": 391.0}, "t": 1700000764.108954}
+{"bus": "can0", "id": "09FDF9D6", "message": "M05_Door", "signals": {"M05_Door_S1": -35.5, "M05_Door_S3": -100, "M05_Door_S4": "Error2"}, "t": 1700000764.118623}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": -9470802, "M02_Brake_S10": -0.1, "M02_Brake_S15": "Init1", "M02_Brake_S3": -1925687.349, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": -0.2}, "t": 1700000764.122521}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 10326372, "M02_Brake_S10": -0.30000000000000004, "M02_Brake_S15": "Off0", "M02_Brake_S3": -1246602.648, "M02_Brake_S31": "Init1", "M02_Brake_S6": -0.1}, "t": 1700000764.12264}
+{"bus": "can0", "id": "10AE351E", "message": "M06_Brake", "signals": {"M06_Brake_S6": 22.5}, "t": 1700000764.129827}
+{"bus": "can1", "id": "06060970", "message": "M07_Door", "signals": {"M07_Door_Mux": 7, "M07_Door_S2": 773125, "M07_Door_S21": "Run3"}, "t": 1700000764.137803}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1680570797, "M04_Engine_S2": -2.062741648156296e-130, "M04_Engine_S3": 0.30000000000000004}, "t": 1700000764.139066}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -38.5, "M98_TwinExt_S2": 15735.0, "M98_TwinExt_S3": -9.8, "M98_TwinExt_S4": 2.25}, "t": 1700000764.157558}
+{"bus": "can0", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -1580319359, "M04_Engine_S2": 2.8660629384886006e-199, "M04_Engine_S3": 0.1}, "t": 1700000764.160485}
+{"bus": "can1", "id": "1102456F", "message": "M04_Engine", "signals": {"M04_Engine_S1": -650579154, "M04_Engine_S2": 4.21288803984585e+132, "M04_Engine_S3": 0.0}, "t": 1700000764.165807}
+{"bus": "can1", "id": "454", "message": "M02_Brake", "signals": {"M02_Brake_S1": 12857830, "M02_Brake_S10": 0.6000000000000001, "M02_Brake_S15": "Off0", "M02_Brake_S3": 1774153.241, "M02_Brake_S31": "NotAvailable0", "M02_Brake_S6": -0.1}, "t": 1700000764.166206}
+{"bus": "can1", "id": "00000170", "message": "M98_TwinExt", "signals": {"M98_TwinExt_S1": -37.5, "M98_TwinExt_S2": 1872.5, "M98_TwinExt_S3": -7.5, "M98_TwinExt_S4": 1.09375}, "t": 1700000764.175545}
+{"bus": "can0", "id": "357", "message": "M01_HVAC", "signals": {"M01_HVAC_S1": 4.75, "M01_HVAC_S2": -319.97, "M01_HVAC_S3": -40.0, "M01_HVAC_S4": "Init0", "M01_HVAC_S5": 211, "M01_HVAC_S6": 41393337.71, "M01_HVAC_S7": 10292706.83, "M01_HVAC_S8": 0.30000000000000004, "M01_HVAC_S9": 102.0}, "t": 1700000764.176213}
