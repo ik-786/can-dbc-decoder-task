@@ -1,0 +1,118 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	BA_DEF_DEF_
+	SIG_VALTYPE_
+
+BS_:
+
+BU_: ECU_A ECU_B GATEWAY
+
+VAL_TABLE_ YesNo 1 "Yes" 0 "No" ;
+
+BO_ 550 M00_Door: 8 ECU_A
+ SG_ M00_Door_Mux M : 6|4@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ M00_Door_S2 m10 : 45|2@1+ (2,0) [0|0] "Nm" Vector__XXX
+ SG_ M00_Door_S3 m7 : 32|2@0+ (0.01,-327.68) [0|0] "km/h" Vector__XXX
+ SG_ M00_Door_S4 m7 :  54|3@1- (2,0) [0|0] "%" Vector__XXX
+
+BO_ 1766 M01_Brake: 8 ECU_A
+ SG_ M01_Brake_S1 : 0|12@0+ (1,-125) [0|0] "kPa" Vector__XXX
+ SG_ M01_Brake_S2 : 26|32@0+ (1,0) [0|0] "degC" Vector__XXX
+ SG_ M01_Brake_S4 :  58|1@0+ (1,0) [0|0] "kPa" Vector__XXX
+ SG_ M01_Brake_S5 :  19|7@0- (1,0) [0|0] "km/h" Vector__XXX
+ SG_ M01_Brake_S6 :  6|4@0+ (1,-125) [0|0] "%" Vector__XXX
+ SG_ M01_Brake_S21 : 7|1@0+ (1,-125) [0|0] "V" Vector__XXX
+ SG_ M01_Brake_S25 : 2|1@0+ (1,0) [0|0] "V" Vector__XXX
+ SG_ M01_Brake_S26 : 27|1@0+ (0.1,0) [0|0] "rpm" Vector__XXX
+ SG_ M01_Brake_S27 : 57|2@0- (0.1,0) [0|0] "Nm" Vector__XXX
+ SG_ M01_Brake_S36 :  28|1@1+ (1,0) [0|0] "kPa" Vector__XXX
+
+BO_ 1506 M02_HVAC: 6 ECU_A
+ SG_ M02_HVAC_S1 : 25|8@0+ (0.01,-327.68) [0|0] "degC" Vector__XXX
+ SG_ M02_HVAC_S2 : 1|24@0- (2,0) [0|0] "%" Vector__XXX
+
+BO_ 1712 M03_HVAC: 8 ECU_A
+ SG_ M03_HVAC_Mux M : 29|4@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ M03_HVAC_S1 :  36|24@0- (2,0) [0|0] "" Vector__XXX
+ SG_ M03_HVAC_S3 : 13|16@0- (1,0) [0|0] "degC" Vector__XXX
+ SG_ M03_HVAC_S4 m14 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ M03_HVAC_S6 m3 : 7|8@0+ (0.1,0) [0|0] "degC" Vector__XXX
+ SG_ M03_HVAC_S7 m14 :  37|1@1+ (0.03125,0) [0|0] "V" Vector__XXX
+ SG_ M03_HVAC_S13 m3 :  14|1@0+ (0.03125,0) [0|0] "rpm" Vector__XXX
+ SG_ M03_HVAC_S15 m12 :  2|2@1+ (2,0) [0|0] "%" Vector__XXX
+ SG_ M03_HVAC_S18 :  56|4@1+ (1,-125) [0|0] "%" Vector__XXX
+
+BO_ 2620751671 M04_HVAC: 8 ECU_A
+ SG_ M04_HVAC_S1 : 26|16@0+ (0.01,-327.68) [0|0] "km/h" Vector__XXX
+ SG_ M04_HVAC_S3 :  50|12@1+ (0.001,0) [0|0] "degC" Vector__XXX
+ SG_ M04_HVAC_S5 : 15|8@0- (2,0) [0|0] "A" Vector__XXX
+
+BO_ 1847 M99_TwinStd: 8 ECU_A
+ SG_ M99_TwinStd_S1 : 26|3@1- (2,0) [0|0] "" Vector__XXX
+ SG_ M99_TwinStd_S2 : 4|13@1- (1,0) [0|0] "Nm" Vector__XXX
+ SG_ M99_TwinStd_S5 :  51|10@0- (1,0) [0|0] "degC" Vector__XXX
+ SG_ M99_TwinStd_S9 : 39|8@1+ (1,0) [0|0] "km/h" Vector__XXX
+
+BO_ 2147485495 M98_TwinExt: 8 ECU_A
+ SG_ M98_TwinExt_S1 : 6|32@0+ (1,0) [0|0] "degC" Vector__XXX
+ SG_ M98_TwinExt_S2 :  55|4@0+ (1,0) [0|0] "%" Vector__XXX
+ SG_ M98_TwinExt_S7 : 32|2@1+ (1,0) [0|0] "kPa" Vector__XXX
+ SG_ M98_TwinExt_S11 :  51|12@0- (1,-125) [0|0] "" Vector__XXX
+
+
+CM_ BO_ 550 "Replaced in rev C. Old layout was:
+BO_ 1234 OldFrame: 8 ECU_B
+ SG_ OldSpeed : 0|16@1+ (0.1,0) [0|0] km/h ECU_A
+Do not use.";
+CM_ "Network for test rig 4.
+ SG_ lines in this comment are notes, not signals.";
+CM_ SG_ 550 M00_Door_S2 "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 550 M00_Door_S3 "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 550 M00_Door_S4 "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 1766 M01_Brake_S36 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 1712 M03_HVAC_Mux "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 1712 M03_HVAC_S1 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 1712 M03_HVAC_S6 "Source: ECU_A; see spec;
+ rev 2";
+CM_ SG_ 2620751671 M04_HVAC_S1 "Source: ECU_B; see spec;
+ rev 2";
+CM_ SG_ 1847 M99_TwinStd_S2 "Source: ECU_A; see spec;
+ rev 2";
+BA_DEF_ BO_ "GenMsgCycleTime" INT 0 10000;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_DEF_ "GenMsgCycleTime" 100;
+BA_DEF_DEF_  "ProtocolType" "";
+BA_ "ProtocolType" "StandardCAN";
+BA_ "GenMsgCycleTime" BO_ 550 10;
+BA_ "GenMsgCycleTime" BO_ 1766 20;
+BA_ "GenMsgCycleTime" BO_ 1506 100;
+BA_ "GenMsgCycleTime" BO_ 1712 20;
+BA_ "GenMsgCycleTime" BO_ 2620751671 1000;
+BA_ "GenMsgCycleTime" BO_ 1847 20;
+BA_ "GenMsgCycleTime" BO_ 2147485495 10;
+VAL_ 550 M00_Door_S4 5 "Standby5" 3 "NotAvailable3" 1 "On1" ;
+VAL_ 1766 M01_Brake_S4 1 "Off1" 0 "Error0" ;
+VAL_ 1766 M01_Brake_S6 11 "On11" 8 "Init8" 3 "Fault3" ;
+VAL_ 1766 M01_Brake_S25 1 "Error1" 0 "On0" ;
+VAL_ 1766 M01_Brake_S26 1 "Init1" 0 "Run0" ;
+VAL_ 1766 M01_Brake_S27 3 "Standby3" 2 "Init2" 0 "Off0" ;
+VAL_ 1766 M01_Brake_S36 1 "Init1" 0 "NotAvailable0" ;
+VAL_ 1712 M03_HVAC_S15 3 "NotAvailable3" 2 "On2" 0 "Off0" ;
+VAL_ 1712 M03_HVAC_S18 12 "On12" 11 "Run11" 8 "Init8" ;
+VAL_ 1847 M99_TwinStd_S1 7 "Run7" 4 "Run4" 3 "Standby3" ;
+VAL_ 2147485495 M98_TwinExt_S2 10 "Error10" 8 "Run8" 2 "Off2" ;
+SIG_VALTYPE_ 1766 M01_Brake_S2 : 1;
+SIG_VALTYPE_ 2147485495 M98_TwinExt_S1 : 1;
