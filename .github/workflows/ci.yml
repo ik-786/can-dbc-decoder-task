@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  local:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pytest==8.3.4 cantools==46.0.0
+      - name: Networks, traces and cantools decodes reproduce
+        run: python dev/make_data.py --check
+      - name: Oracle, null and every wrong decoder
+        run: python scripts/run_local.py --all
+      - name: Which hidden network catches which mistake
+        run: python scripts/run_local.py --matrix
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t task-env environment
+      - name: Oracle must score 1
+        run: |
+          out=$(docker run --rm -v "$PWD/tests:/tests" -v "$PWD/solution:/solution" task-env \
+            bash -c "bash /solution/solve.sh && bash /tests/test.sh; cat /logs/verifier/reward.txt")
+          echo "$out" | tail -n 5
+          test "$(echo "$out" | tail -n 1)" = "1"
+      - name: Null must score 0
+        run: |
+          out=$(docker run --rm -v "$PWD/tests:/tests" task-env \
+            bash -c "bash /tests/test.sh; cat /logs/verifier/reward.txt")
+          test "$(echo "$out" | tail -n 1)" = "0"
